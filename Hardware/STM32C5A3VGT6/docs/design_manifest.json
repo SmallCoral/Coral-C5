@@ -1,0 +1,4218 @@
+{
+  "pages": [
+    {
+      "file": "STM32C5A3VGT6.kicad_sch",
+      "title": "STM32C5A3VGT6 多功能开发板总览",
+      "components": [],
+      "ports": {}
+    },
+    {
+      "file": "02_Power_USB.kicad_sch",
+      "title": "电源输入、三点三伏降压与原生 USB",
+      "components": [
+        {
+          "ref": "J1",
+          "value": "5V INPUT / 2A",
+          "fp": "DevBoard:Connector_PinHeader_2.54mm__PinHeader_1x02_P2.54mm_Vertical",
+          "symbol": "Connector_Generic__Conn_01x02",
+          "unit": 1,
+          "pins": {
+            "1": [
+              30.48,
+              50.8
+            ],
+            "2": [
+              30.48,
+              53.34
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "D1",
+          "value": "SS34",
+          "fp": "DevBoard:Diode_SMD__D_SMC",
+          "symbol": "Device__D_Schottky",
+          "unit": 1,
+          "pins": {
+            "1": [
+              72.39,
+              50.8
+            ],
+            "2": [
+              64.77,
+              50.8
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "U2",
+          "value": "AP63203WU-7",
+          "fp": "DevBoard:Package_TO_SOT_SMD__TSOT-23-6",
+          "symbol": "Regulator_Switching__AP63203WU",
+          "unit": 1,
+          "pins": {
+            "1": [
+              149.86,
+              63.5
+            ],
+            "2": [
+              129.54,
+              63.5
+            ],
+            "3": [
+              129.54,
+              58.42
+            ],
+            "4": [
+              139.7,
+              68.58
+            ],
+            "5": [
+              149.86,
+              58.42
+            ],
+            "6": [
+              149.86,
+              60.96
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "L1",
+          "value": "6.8uH / SRN6045TA-6R8M",
+          "fp": "DevBoard:Inductor_SMD__L_Bourns_SRN6045TA",
+          "symbol": "Device__L",
+          "unit": 1,
+          "pins": {
+            "1": [
+              176.53,
+              58.42
+            ],
+            "2": [
+              184.15,
+              58.42
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C1",
+          "value": "100nF / 50V",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              162.56,
+              74.93
+            ],
+            "2": [
+              162.56,
+              82.55
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C2",
+          "value": "10uF / 16V X7R",
+          "fp": "DevBoard:Capacitor_SMD__C_1206_3216Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              101.6,
+              80.01
+            ],
+            "2": [
+              101.6,
+              87.63
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C3",
+          "value": "100nF / 16V",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              83.82,
+              80.01
+            ],
+            "2": [
+              83.82,
+              87.63
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C4",
+          "value": "22uF / 10V X7R",
+          "fp": "DevBoard:Capacitor_SMD__C_1206_3216Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              205.74,
+              80.01
+            ],
+            "2": [
+              205.74,
+              87.63
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C5",
+          "value": "22uF / 10V X7R",
+          "fp": "DevBoard:Capacitor_SMD__C_1206_3216Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              233.68,
+              80.01
+            ],
+            "2": [
+              233.68,
+              87.63
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "#FLG01",
+          "value": "PWR_FLAG",
+          "fp": "",
+          "symbol": "power__PWR_FLAG",
+          "unit": 1,
+          "pins": {
+            "1": [
+              110.49,
+              35.56
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "#FLG02",
+          "value": "PWR_FLAG",
+          "fp": "",
+          "symbol": "power__PWR_FLAG",
+          "unit": 1,
+          "pins": {
+            "1": [
+              260.35,
+              55.88
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "#FLG03",
+          "value": "PWR_FLAG",
+          "fp": "",
+          "symbol": "power__PWR_FLAG",
+          "unit": 1,
+          "pins": {
+            "1": [
+              285.75,
+              55.88
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "J2",
+          "value": "USB-C / USB2.0 FS",
+          "fp": "DevBoard:Connector_USB__USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
+          "symbol": "Connector__USB_C_Receptacle_USB2.0_16P",
+          "unit": 1,
+          "pins": {
+            "A1": [
+              43.18,
+              205.74
+            ],
+            "A4": [
+              58.42,
+              167.64
+            ],
+            "A5": [
+              58.42,
+              172.72
+            ],
+            "A6": [
+              58.42,
+              185.42
+            ],
+            "A7": [
+              58.42,
+              180.34
+            ],
+            "A8": [
+              58.42,
+              195.58
+            ],
+            "A9": [
+              58.42,
+              167.64
+            ],
+            "A12": [
+              43.18,
+              205.74
+            ],
+            "B1": [
+              43.18,
+              205.74
+            ],
+            "B4": [
+              58.42,
+              167.64
+            ],
+            "B5": [
+              58.42,
+              175.26
+            ],
+            "B6": [
+              58.42,
+              187.96
+            ],
+            "B7": [
+              58.42,
+              182.88
+            ],
+            "B8": [
+              58.42,
+              198.12
+            ],
+            "B9": [
+              58.42,
+              167.64
+            ],
+            "B12": [
+              43.18,
+              205.74
+            ],
+            "SH": [
+              35.56,
+              205.74
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R1",
+          "value": "5.1k / 1%",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              77.47,
+              172.72
+            ],
+            "2": [
+              85.09,
+              172.72
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R2",
+          "value": "5.1k / 1%",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              102.87,
+              175.26
+            ],
+            "2": [
+              110.49,
+              175.26
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "U3",
+          "value": "USBLC6-2SC6",
+          "fp": "DevBoard:Package_TO_SOT_SMD__SOT-23-6",
+          "symbol": "Power_Protection__USBLC6-2SC6",
+          "unit": 1,
+          "pins": {
+            "1": [
+              129.54,
+              180.34
+            ],
+            "2": [
+              134.62,
+              187.96
+            ],
+            "3": [
+              129.54,
+              182.88
+            ],
+            "4": [
+              139.7,
+              182.88
+            ],
+            "5": [
+              134.62,
+              175.26
+            ],
+            "6": [
+              139.7,
+              180.34
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R3",
+          "value": "22",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              158.75,
+              180.34
+            ],
+            "2": [
+              166.37,
+              180.34
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R4",
+          "value": "22",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              158.75,
+              182.88
+            ],
+            "2": [
+              166.37,
+              182.88
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "JP1",
+          "value": "USB POWER / OPEN",
+          "fp": "DevBoard:Connector_PinHeader_2.54mm__PinHeader_1x02_P2.54mm_Vertical",
+          "symbol": "Jumper__Jumper_2_Open",
+          "unit": 1,
+          "pins": {
+            "1": [
+              241.3,
+              167.64
+            ],
+            "2": [
+              251.46,
+              167.64
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "D2",
+          "value": "SS14",
+          "fp": "DevBoard:Diode_SMD__D_SMA",
+          "symbol": "Device__D_Schottky",
+          "unit": 1,
+          "pins": {
+            "1": [
+              283.21,
+              167.64
+            ],
+            "2": [
+              275.59,
+              167.64
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C6",
+          "value": "1uF / 16V",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              223.52,
+              201.93
+            ],
+            "2": [
+              223.52,
+              209.55
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R52",
+          "value": "100k / 1%",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              279.4,
+              201.93
+            ],
+            "2": [
+              279.4,
+              209.55
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R53",
+          "value": "150k / 1%",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              279.4,
+              219.71
+            ],
+            "2": [
+              279.4,
+              227.33
+            ]
+          },
+          "dnp": false
+        }
+      ],
+      "ports": {
+        "PA11_USB_DM": [
+          [
+            173.99,
+            180.34
+          ],
+          "bidirectional"
+        ],
+        "PA12_USB_DP": [
+          [
+            173.99,
+            182.88
+          ],
+          "bidirectional"
+        ],
+        "PA9_USB_VBUSDET": [
+          [
+            287.02,
+            214.63
+          ],
+          "output"
+        ],
+        "+3V3": [
+          [
+            342.9,
+            50.8
+          ],
+          "output"
+        ],
+        "GND": [
+          [
+            342.9,
+            60.96
+          ],
+          "passive"
+        ]
+      }
+    },
+    {
+      "file": "03_MCU.kicad_sch",
+      "title": "主控端口、供电、复位与时钟",
+      "components": [
+        {
+          "ref": "U1",
+          "value": "STM32C5A3VGT6",
+          "fp": "DevBoard:Package_QFP__LQFP-100_14x14mm_P0.5mm",
+          "symbol": "STM32C5A3VGT6",
+          "unit": 1,
+          "pins": {
+            "23": [
+              40.64,
+              46.99
+            ],
+            "24": [
+              40.64,
+              49.53
+            ],
+            "25": [
+              40.64,
+              52.07
+            ],
+            "26": [
+              40.64,
+              54.61
+            ],
+            "29": [
+              40.64,
+              57.15
+            ],
+            "30": [
+              40.64,
+              59.69
+            ],
+            "31": [
+              40.64,
+              62.23
+            ],
+            "32": [
+              40.64,
+              64.77
+            ],
+            "67": [
+              40.64,
+              67.31
+            ],
+            "68": [
+              40.64,
+              69.85
+            ],
+            "69": [
+              40.64,
+              72.39
+            ],
+            "70": [
+              40.64,
+              74.93
+            ],
+            "71": [
+              40.64,
+              77.47
+            ],
+            "72": [
+              40.64,
+              80.01
+            ],
+            "76": [
+              40.64,
+              82.55
+            ],
+            "77": [
+              40.64,
+              85.09
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "U1",
+          "value": "STM32C5A3VGT6",
+          "fp": "DevBoard:Package_QFP__LQFP-100_14x14mm_P0.5mm",
+          "symbol": "STM32C5A3VGT6",
+          "unit": 2,
+          "pins": {
+            "35": [
+              114.3,
+              48.26
+            ],
+            "36": [
+              114.3,
+              50.8
+            ],
+            "37": [
+              114.3,
+              53.34
+            ],
+            "89": [
+              114.3,
+              55.88
+            ],
+            "90": [
+              114.3,
+              58.42
+            ],
+            "91": [
+              114.3,
+              60.96
+            ],
+            "92": [
+              114.3,
+              63.5
+            ],
+            "93": [
+              114.3,
+              66.04
+            ],
+            "95": [
+              114.3,
+              68.58
+            ],
+            "96": [
+              114.3,
+              71.12
+            ],
+            "47": [
+              114.3,
+              73.66
+            ],
+            "51": [
+              114.3,
+              76.2
+            ],
+            "52": [
+              114.3,
+              78.74
+            ],
+            "53": [
+              114.3,
+              81.28
+            ],
+            "54": [
+              114.3,
+              83.82
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "U1",
+          "value": "STM32C5A3VGT6",
+          "fp": "DevBoard:Package_QFP__LQFP-100_14x14mm_P0.5mm",
+          "symbol": "STM32C5A3VGT6",
+          "unit": 3,
+          "pins": {
+            "15": [
+              187.96,
+              49.53
+            ],
+            "16": [
+              187.96,
+              52.07
+            ],
+            "17": [
+              187.96,
+              54.61
+            ],
+            "18": [
+              187.96,
+              57.15
+            ],
+            "33": [
+              187.96,
+              59.69
+            ],
+            "34": [
+              187.96,
+              62.23
+            ],
+            "63": [
+              187.96,
+              64.77
+            ],
+            "64": [
+              187.96,
+              67.31
+            ],
+            "65": [
+              187.96,
+              69.85
+            ],
+            "66": [
+              187.96,
+              72.39
+            ],
+            "78": [
+              187.96,
+              74.93
+            ],
+            "79": [
+              187.96,
+              77.47
+            ],
+            "80": [
+              187.96,
+              80.01
+            ],
+            "7": [
+              187.96,
+              82.55
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "U1",
+          "value": "STM32C5A3VGT6",
+          "fp": "DevBoard:Package_QFP__LQFP-100_14x14mm_P0.5mm",
+          "symbol": "STM32C5A3VGT6",
+          "unit": 4,
+          "pins": {
+            "81": [
+              261.62,
+              46.99
+            ],
+            "82": [
+              261.62,
+              49.53
+            ],
+            "83": [
+              261.62,
+              52.07
+            ],
+            "84": [
+              261.62,
+              54.61
+            ],
+            "85": [
+              261.62,
+              57.15
+            ],
+            "86": [
+              261.62,
+              59.69
+            ],
+            "87": [
+              261.62,
+              62.23
+            ],
+            "88": [
+              261.62,
+              64.77
+            ],
+            "55": [
+              261.62,
+              67.31
+            ],
+            "56": [
+              261.62,
+              69.85
+            ],
+            "57": [
+              261.62,
+              72.39
+            ],
+            "58": [
+              261.62,
+              74.93
+            ],
+            "59": [
+              261.62,
+              77.47
+            ],
+            "60": [
+              261.62,
+              80.01
+            ],
+            "61": [
+              261.62,
+              82.55
+            ],
+            "62": [
+              261.62,
+              85.09
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "U1",
+          "value": "STM32C5A3VGT6",
+          "fp": "DevBoard:Package_QFP__LQFP-100_14x14mm_P0.5mm",
+          "symbol": "STM32C5A3VGT6",
+          "unit": 5,
+          "pins": {
+            "97": [
+              335.28,
+              46.99
+            ],
+            "98": [
+              335.28,
+              49.53
+            ],
+            "1": [
+              335.28,
+              52.07
+            ],
+            "2": [
+              335.28,
+              54.61
+            ],
+            "3": [
+              335.28,
+              57.15
+            ],
+            "4": [
+              335.28,
+              59.69
+            ],
+            "5": [
+              335.28,
+              62.23
+            ],
+            "38": [
+              335.28,
+              64.77
+            ],
+            "39": [
+              335.28,
+              67.31
+            ],
+            "40": [
+              335.28,
+              69.85
+            ],
+            "41": [
+              335.28,
+              72.39
+            ],
+            "42": [
+              335.28,
+              74.93
+            ],
+            "43": [
+              335.28,
+              77.47
+            ],
+            "44": [
+              335.28,
+              80.01
+            ],
+            "45": [
+              335.28,
+              82.55
+            ],
+            "46": [
+              335.28,
+              85.09
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "U1",
+          "value": "STM32C5A3VGT6",
+          "fp": "DevBoard:Package_QFP__LQFP-100_14x14mm_P0.5mm",
+          "symbol": "STM32C5A3VGT6",
+          "unit": 6,
+          "pins": {
+            "12": [
+              309.88,
+              213.36
+            ],
+            "13": [
+              309.88,
+              215.9
+            ],
+            "73": [
+              309.88,
+              218.44
+            ],
+            "19": [
+              309.88,
+              220.98
+            ],
+            "22": [
+              309.88,
+              223.52
+            ],
+            "6": [
+              309.88,
+              226.06
+            ],
+            "8": [
+              309.88,
+              228.6
+            ],
+            "9": [
+              309.88,
+              231.14
+            ],
+            "94": [
+              345.44,
+              213.36
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "U1",
+          "value": "STM32C5A3VGT6",
+          "fp": "DevBoard:Package_QFP__LQFP-100_14x14mm_P0.5mm",
+          "symbol": "STM32C5A3VGT6",
+          "unit": 7,
+          "pins": {
+            "11": [
+              38.1,
+              144.78
+            ],
+            "28": [
+              38.1,
+              147.32
+            ],
+            "50": [
+              38.1,
+              149.86
+            ],
+            "75": [
+              38.1,
+              152.4
+            ],
+            "100": [
+              38.1,
+              154.94
+            ],
+            "21": [
+              38.1,
+              157.48
+            ],
+            "14": [
+              38.1,
+              160.02
+            ],
+            "10": [
+              78.74,
+              144.78
+            ],
+            "27": [
+              78.74,
+              147.32
+            ],
+            "49": [
+              78.74,
+              149.86
+            ],
+            "74": [
+              78.74,
+              152.4
+            ],
+            "99": [
+              78.74,
+              154.94
+            ],
+            "20": [
+              78.74,
+              157.48
+            ],
+            "48": [
+              78.74,
+              160.02
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R5",
+          "value": "0 / VREF LINK",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              19.05,
+              157.48
+            ],
+            "2": [
+              26.67,
+              157.48
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "#FLG04",
+          "value": "PWR_FLAG",
+          "fp": "",
+          "symbol": "power__PWR_FLAG",
+          "unit": 1,
+          "pins": {
+            "1": [
+              203.2,
+              186.69
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C7",
+          "value": "2.2uF / 6.3V X7R",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              101.6,
+              157.48
+            ],
+            "2": [
+              101.6,
+              165.1
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C8",
+          "value": "100nF / 16V",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              139.7,
+              130.81
+            ],
+            "2": [
+              139.7,
+              138.43
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C9",
+          "value": "100nF / 16V",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              172.72,
+              130.81
+            ],
+            "2": [
+              172.72,
+              138.43
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C10",
+          "value": "100nF / 16V",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              205.74,
+              130.81
+            ],
+            "2": [
+              205.74,
+              138.43
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C11",
+          "value": "100nF / 16V",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              238.76,
+              130.81
+            ],
+            "2": [
+              238.76,
+              138.43
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C12",
+          "value": "100nF / 16V",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              271.78,
+              130.81
+            ],
+            "2": [
+              271.78,
+              138.43
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C13",
+          "value": "4.7uF / 10V",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              304.8,
+              130.81
+            ],
+            "2": [
+              304.8,
+              138.43
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C14",
+          "value": "1uF / 10V",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              139.7,
+              161.29
+            ],
+            "2": [
+              139.7,
+              168.91
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C15",
+          "value": "100nF / 16V",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              177.8,
+              161.29
+            ],
+            "2": [
+              177.8,
+              168.91
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R6",
+          "value": "10k",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              73.66,
+              171.45
+            ],
+            "2": [
+              73.66,
+              179.07
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C16",
+          "value": "100nF / 16V",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              101.6,
+              179.07
+            ],
+            "2": [
+              101.6,
+              186.69
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "SW1",
+          "value": "RESET",
+          "fp": "DevBoard:Button_Switch_THT__SW_PUSH_6mm",
+          "symbol": "Switch__SW_Push",
+          "unit": 1,
+          "pins": {
+            "1": [
+              45.72,
+              193.04
+            ],
+            "2": [
+              55.88,
+              193.04
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R7",
+          "value": "10k / BOOT0",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              358.14,
+              222.25
+            ],
+            "2": [
+              358.14,
+              229.87
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "SW2",
+          "value": "BOOT0",
+          "fp": "DevBoard:Button_Switch_THT__SW_PUSH_6mm",
+          "symbol": "Switch__SW_Push",
+          "unit": 1,
+          "pins": {
+            "1": [
+              370.84,
+              213.36
+            ],
+            "2": [
+              381.0,
+              213.36
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "Y1",
+          "value": "24MHz / CL18pF",
+          "fp": "DevBoard:Crystal__Crystal_SMD_3225-4Pin_3.2x2.5mm",
+          "symbol": "Device__Crystal_GND24",
+          "unit": 1,
+          "pins": {
+            "1": [
+              255.27,
+              207.01
+            ],
+            "2": [
+              259.08,
+              212.09
+            ],
+            "3": [
+              262.89,
+              207.01
+            ],
+            "4": [
+              259.08,
+              212.09
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C17",
+          "value": "27pF / C0G",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              238.76,
+              215.9
+            ],
+            "2": [
+              238.76,
+              223.52
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C18",
+          "value": "27pF / C0G",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              279.4,
+              215.9
+            ],
+            "2": [
+              279.4,
+              223.52
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "Y2",
+          "value": "32.768kHz / CL7pF",
+          "fp": "DevBoard:Crystal__Crystal_SMD_3215-2Pin_3.2x1.5mm",
+          "symbol": "Device__Crystal",
+          "unit": 1,
+          "pins": {
+            "1": [
+              255.27,
+              245.11
+            ],
+            "2": [
+              262.89,
+              245.11
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C19",
+          "value": "8.2pF / C0G",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              238.76,
+              251.46
+            ],
+            "2": [
+              238.76,
+              259.08
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C20",
+          "value": "8.2pF / C0G",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              279.4,
+              251.46
+            ],
+            "2": [
+              279.4,
+              259.08
+            ]
+          },
+          "dnp": false
+        }
+      ],
+      "ports": {
+        "+3V3": [
+          [
+            363.22,
+            160.02
+          ],
+          "input"
+        ],
+        "GND": [
+          [
+            363.22,
+            170.18
+          ],
+          "passive"
+        ],
+        "PA11_USB_DM": [
+          [
+            27.94,
+            205.74
+          ],
+          "bidirectional"
+        ],
+        "PA12_USB_DP": [
+          [
+            27.94,
+            210.82
+          ],
+          "bidirectional"
+        ],
+        "PA1_ETH_REFCLK": [
+          [
+            27.94,
+            215.9
+          ],
+          "bidirectional"
+        ],
+        "PA2_ETH_MDIO": [
+          [
+            27.94,
+            220.98
+          ],
+          "bidirectional"
+        ],
+        "PA3_SD_DETECT": [
+          [
+            27.94,
+            226.06
+          ],
+          "bidirectional"
+        ],
+        "PA4_SD_CS": [
+          [
+            27.94,
+            231.14
+          ],
+          "bidirectional"
+        ],
+        "PA5_SD_SCK": [
+          [
+            27.94,
+            236.22
+          ],
+          "bidirectional"
+        ],
+        "PA6_SD_MISO": [
+          [
+            27.94,
+            241.3
+          ],
+          "bidirectional"
+        ],
+        "PA7_SD_MOSI": [
+          [
+            27.94,
+            246.38
+          ],
+          "bidirectional"
+        ],
+        "PA9_USB_VBUSDET": [
+          [
+            88.9,
+            205.74
+          ],
+          "bidirectional"
+        ],
+        "PB0_WIFI_BOOT": [
+          [
+            88.9,
+            210.82
+          ],
+          "bidirectional"
+        ],
+        "PB10_WIFI_TX": [
+          [
+            88.9,
+            215.9
+          ],
+          "bidirectional"
+        ],
+        "PB13_ETH_TXEN": [
+          [
+            88.9,
+            220.98
+          ],
+          "bidirectional"
+        ],
+        "PB15_ETH_TXD1": [
+          [
+            88.9,
+            226.06
+          ],
+          "bidirectional"
+        ],
+        "PC0_PHY_NRST": [
+          [
+            88.9,
+            231.14
+          ],
+          "bidirectional"
+        ],
+        "PC10_ETH_TXD0": [
+          [
+            88.9,
+            236.22
+          ],
+          "bidirectional"
+        ],
+        "PC1_ETH_MDC": [
+          [
+            88.9,
+            241.3
+          ],
+          "bidirectional"
+        ],
+        "PC4_WIFI_RX": [
+          [
+            88.9,
+            246.38
+          ],
+          "bidirectional"
+        ],
+        "PC5_WIFI_EN": [
+          [
+            149.86,
+            205.74
+          ],
+          "bidirectional"
+        ],
+        "PD1_ETH_CRS_DV": [
+          [
+            149.86,
+            210.82
+          ],
+          "bidirectional"
+        ],
+        "PE4_ETH_RXD0": [
+          [
+            149.86,
+            215.9
+          ],
+          "bidirectional"
+        ],
+        "PE5_ETH_RXD1": [
+          [
+            149.86,
+            220.98
+          ],
+          "bidirectional"
+        ],
+        "PH4_PHY_INT": [
+          [
+            149.86,
+            226.06
+          ],
+          "bidirectional"
+        ],
+        "PA13_SWDIO": [
+          [
+            149.86,
+            231.14
+          ],
+          "bidirectional"
+        ],
+        "PA14_SWCLK": [
+          [
+            149.86,
+            236.22
+          ],
+          "bidirectional"
+        ]
+      }
+    },
+    {
+      "file": "04_Ethernet.kicad_sch",
+      "title": "百兆以太网 PHY 与集成变压器网口",
+      "components": [
+        {
+          "ref": "U4",
+          "value": "LAN8720A-CP-TR",
+          "fp": "DevBoard:Package_DFN_QFN__VQFN-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm_ThermalVias",
+          "symbol": "Interface_Ethernet__LAN8720A",
+          "unit": 1,
+          "pins": {
+            "1": [
+              144.78,
+              93.98
+            ],
+            "2": [
+              160.02,
+              134.62
+            ],
+            "3": [
+              160.02,
+              132.08
+            ],
+            "4": [
+              121.92,
+              144.78
+            ],
+            "5": [
+              121.92,
+              142.24
+            ],
+            "6": [
+              139.7,
+              93.98
+            ],
+            "7": [
+              121.92,
+              119.38
+            ],
+            "8": [
+              121.92,
+              116.84
+            ],
+            "9": [
+              137.16,
+              93.98
+            ],
+            "10": [
+              121.92,
+              121.92
+            ],
+            "11": [
+              121.92,
+              124.46
+            ],
+            "12": [
+              121.92,
+              127.0
+            ],
+            "13": [
+              121.92,
+              129.54
+            ],
+            "14": [
+              121.92,
+              137.16
+            ],
+            "15": [
+              121.92,
+              134.62
+            ],
+            "16": [
+              121.92,
+              114.3
+            ],
+            "17": [
+              121.92,
+              109.22
+            ],
+            "18": [
+              121.92,
+              111.76
+            ],
+            "19": [
+              142.24,
+              93.98
+            ],
+            "20": [
+              160.02,
+              114.3
+            ],
+            "21": [
+              160.02,
+              111.76
+            ],
+            "22": [
+              160.02,
+              119.38
+            ],
+            "23": [
+              160.02,
+              116.84
+            ],
+            "24": [
+              160.02,
+              127.0
+            ],
+            "25": [
+              142.24,
+              152.4
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R10",
+          "value": "10k / MODE=111",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              63.5,
+              87.63
+            ],
+            "2": [
+              63.5,
+              95.25
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R11",
+          "value": "10k / MODE=111",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              78.74,
+              87.63
+            ],
+            "2": [
+              78.74,
+              95.25
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R12",
+          "value": "10k / MODE=111",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              93.98,
+              87.63
+            ],
+            "2": [
+              93.98,
+              95.25
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R13",
+          "value": "10k / PHYAD0=0",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              86.36,
+              153.67
+            ],
+            "2": [
+              86.36,
+              161.29
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R14",
+          "value": "1.5k / MDIO",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              53.34,
+              115.57
+            ],
+            "2": [
+              53.34,
+              123.19
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R15",
+          "value": "10k / RESET",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              73.66,
+              176.53
+            ],
+            "2": [
+              73.66,
+              184.15
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R16",
+          "value": "10k / IRQ",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              106.68,
+              179.07
+            ],
+            "2": [
+              106.68,
+              186.69
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "J3",
+          "value": "HR911105A",
+          "fp": "DevBoard:Connector_RJ__RJ45_Hanrun_HR911105A_Horizontal",
+          "symbol": "HR911105A",
+          "unit": 1,
+          "pins": {
+            "1": [
+              283.21,
+              111.76
+            ],
+            "2": [
+              283.21,
+              114.3
+            ],
+            "3": [
+              283.21,
+              116.84
+            ],
+            "6": [
+              283.21,
+              119.38
+            ],
+            "4": [
+              283.21,
+              121.92
+            ],
+            "5": [
+              283.21,
+              124.46
+            ],
+            "7": [
+              283.21,
+              127.0
+            ],
+            "8": [
+              283.21,
+              129.54
+            ],
+            "12": [
+              283.21,
+              132.08
+            ],
+            "11": [
+              283.21,
+              134.62
+            ],
+            "9": [
+              283.21,
+              137.16
+            ],
+            "10": [
+              283.21,
+              139.7
+            ],
+            "SH": [
+              321.31,
+              111.76
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R17",
+          "value": "49.9 / 1%",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              193.04,
+              92.71
+            ],
+            "2": [
+              193.04,
+              100.33
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R18",
+          "value": "49.9 / 1%",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              210.82,
+              92.71
+            ],
+            "2": [
+              210.82,
+              100.33
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R19",
+          "value": "49.9 / 1%",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              228.6,
+              92.71
+            ],
+            "2": [
+              228.6,
+              100.33
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R20",
+          "value": "49.9 / 1%",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              246.38,
+              92.71
+            ],
+            "2": [
+              246.38,
+              100.33
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R21",
+          "value": "330",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              240.03,
+              132.08
+            ],
+            "2": [
+              247.65,
+              132.08
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R22",
+          "value": "330",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              274.32,
+              161.29
+            ],
+            "2": [
+              274.32,
+              168.91
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R23",
+          "value": "10k / REGOFF=0",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              177.8,
+              173.99
+            ],
+            "2": [
+              177.8,
+              181.61
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R24",
+          "value": "10k / INTSEL=1",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              228.6,
+              161.29
+            ],
+            "2": [
+              228.6,
+              168.91
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R25",
+          "value": "12.1k / 1%",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              193.04,
+              151.13
+            ],
+            "2": [
+              193.04,
+              158.75
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "FB1",
+          "value": "BLM18AG601SN1D / 600R@100M",
+          "fp": "DevBoard:Inductor_SMD__L_0603_1608Metric",
+          "symbol": "Device__L",
+          "unit": 1,
+          "pins": {
+            "1": [
+              59.69,
+              45.72
+            ],
+            "2": [
+              67.31,
+              45.72
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "#FLG05",
+          "value": "PWR_FLAG",
+          "fp": "",
+          "symbol": "power__PWR_FLAG",
+          "unit": 1,
+          "pins": {
+            "1": [
+              317.5,
+              66.04
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C21",
+          "value": "100nF",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              106.68,
+              41.91
+            ],
+            "2": [
+              106.68,
+              49.53
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C22",
+          "value": "100nF",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              142.24,
+              41.91
+            ],
+            "2": [
+              142.24,
+              49.53
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C23",
+          "value": "10uF / 10V",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              177.8,
+              41.91
+            ],
+            "2": [
+              177.8,
+              49.53
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C24",
+          "value": "100nF",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              213.36,
+              41.91
+            ],
+            "2": [
+              213.36,
+              49.53
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C25",
+          "value": "1uF / 6.3V",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              248.92,
+              41.91
+            ],
+            "2": [
+              248.92,
+              49.53
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C26",
+          "value": "470pF / C0G",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              289.56,
+              41.91
+            ],
+            "2": [
+              289.56,
+              49.53
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "Y3",
+          "value": "ASE-50.000MHZ-LC-T",
+          "fp": "DevBoard:Oscillator__Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm",
+          "symbol": "Oscillator__ASE-xxxMHz",
+          "unit": 1,
+          "pins": {
+            "1": [
+              43.18,
+              154.94
+            ],
+            "2": [
+              50.8,
+              162.56
+            ],
+            "3": [
+              58.42,
+              154.94
+            ],
+            "4": [
+              50.8,
+              147.32
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C27",
+          "value": "10nF",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              38.1,
+              176.53
+            ],
+            "2": [
+              38.1,
+              184.15
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R26",
+          "value": "22 / CLK PHY",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              82.55,
+              142.24
+            ],
+            "2": [
+              90.17,
+              142.24
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R27",
+          "value": "22 / CLK MCU",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              82.55,
+              167.64
+            ],
+            "2": [
+              90.17,
+              167.64
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C28",
+          "value": "1nF / 2kV",
+          "fp": "DevBoard:Capacitor_SMD__C_1206_3216Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              274.32,
+              227.33
+            ],
+            "2": [
+              274.32,
+              234.95
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R28",
+          "value": "1M / SHIELD BLEED",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              322.58,
+              227.33
+            ],
+            "2": [
+              322.58,
+              234.95
+            ]
+          },
+          "dnp": false
+        }
+      ],
+      "ports": {
+        "PE4_ETH_RXD0": [
+          [
+            114.3,
+            116.84
+          ],
+          "bidirectional"
+        ],
+        "PE5_ETH_RXD1": [
+          [
+            114.3,
+            119.38
+          ],
+          "bidirectional"
+        ],
+        "PD1_ETH_CRS_DV": [
+          [
+            114.3,
+            124.46
+          ],
+          "bidirectional"
+        ],
+        "PA2_ETH_MDIO": [
+          [
+            114.3,
+            127.0
+          ],
+          "bidirectional"
+        ],
+        "PC1_ETH_MDC": [
+          [
+            114.3,
+            129.54
+          ],
+          "bidirectional"
+        ],
+        "PC0_PHY_NRST": [
+          [
+            114.3,
+            134.62
+          ],
+          "bidirectional"
+        ],
+        "PH4_PHY_INT": [
+          [
+            114.3,
+            137.16
+          ],
+          "bidirectional"
+        ],
+        "PB13_ETH_TXEN": [
+          [
+            114.3,
+            114.3
+          ],
+          "bidirectional"
+        ],
+        "PC10_ETH_TXD0": [
+          [
+            114.3,
+            109.22
+          ],
+          "bidirectional"
+        ],
+        "PB15_ETH_TXD1": [
+          [
+            114.3,
+            111.76
+          ],
+          "bidirectional"
+        ],
+        "PA1_ETH_REFCLK": [
+          [
+            97.79,
+            167.64
+          ],
+          "output"
+        ],
+        "+3V3": [
+          [
+            363.22,
+            43.18
+          ],
+          "input"
+        ],
+        "GND": [
+          [
+            363.22,
+            53.34
+          ],
+          "passive"
+        ]
+      }
+    },
+    {
+      "file": "05_WiFi_BLE.kicad_sch",
+      "title": "无线模块、外置天线与下载接口",
+      "components": [
+        {
+          "ref": "U5",
+          "value": "ESP32-C3-MINI-1U-N4X",
+          "fp": "DevBoard:Espressif__ESP32-C3-MINI-1U",
+          "symbol": "ESP32-C3-MINI-1U-N4X",
+          "unit": 1,
+          "pins": {
+            "8": [
+              154.94,
+              104.14
+            ],
+            "5": [
+              154.94,
+              106.68
+            ],
+            "22": [
+              154.94,
+              109.22
+            ],
+            "23": [
+              154.94,
+              111.76
+            ],
+            "20": [
+              154.94,
+              114.3
+            ],
+            "21": [
+              154.94,
+              116.84
+            ],
+            "26": [
+              154.94,
+              119.38
+            ],
+            "27": [
+              154.94,
+              121.92
+            ],
+            "12": [
+              210.82,
+              104.14
+            ],
+            "13": [
+              210.82,
+              106.68
+            ],
+            "6": [
+              210.82,
+              109.22
+            ],
+            "18": [
+              210.82,
+              111.76
+            ],
+            "19": [
+              210.82,
+              114.3
+            ],
+            "30": [
+              210.82,
+              116.84
+            ],
+            "31": [
+              210.82,
+              119.38
+            ],
+            "16": [
+              210.82,
+              121.92
+            ],
+            "3": [
+              182.88,
+              93.98
+            ],
+            "1": [
+              156.21,
+              134.62
+            ],
+            "2": [
+              158.75,
+              134.62
+            ],
+            "11": [
+              161.29,
+              134.62
+            ],
+            "14": [
+              163.83,
+              134.62
+            ],
+            "36": [
+              166.37,
+              134.62
+            ],
+            "37": [
+              168.91,
+              134.62
+            ],
+            "38": [
+              171.45,
+              134.62
+            ],
+            "39": [
+              173.99,
+              134.62
+            ],
+            "40": [
+              176.53,
+              134.62
+            ],
+            "41": [
+              179.07,
+              134.62
+            ],
+            "42": [
+              181.61,
+              134.62
+            ],
+            "43": [
+              184.15,
+              134.62
+            ],
+            "44": [
+              186.69,
+              134.62
+            ],
+            "45": [
+              189.23,
+              134.62
+            ],
+            "46": [
+              191.77,
+              134.62
+            ],
+            "47": [
+              194.31,
+              134.62
+            ],
+            "48": [
+              196.85,
+              134.62
+            ],
+            "49": [
+              199.39,
+              134.62
+            ],
+            "50": [
+              201.93,
+              134.62
+            ],
+            "51": [
+              204.47,
+              134.62
+            ],
+            "52": [
+              207.01,
+              134.62
+            ],
+            "53": [
+              209.55,
+              134.62
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C29",
+          "value": "10uF / 10V",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              127.0,
+              54.61
+            ],
+            "2": [
+              127.0,
+              62.23
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C30",
+          "value": "100nF / 16V",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              160.02,
+              54.61
+            ],
+            "2": [
+              160.02,
+              62.23
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C31",
+          "value": "22uF / 10V",
+          "fp": "DevBoard:Capacitor_SMD__C_1206_3216Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              223.52,
+              54.61
+            ],
+            "2": [
+              223.52,
+              62.23
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R29",
+          "value": "10k / EN",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              58.42,
+              64.77
+            ],
+            "2": [
+              58.42,
+              72.39
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C32",
+          "value": "1uF / EN DELAY",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              91.44,
+              87.63
+            ],
+            "2": [
+              91.44,
+              95.25
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R30",
+          "value": "1k / HOST EN",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              46.99,
+              101.6
+            ],
+            "2": [
+              54.61,
+              101.6
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R31",
+          "value": "10k / STRAP",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              50.8,
+              153.67
+            ],
+            "2": [
+              50.8,
+              161.29
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R32",
+          "value": "10k / STRAP",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              76.2,
+              153.67
+            ],
+            "2": [
+              76.2,
+              161.29
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R33",
+          "value": "10k / STRAP",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              101.6,
+              153.67
+            ],
+            "2": [
+              101.6,
+              161.29
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R34",
+          "value": "1k / HOST BOOT",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              90.17,
+              182.88
+            ],
+            "2": [
+              97.79,
+              182.88
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "SW3",
+          "value": "ESP RESET",
+          "fp": "DevBoard:Button_Switch_THT__SW_PUSH_6mm",
+          "symbol": "Switch__SW_Push",
+          "unit": 1,
+          "pins": {
+            "1": [
+              43.18,
+              208.28
+            ],
+            "2": [
+              53.34,
+              208.28
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "SW4",
+          "value": "ESP DOWNLOAD",
+          "fp": "DevBoard:Button_Switch_THT__SW_PUSH_6mm",
+          "symbol": "Switch__SW_Push",
+          "unit": 1,
+          "pins": {
+            "1": [
+              109.22,
+              208.28
+            ],
+            "2": [
+              119.38,
+              208.28
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R35",
+          "value": "1k",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              118.11,
+              114.3
+            ],
+            "2": [
+              125.73,
+              114.3
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R36",
+          "value": "1k",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              118.11,
+              116.84
+            ],
+            "2": [
+              125.73,
+              116.84
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "J4",
+          "value": "ESP UART / 3V3 LOGIC",
+          "fp": "DevBoard:Connector_PinHeader_2.54mm__PinHeader_1x06_P2.54mm_Vertical",
+          "symbol": "Connector_Generic__Conn_01x06",
+          "unit": 1,
+          "pins": {
+            "1": [
+              287.02,
+              86.36
+            ],
+            "2": [
+              287.02,
+              88.9
+            ],
+            "3": [
+              287.02,
+              91.44
+            ],
+            "4": [
+              287.02,
+              93.98
+            ],
+            "5": [
+              287.02,
+              96.52
+            ],
+            "6": [
+              287.02,
+              99.06
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "J5",
+          "value": "ESP AUX GPIO",
+          "fp": "DevBoard:Connector_PinHeader_2.54mm__PinHeader_1x06_P2.54mm_Vertical",
+          "symbol": "Connector_Generic__Conn_01x06",
+          "unit": 1,
+          "pins": {
+            "1": [
+              287.02,
+              142.24
+            ],
+            "2": [
+              287.02,
+              144.78
+            ],
+            "3": [
+              287.02,
+              147.32
+            ],
+            "4": [
+              287.02,
+              149.86
+            ],
+            "5": [
+              287.02,
+              152.4
+            ],
+            "6": [
+              287.02,
+              154.94
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "J6",
+          "value": "ESP FLOW / AT UART",
+          "fp": "DevBoard:Connector_PinHeader_2.54mm__PinHeader_1x06_P2.54mm_Vertical",
+          "symbol": "Connector_Generic__Conn_01x06",
+          "unit": 1,
+          "pins": {
+            "1": [
+              287.02,
+              193.04
+            ],
+            "2": [
+              287.02,
+              195.58
+            ],
+            "3": [
+              287.02,
+              198.12
+            ],
+            "4": [
+              287.02,
+              200.66
+            ],
+            "5": [
+              287.02,
+              203.2
+            ],
+            "6": [
+              287.02,
+              205.74
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "U5",
+          "value": "ESP32-C3-MINI-1U-N4X",
+          "fp": "DevBoard:Espressif__ESP32-C3-MINI-1U",
+          "symbol": "ESP32-C3-MINI-1U-N4X",
+          "unit": 2,
+          "pins": {
+            "4": [
+              363.22,
+              138.43
+            ],
+            "7": [
+              363.22,
+              140.97
+            ],
+            "9": [
+              363.22,
+              143.51
+            ],
+            "10": [
+              363.22,
+              146.05
+            ],
+            "15": [
+              363.22,
+              148.59
+            ],
+            "17": [
+              363.22,
+              151.13
+            ],
+            "24": [
+              363.22,
+              153.67
+            ],
+            "25": [
+              363.22,
+              156.21
+            ],
+            "28": [
+              363.22,
+              158.75
+            ],
+            "29": [
+              363.22,
+              161.29
+            ],
+            "32": [
+              363.22,
+              163.83
+            ],
+            "33": [
+              363.22,
+              166.37
+            ],
+            "34": [
+              363.22,
+              168.91
+            ],
+            "35": [
+              363.22,
+              171.45
+            ]
+          },
+          "dnp": false
+        }
+      ],
+      "ports": {
+        "PC5_WIFI_EN": [
+          [
+            39.37,
+            101.6
+          ],
+          "bidirectional"
+        ],
+        "PB0_WIFI_BOOT": [
+          [
+            82.55,
+            182.88
+          ],
+          "bidirectional"
+        ],
+        "PB10_WIFI_TX": [
+          [
+            110.49,
+            114.3
+          ],
+          "bidirectional"
+        ],
+        "PC4_WIFI_RX": [
+          [
+            110.49,
+            116.84
+          ],
+          "bidirectional"
+        ],
+        "+3V3": [
+          [
+            360.68,
+            45.72
+          ],
+          "input"
+        ],
+        "GND": [
+          [
+            360.68,
+            55.88
+          ],
+          "passive"
+        ]
+      }
+    },
+    {
+      "file": "06_microSD.kicad_sch",
+      "title": "SPI 模式 microSD 存储接口",
+      "components": [
+        {
+          "ref": "J7",
+          "value": "Hirose DM3AT-SF-PEJM5",
+          "fp": "DevBoard:Connector_Card__microSD_HC_Hirose_DM3AT-SF-PEJM5",
+          "symbol": "Connector__Micro_SD_Card_Det_Hirose_DM3AT",
+          "unit": 1,
+          "pins": {
+            "1": [
+              220.98,
+              109.22
+            ],
+            "2": [
+              220.98,
+              111.76
+            ],
+            "3": [
+              220.98,
+              114.3
+            ],
+            "4": [
+              220.98,
+              116.84
+            ],
+            "5": [
+              220.98,
+              119.38
+            ],
+            "6": [
+              220.98,
+              121.92
+            ],
+            "7": [
+              220.98,
+              124.46
+            ],
+            "8": [
+              220.98,
+              127.0
+            ],
+            "9": [
+              220.98,
+              132.08
+            ],
+            "10": [
+              220.98,
+              129.54
+            ],
+            "SH": [
+              264.16,
+              132.08
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R37",
+          "value": "10k",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              93.98,
+              67.31
+            ],
+            "2": [
+              93.98,
+              74.93
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R38",
+          "value": "10k",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              114.3,
+              67.31
+            ],
+            "2": [
+              114.3,
+              74.93
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R39",
+          "value": "10k",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              134.62,
+              67.31
+            ],
+            "2": [
+              134.62,
+              74.93
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R40",
+          "value": "10k",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              154.94,
+              67.31
+            ],
+            "2": [
+              154.94,
+              74.93
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R41",
+          "value": "10k",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              175.26,
+              67.31
+            ],
+            "2": [
+              175.26,
+              74.93
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R42",
+          "value": "22",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              57.15,
+              114.3
+            ],
+            "2": [
+              64.77,
+              114.3
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R43",
+          "value": "22",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              57.15,
+              119.38
+            ],
+            "2": [
+              64.77,
+              119.38
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R44",
+          "value": "10k / DETECT",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              165.1,
+              166.37
+            ],
+            "2": [
+              165.1,
+              173.99
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C33",
+          "value": "10uF / 10V",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              254.0,
+              54.61
+            ],
+            "2": [
+              254.0,
+              62.23
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "C34",
+          "value": "100nF / 16V",
+          "fp": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+          "symbol": "Device__C",
+          "unit": 1,
+          "pins": {
+            "1": [
+              294.64,
+              54.61
+            ],
+            "2": [
+              294.64,
+              62.23
+            ]
+          },
+          "dnp": false
+        }
+      ],
+      "ports": {
+        "PA4_SD_CS": [
+          [
+            43.18,
+            111.76
+          ],
+          "bidirectional"
+        ],
+        "PA6_SD_MISO": [
+          [
+            43.18,
+            124.46
+          ],
+          "bidirectional"
+        ],
+        "PA7_SD_MOSI": [
+          [
+            49.53,
+            114.3
+          ],
+          "bidirectional"
+        ],
+        "PA5_SD_SCK": [
+          [
+            49.53,
+            119.38
+          ],
+          "bidirectional"
+        ],
+        "PA3_SD_DETECT": [
+          [
+            213.36,
+            129.54
+          ],
+          "bidirectional"
+        ],
+        "+3V3": [
+          [
+            358.14,
+            43.18
+          ],
+          "input"
+        ],
+        "GND": [
+          [
+            358.14,
+            53.34
+          ],
+          "passive"
+        ]
+      }
+    },
+    {
+      "file": "07_Headers_Debug.kicad_sch",
+      "title": "全引脚扩展、调试与用户交互",
+      "components": [
+        {
+          "ref": "J9",
+          "value": "LEFT GPIO / 2x24 / 2.54mm",
+          "fp": "DevBoard:Connector_PinHeader_2.54mm__PinHeader_2x24_P2.54mm_Vertical",
+          "symbol": "Connector_Generic__Conn_02x24_Odd_Even",
+          "unit": 1,
+          "pins": {
+            "1": [
+              96.52,
+              27.94
+            ],
+            "2": [
+              109.22,
+              27.94
+            ],
+            "3": [
+              96.52,
+              33.02
+            ],
+            "4": [
+              109.22,
+              33.02
+            ],
+            "5": [
+              96.52,
+              38.1
+            ],
+            "6": [
+              109.22,
+              38.1
+            ],
+            "7": [
+              96.52,
+              43.18
+            ],
+            "8": [
+              109.22,
+              43.18
+            ],
+            "9": [
+              96.52,
+              48.26
+            ],
+            "10": [
+              109.22,
+              48.26
+            ],
+            "11": [
+              96.52,
+              53.34
+            ],
+            "12": [
+              109.22,
+              53.34
+            ],
+            "13": [
+              96.52,
+              58.42
+            ],
+            "14": [
+              109.22,
+              58.42
+            ],
+            "15": [
+              96.52,
+              63.5
+            ],
+            "16": [
+              109.22,
+              63.5
+            ],
+            "17": [
+              96.52,
+              68.58
+            ],
+            "18": [
+              109.22,
+              68.58
+            ],
+            "19": [
+              96.52,
+              73.66
+            ],
+            "20": [
+              109.22,
+              73.66
+            ],
+            "21": [
+              96.52,
+              78.74
+            ],
+            "22": [
+              109.22,
+              78.74
+            ],
+            "23": [
+              96.52,
+              83.82
+            ],
+            "24": [
+              109.22,
+              83.82
+            ],
+            "25": [
+              96.52,
+              88.9
+            ],
+            "26": [
+              109.22,
+              88.9
+            ],
+            "27": [
+              96.52,
+              93.98
+            ],
+            "28": [
+              109.22,
+              93.98
+            ],
+            "29": [
+              96.52,
+              99.06
+            ],
+            "30": [
+              109.22,
+              99.06
+            ],
+            "31": [
+              96.52,
+              104.14
+            ],
+            "32": [
+              109.22,
+              104.14
+            ],
+            "33": [
+              96.52,
+              109.22
+            ],
+            "34": [
+              109.22,
+              109.22
+            ],
+            "35": [
+              96.52,
+              114.3
+            ],
+            "36": [
+              109.22,
+              114.3
+            ],
+            "37": [
+              96.52,
+              119.38
+            ],
+            "38": [
+              109.22,
+              119.38
+            ],
+            "39": [
+              96.52,
+              124.46
+            ],
+            "40": [
+              109.22,
+              124.46
+            ],
+            "41": [
+              96.52,
+              129.54
+            ],
+            "42": [
+              109.22,
+              129.54
+            ],
+            "43": [
+              96.52,
+              134.62
+            ],
+            "44": [
+              109.22,
+              134.62
+            ],
+            "45": [
+              96.52,
+              139.7
+            ],
+            "46": [
+              109.22,
+              139.7
+            ],
+            "47": [
+              96.52,
+              144.78
+            ],
+            "48": [
+              109.22,
+              144.78
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R47",
+          "value": "0 / DNP",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              74.93,
+              104.14
+            ],
+            "2": [
+              82.55,
+              104.14
+            ]
+          },
+          "dnp": true
+        },
+        {
+          "ref": "R48",
+          "value": "0 / DNP",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              123.19,
+              104.14
+            ],
+            "2": [
+              130.81,
+              104.14
+            ]
+          },
+          "dnp": true
+        },
+        {
+          "ref": "R45",
+          "value": "0 / DNP",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              41.91,
+              109.22
+            ],
+            "2": [
+              49.53,
+              109.22
+            ]
+          },
+          "dnp": true
+        },
+        {
+          "ref": "R46",
+          "value": "0 / DNP",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              156.21,
+              109.22
+            ],
+            "2": [
+              163.83,
+              109.22
+            ]
+          },
+          "dnp": true
+        },
+        {
+          "ref": "J8",
+          "value": "RIGHT GPIO / 2x24 / 2.54mm",
+          "fp": "DevBoard:Connector_PinHeader_2.54mm__PinHeader_2x24_P2.54mm_Vertical",
+          "symbol": "Connector_Generic__Conn_02x24_Odd_Even",
+          "unit": 1,
+          "pins": {
+            "1": [
+              274.32,
+              27.94
+            ],
+            "2": [
+              287.02,
+              27.94
+            ],
+            "3": [
+              274.32,
+              33.02
+            ],
+            "4": [
+              287.02,
+              33.02
+            ],
+            "5": [
+              274.32,
+              38.1
+            ],
+            "6": [
+              287.02,
+              38.1
+            ],
+            "7": [
+              274.32,
+              43.18
+            ],
+            "8": [
+              287.02,
+              43.18
+            ],
+            "9": [
+              274.32,
+              48.26
+            ],
+            "10": [
+              287.02,
+              48.26
+            ],
+            "11": [
+              274.32,
+              53.34
+            ],
+            "12": [
+              287.02,
+              53.34
+            ],
+            "13": [
+              274.32,
+              58.42
+            ],
+            "14": [
+              287.02,
+              58.42
+            ],
+            "15": [
+              274.32,
+              63.5
+            ],
+            "16": [
+              287.02,
+              63.5
+            ],
+            "17": [
+              274.32,
+              68.58
+            ],
+            "18": [
+              287.02,
+              68.58
+            ],
+            "19": [
+              274.32,
+              73.66
+            ],
+            "20": [
+              287.02,
+              73.66
+            ],
+            "21": [
+              274.32,
+              78.74
+            ],
+            "22": [
+              287.02,
+              78.74
+            ],
+            "23": [
+              274.32,
+              83.82
+            ],
+            "24": [
+              287.02,
+              83.82
+            ],
+            "25": [
+              274.32,
+              88.9
+            ],
+            "26": [
+              287.02,
+              88.9
+            ],
+            "27": [
+              274.32,
+              93.98
+            ],
+            "28": [
+              287.02,
+              93.98
+            ],
+            "29": [
+              274.32,
+              99.06
+            ],
+            "30": [
+              287.02,
+              99.06
+            ],
+            "31": [
+              274.32,
+              104.14
+            ],
+            "32": [
+              287.02,
+              104.14
+            ],
+            "33": [
+              274.32,
+              109.22
+            ],
+            "34": [
+              287.02,
+              109.22
+            ],
+            "35": [
+              274.32,
+              114.3
+            ],
+            "36": [
+              287.02,
+              114.3
+            ],
+            "37": [
+              274.32,
+              119.38
+            ],
+            "38": [
+              287.02,
+              119.38
+            ],
+            "39": [
+              274.32,
+              124.46
+            ],
+            "40": [
+              287.02,
+              124.46
+            ],
+            "41": [
+              274.32,
+              129.54
+            ],
+            "42": [
+              287.02,
+              129.54
+            ],
+            "43": [
+              274.32,
+              134.62
+            ],
+            "44": [
+              287.02,
+              134.62
+            ],
+            "45": [
+              274.32,
+              139.7
+            ],
+            "46": [
+              287.02,
+              139.7
+            ],
+            "47": [
+              274.32,
+              144.78
+            ],
+            "48": [
+              287.02,
+              144.78
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "J12",
+          "value": "SWD / JST B4B-XH-A / 2.50mm",
+          "fp": "DevBoard:Connector_JST__JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+          "symbol": "Connector_Generic__Conn_01x04",
+          "unit": 1,
+          "pins": {
+            "1": [
+              68.58,
+              165.1
+            ],
+            "2": [
+              68.58,
+              167.64
+            ],
+            "3": [
+              68.58,
+              170.18
+            ],
+            "4": [
+              68.58,
+              172.72
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "SW5",
+          "value": "USER / PD2",
+          "fp": "DevBoard:Button_Switch_THT__SW_PUSH_6mm",
+          "symbol": "Switch__SW_Push",
+          "unit": 1,
+          "pins": {
+            "1": [
+              167.64,
+              172.72
+            ],
+            "2": [
+              177.8,
+              172.72
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R49",
+          "value": "10k",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              160.02,
+              140.97
+            ],
+            "2": [
+              160.02,
+              148.59
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R50",
+          "value": "1k",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              247.65,
+              157.48
+            ],
+            "2": [
+              255.27,
+              157.48
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "D3",
+          "value": "GREEN",
+          "fp": "DevBoard:LED_SMD__LED_0603_1608Metric",
+          "symbol": "Device__LED",
+          "unit": 1,
+          "pins": {
+            "1": [
+              280.67,
+              157.48
+            ],
+            "2": [
+              273.05,
+              157.48
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "R51",
+          "value": "1k",
+          "fp": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+          "symbol": "Device__R",
+          "unit": 1,
+          "pins": {
+            "1": [
+              323.85,
+              157.48
+            ],
+            "2": [
+              331.47,
+              157.48
+            ]
+          },
+          "dnp": false
+        },
+        {
+          "ref": "D4",
+          "value": "BLUE",
+          "fp": "DevBoard:LED_SMD__LED_0603_1608Metric",
+          "symbol": "Device__LED",
+          "unit": 1,
+          "pins": {
+            "1": [
+              356.87,
+              157.48
+            ],
+            "2": [
+              349.25,
+              157.48
+            ]
+          },
+          "dnp": false
+        }
+      ],
+      "ports": {
+        "PA13_SWDIO": [
+          [
+            38.1,
+            205.74
+          ],
+          "bidirectional"
+        ],
+        "PA14_SWCLK": [
+          [
+            38.1,
+            210.82
+          ],
+          "bidirectional"
+        ],
+        "+3V3": [
+          [
+            220.98,
+            210.82
+          ],
+          "input"
+        ],
+        "GND": [
+          [
+            220.98,
+            220.98
+          ],
+          "passive"
+        ]
+      }
+    }
+  ],
+  "footprints": [
+    "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+    "Diode_SMD:D_SMC",
+    "Package_TO_SOT_SMD:TSOT-23-6",
+    "Inductor_SMD:L_Bourns_SRN6045TA",
+    "Capacitor_SMD:C_0603_1608Metric",
+    "Capacitor_SMD:C_1206_3216Metric",
+    "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
+    "Resistor_SMD:R_0603_1608Metric",
+    "Package_TO_SOT_SMD:SOT-23-6",
+    "Diode_SMD:D_SMA",
+    "Package_QFP:LQFP-100_14x14mm_P0.5mm",
+    "Button_Switch_THT:SW_PUSH_6mm",
+    "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+    "Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm",
+    "Package_DFN_QFN:VQFN-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm_ThermalVias",
+    "Connector_RJ:RJ45_Hanrun_HR911105A_Horizontal",
+    "Inductor_SMD:L_0603_1608Metric",
+    "Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm",
+    "Espressif:ESP32-C3-MINI-1U",
+    "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical",
+    "Connector_Card:microSD_HC_Hirose_DM3AT-SF-PEJM5",
+    "Connector_PinHeader_2.54mm:PinHeader_2x24_P2.54mm_Vertical",
+    "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical",
+    "LED_SMD:LED_0603_1608Metric"
+  ],
+  "mcu_pinmap": {
+    "1": "PE2",
+    "2": "PE3",
+    "3": "PE4",
+    "4": "PE5",
+    "5": "PE6",
+    "6": "PH15",
+    "7": "PC13",
+    "8": "PC14",
+    "9": "PC15",
+    "10": "VSS",
+    "11": "VDD",
+    "12": "PH0",
+    "13": "PH1",
+    "14": "NRST",
+    "15": "PC0",
+    "16": "PC1",
+    "17": "PC2",
+    "18": "PC3",
+    "19": "PH4",
+    "20": "VREF-",
+    "21": "VREF+",
+    "22": "PH5",
+    "23": "PA0",
+    "24": "PA1",
+    "25": "PA2",
+    "26": "PA3",
+    "27": "VSS",
+    "28": "VDD",
+    "29": "PA4",
+    "30": "PA5",
+    "31": "PA6",
+    "32": "PA7",
+    "33": "PC4",
+    "34": "PC5",
+    "35": "PB0",
+    "36": "PB1",
+    "37": "PB2",
+    "38": "PE7",
+    "39": "PE8",
+    "40": "PE9",
+    "41": "PE10",
+    "42": "PE11",
+    "43": "PE12",
+    "44": "PE13",
+    "45": "PE14",
+    "46": "PE15",
+    "47": "PB10",
+    "48": "VCAP",
+    "49": "VSS",
+    "50": "VDD",
+    "51": "PB12",
+    "52": "PB13",
+    "53": "PB14",
+    "54": "PB15",
+    "55": "PD8",
+    "56": "PD9",
+    "57": "PD10",
+    "58": "PD11",
+    "59": "PD12",
+    "60": "PD13",
+    "61": "PD14",
+    "62": "PD15",
+    "63": "PC6",
+    "64": "PC7",
+    "65": "PC8",
+    "66": "PC9",
+    "67": "PA8",
+    "68": "PA9",
+    "69": "PA10",
+    "70": "PA11",
+    "71": "PA12",
+    "72": "PA13",
+    "73": "PH3",
+    "74": "VSS",
+    "75": "VDD",
+    "76": "PA14",
+    "77": "PA15",
+    "78": "PC10",
+    "79": "PC11",
+    "80": "PC12",
+    "81": "PD0",
+    "82": "PD1",
+    "83": "PD2",
+    "84": "PD3",
+    "85": "PD4",
+    "86": "PD5",
+    "87": "PD6",
+    "88": "PD7",
+    "89": "PB3",
+    "90": "PB4",
+    "91": "PB5",
+    "92": "PB6",
+    "93": "PB7",
+    "94": "PH2",
+    "95": "PB8",
+    "96": "PB9",
+    "97": "PE0",
+    "98": "PE1",
+    "99": "VSS",
+    "100": "VDD"
+  },
+  "gpio_nets": {
+    "PE2": "PE2_LED_GREEN",
+    "PE3": "PE3_LED_BLUE",
+    "PE4": "PE4_ETH_RXD0",
+    "PE5": "PE5_ETH_RXD1",
+    "PE6": "PE6",
+    "PH15": "PH15",
+    "PC13": "PC13",
+    "PC14": "PC14_LSE_IN",
+    "PC15": "PC15_LSE_OUT",
+    "PH0": "PH0_HSE_IN",
+    "PH1": "PH1_HSE_OUT",
+    "PC0": "PC0_PHY_NRST",
+    "PC1": "PC1_ETH_MDC",
+    "PC2": "PC2",
+    "PC3": "PC3",
+    "PH4": "PH4_PHY_INT",
+    "PH5": "PH5",
+    "PA0": "PA0",
+    "PA1": "PA1_ETH_REFCLK",
+    "PA2": "PA2_ETH_MDIO",
+    "PA3": "PA3_SD_DETECT",
+    "PA4": "PA4_SD_CS",
+    "PA5": "PA5_SD_SCK",
+    "PA6": "PA6_SD_MISO",
+    "PA7": "PA7_SD_MOSI",
+    "PC4": "PC4_WIFI_RX",
+    "PC5": "PC5_WIFI_EN",
+    "PB0": "PB0_WIFI_BOOT",
+    "PB1": "PB1",
+    "PB2": "PB2",
+    "PE7": "PE7",
+    "PE8": "PE8",
+    "PE9": "PE9",
+    "PE10": "PE10",
+    "PE11": "PE11",
+    "PE12": "PE12",
+    "PE13": "PE13",
+    "PE14": "PE14",
+    "PE15": "PE15",
+    "PB10": "PB10_WIFI_TX",
+    "PB12": "PB12",
+    "PB13": "PB13_ETH_TXEN",
+    "PB14": "PB14",
+    "PB15": "PB15_ETH_TXD1",
+    "PD8": "PD8",
+    "PD9": "PD9",
+    "PD10": "PD10",
+    "PD11": "PD11",
+    "PD12": "PD12",
+    "PD13": "PD13",
+    "PD14": "PD14",
+    "PD15": "PD15",
+    "PC6": "PC6",
+    "PC7": "PC7",
+    "PC8": "PC8",
+    "PC9": "PC9",
+    "PA8": "PA8",
+    "PA9": "PA9_USB_VBUSDET",
+    "PA10": "PA10",
+    "PA11": "PA11_USB_DM",
+    "PA12": "PA12_USB_DP",
+    "PA13": "PA13_SWDIO",
+    "PH3": "PH3",
+    "PA14": "PA14_SWCLK",
+    "PA15": "PA15",
+    "PC10": "PC10_ETH_TXD0",
+    "PC11": "PC11",
+    "PC12": "PC12",
+    "PD0": "PD0",
+    "PD1": "PD1_ETH_CRS_DV",
+    "PD2": "PD2_USER_KEY",
+    "PD3": "PD3",
+    "PD4": "PD4",
+    "PD5": "PD5",
+    "PD6": "PD6",
+    "PD7": "PD7",
+    "PB3": "PB3_SWO",
+    "PB4": "PB4",
+    "PB5": "PB5",
+    "PB6": "PB6",
+    "PB7": "PB7",
+    "PH2": "PH2_BOOT0",
+    "PB8": "PB8",
+    "PB9": "PB9",
+    "PE0": "PE0",
+    "PE1": "PE1"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "checked_at": "2026-10-18T22:06:11",
+  "status": "failed",
+  "erc_errors": 3,
+  "erc_warnings": 2,
+  "additional_audit_status": "failed_at_USB_DP_connection_check",
+  "additional_audit_first_failure": {
+    "J2.A6": "unconnected-(J2-D+-PadA6)",
+    "J2.B6": "Net-(J2-D+-PadB6)",
+    "U3.3": "Net-(J2-D+-PadB6)"
+  },
+  "affected_connections": [
+    "J2.A6 USB D+",
+    "U2.1 AP63203 feedback"
+  ],
+  "previous_successful_audit": "verification_A2_previous.json",
+  "note": "Previous 221-check success is historical. The current saved schematic does not pass the recheck. No schematic or PCB edits were made while publishing."
+}

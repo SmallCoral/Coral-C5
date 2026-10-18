@@ -1,0 +1,450 @@
+===== PDF PAGE 1 =====
+ AP63203WU-EVM 
+32V, 2A, Synchronous DC-DC Buck Converter 
+With Enhanced EMI Reduction 
+ 
+ 
+AP63203WU-EVM 
+Rev. 2 
+1 of 8 
+www.diodes.com  
+July 2023 
+© Diodes Incorporated 
+ 
+DESCRIPTION 
+ 
+  The AP63203 is a 2A, synchronous buck 
+converter with a wide input voltage range of 
+3.8V to 32V and fully integrates a 125mΩ 
+high-side power MOSFET and a 68mΩ low-
+side power MOSFET to provide high -
+efficiency step-down DC-DC conversion. 
+ 
+The AP63203 device is easily used by 
+minimizing the external component count 
+due to its adoption of peak current mode 
+control along with its integrated 
+compensation network. 
+ 
+The AP63203 is  a fixed output buck 
+converter with electromagnetic interference 
+(EMI) reduction.  The converter features 
+frequency spread spectrum (FSS) with a 
+switching frequency jitter of ±6%, which 
+reduces EMI by not allowing emitted energy 
+to stay in any one frequency for a significant 
+period of time. It also has a proprietary gate 
+driver scheme to resist switching node 
+ringing without sacrificing MOSFET turn -on 
+and turn -off times, which further reduces 
+high-frequency radiated EMI noise caused 
+by MOSFET switching. 
+ 
+The device is available in the low-profile, 
+TSOT26 package. 
+ 
+ 
+ 
+ 
+ 
+FEATURES 
+   
+   VIN 3.8V to 32V 
+ 2A Continuous Output Current 
+ 0.8V ± 1% Reference Voltage 
+ 22µA Ultralow Quiescent Current 
+(Pulse Frequency Modulation) 
+ 1.1MHz Switching Frequency 
+ Supports Pulse Frequency 
+Modulation (PFM) and Pulse 
+Width Modulation (PWM)  
+ Proprietary Gate Driver Design for 
+Best EMI Reduction 
+ Frequency Spread Spectrum 
+(FSS) to Reduce EMI 
+ Low-Dropout (LDO) Mode 
+ Precision Enable Threshold to 
+Adjust UVLO 
+ Protection Circuitry 
+o Undervoltage Lockout 
+(UVLO) 
+o Cycle-by-Cycle Peak 
+Current Limit 
+o Thermal Shutdown 
+ 
+ 
+===== PDF PAGE 2 =====
+ AP63203WU-EVM 
+32V, 2A, Synchronous DC-DC Buck Converter 
+With Enhanced EMI Reduction 
+ 
+ 
+AP63203WU-EVM 
+Rev. 2 
+2 of 8 
+www.diodes.com  
+July 2023 
+© Diodes Incorporated 
+ 
+ 
+APPLICATIONS 
+ 
+ 12V and 24V Distributed Power Bus Supplies 
+ Flat Screen TV Sets and Monitors 
+ Power Tools and Laser Printers 
+ White Goods and Small Home Appliances 
+ FPGA, DSP, and ASIC Supplies 
+ Home Audio 
+ Network Systems 
+ Set Top Boxes 
+ Gaming Consoles 
+ Consumer Electronics 
+ 
+FUNCTIONAL BLOCK   
+ 
+ 
+ 
+ 
+0.4V
+0.8V
+1.1V    
++
+-
++
+-
++
+-
+-
++
+0.88V
+5V
++
+0.8V
+Internal SS
+Error
+Amplifier
+OVP
+PWM
+Comparator
+Oscillator
+1.MHz
++
+Logic
+-
++
+    
+Ref OCP
+7.6nF
+18k
+SE = 0.9V/T
+RT = 0.xxV/A
+UVP
+HS
+LS
+1
+2
+EN
+FB
+4
+GND
+5
+SW
+6
+BST
+3
+VIN
+gm
+20k
++
+-
+Internal 
+Reference
+VCC 
+Regulator
+ON
+1.18V
+1.5uA 4uA
+COMP
+ 
+Figure 1. Functional Block Diagram 
+===== PDF PAGE 3 =====
+ AP63203WU-EVM 
+32V, 2A, Synchronous DC-DC Buck Converter 
+With Enhanced EMI Reduction 
+ 
+ 
+AP63203WU-EVM 
+Rev. 2 
+3 of 8 
+www.diodes.com  
+July 2023 
+© Diodes Incorporated 
+ 
+ 
+ABSOLUTE MAXIMUM RATINGS 
+ 
+Symbol Parameter Rating Unit 
+VIN Supply Voltage -0.3 to +35.0 (DC) V -0.3 to +40.0 (400ms) 
+VSW Switch Node Voltage -1.0 to VIN + 0.3 (DC) V -2.5 to VIN + 2.0 (20ns) 
+VBST Bootstrap Voltage VSW - 0.3 to VSW + 6.0 V 
+VFB Feedback Voltage -0.3 to +6.0 V 
+VEN Enable/UVLO Voltage -0.3 to +35.0 V 
+TST Storage Temperature -65 to +150 °C 
+TJ Junction Temperature +150 °C 
+TL Lead Temperature +260 °C 
+ESD Susceptibility  
+HBM Human Body Mode 2000 V 
+CDM Charge Device Model 1000 V 
+ 
+RECOMMENDED OPERATING CONDITIONS 
+  
+Symbol Parameter Min Max Unit 
+VIN Supply Voltage 3.8 32 V 
+TA Operating Ambient Temperature Range -40 +85 °C 
+TJ Operating Junction Temperature Range -40 +125 °C 
+ 
+ 
+ 
+===== PDF PAGE 4 =====
+ AP63203WU-EVM 
+32V, 2A, Synchronous DC-DC Buck Converter 
+With Enhanced EMI Reduction 
+ 
+ 
+AP63203WU-EVM 
+Rev. 2 
+4 of 8 
+www.diodes.com  
+July 2023 
+© Diodes Incorporated 
+ 
+ 
+EVALUATION BOARD 
+ 
+ 
+Figure 2. AP63203WU-EVM 
+ 
+QUICK START GUIDE 
+The AP63203WU-EVM has a simple layout and allows access to the appropriate signals 
+through test points.  To evaluate the performance of the AP63203WU, follow the procedure 
+below: 
+ 
+1. For evaluation board configured at VOUT=3.3V, connect a power supply to the input terminals 
+VIN and GND. Set VIN to 12V. 
+2. Connect the positive terminal of the electronic load to VOUT and negative terminal to GND. 
+3. For Enable, place a jumper to “H” position to enable IC.  Jump to “L” position to disable IC.  
+ 
+4. The evaluation board should now power up with a 3.3V output voltage.  
+5. Check for the proper output voltage of 3.3V (±1%) at the output terminals VOUT and GND. 
+Measurement can also be done with a multimeter with the positive and negative leads 
+between VOUT and GND. 
+6. Set the load to 2A through the electronic load. Check for the stable operation of the SW 
+signal on the oscilloscope. Measure the switching frequency.  
+ 
+===== PDF PAGE 5 =====
+ AP63203WU-EVM 
+32V, 2A, Synchronous DC-DC Buck Converter 
+With Enhanced EMI Reduction 
+ 
+ 
+AP63203WU-EVM 
+Rev. 2 
+5 of 8 
+www.diodes.com  
+July 2023 
+© Diodes Incorporated 
+ 
+MEASUREMENT/PERFORMANCE GUIDELINES: 
+ 
+1) When measuring the output voltage ripple, maintain the shortest possible ground lengths 
+on the oscilloscope probe.  Long ground leads can erroneously inject high frequency 
+noise into the measured ripple.  
+2) For efficiency measurements, connect an ammeter in series with the input supply to 
+measure the input current. Connect an electronic load to the output for output current. 
+ 
+SETTING OUTPUT VOLTAGE: 
+ 
+The AP63203 is fixed output buck converters. The output voltage is 3.3V. Connect VFB pin to 
+output directly as schematic shown. 
+ 
+ 
+EVALUATION BOARD SCHEMATIC 
+VIN
+BS
+LX
+FB
+L1
+C1~3
+GND
+C6~8  
+    
+VOUT
+AP63203
+C5
+EN
+VIN
+R1
+R2
+R3
+H
+EN
+L
+R4
+C4
+J1
+ 
+Figure 3. AP63203WU-EVM Schematic 
+ 
+===== PDF PAGE 6 =====
+ AP63203WU-EVM 
+32V, 2A, Synchronous DC-DC Buck Converter 
+With Enhanced EMI Reduction 
+ 
+ 
+AP63203WU-EVM 
+Rev. 2 
+6 of 8 
+www.diodes.com  
+July 2023 
+© Diodes Incorporated 
+ 
+ 
+BILL OF MATERIALS for AP63203WU-EVM (VOUT=3.3V) 
+ 
+Item Value Type Rating Description Description 
+C2 10uF X5R/X7R, 
+Ceramic/1206 35V Input CAP  
+C3 0.1uF X5R/X7R, 
+Ceramic/0603 50V Input CAP Würth PART 
+885 012 206 095 
+C4 100pF 0603 100V Feedback CAP Würth PART 
+885 012 206 102 
+C5 0.1uF X5R/X7R, 
+Ceramic/0603 50V Bootstrap CAP Würth PART 
+885 012 206 095 
+C6 & C7 22uF X5R/X7R, 
+Ceramic/1206 25V Output CAP  
+L1 6.8uH 6060 5.0A Inductor Würth PART 
+744 393 460 68 
+R3 0 0603 1% Bootstrap RES  
+U1  AP63203WU  TSOT26 Diodes Inc 
+ 
+TYPICAL PERFORMANCE CHARACTERISTICS 
+ 
+10 100 1000
+60
+65
+70
+75
+80
+85
+90
+95
+100
+ 
+ 
+Efficiency (%)
+Output Current (mA)
+ Vin=12V, Vo=3.3V  
+Figure 4. Efficiency for VIN=12V, VOUT= 3.3V 
+===== PDF PAGE 7 =====
+ AP63203WU-EVM 
+32V, 2A, Synchronous DC-DC Buck Converter 
+With Enhanced EMI Reduction 
+ 
+ 
+AP63203WU-EVM 
+Rev. 2 
+7 of 8 
+www.diodes.com  
+July 2023 
+© Diodes Incorporated 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 5. Output Ripple for VIN=12V, VOUT=3.3V, IOUT=2A 
+ 
+VSW (10V/div) 
+IL (1A/div) 
+VOUT_AC (20mV/div) 
+5µS/div 
+===== PDF PAGE 8 =====
+ AP63203WU-EVM 
+32V, 2A, Synchronous DC-DC Buck Converter 
+With Enhanced EMI Reduction 
+ 
+ 
+AP63203WU-EVM 
+Rev. 2 
+8 of 8 
+www.diodes.com  
+July 2023 
+© Diodes Incorporated 
+ 
+IMPORTANT NOTICE 
+ 
+1. DIODES INCORPORATED (Diodes) AND ITS SUBSIDIARIES MAKE NO WARRANTY OF ANY KIND, EXPRESS OR 
+IMPLIED, WITH REGARDS TO ANY INFORMATION CONTAINED IN THIS DOCUMENT, INCLUDING, BUT NOT LIMITED TO, 
+THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE OR NON -INFRINGEMENT OF 
+THIRD PARTY INTELLECTUAL PROPERTY RIGHTS (AND THEIR EQUIVALENTS UNDER THE LAWS OF ANY 
+JURISDICTION).   
+ 
+2. The Information contained herein is for information al purpose only and is provided only to illustrate the operation of 
+Diodes’ products described herein and application examples. Diodes does not assume any liability arising out of the applicati on or 
+use of this document or any product described herein. Thi s document is intended for skilled and technically trained engineering 
+customers and users who design with Diodes’ products. Diodes’ products may be used to facilitate safety -related applications; 
+however, in all instances customers and users are responsib le for (a) selecting the appropriate Diodes products for their 
+applications, (b) evaluating the suitability of Diodes’ products for their intended applications, (c) ensuring their applicat ions, which 
+incorporate Diodes’ products, comply the applicable lega l and regulatory requirements as well as safety and functional -safety 
+related standards, and (d) ensuring they design with appropriate safeguards (including testing, validation, quality control t echniques, 
+redundancy, malfunction prevention, and appropriat e treatment for aging degradation) to minimize the risks associated with their 
+applications.    
+ 
+3. Diodes assumes no liability for any application -related information, support, assistance or feedback that may be provided 
+by Diodes from time to time. Any c ustomer or user of this document or products described herein will assume all risks and liabilities 
+associated with such use, and will hold Diodes and all companies whose products are represented herein or on Diodes’ websites , 
+harmless against all damages and liabilities.   
+ 
+4. Products described herein may be covered by one or more United States, international or foreign patents and pending 
+patent applications. Product names and markings noted herein may also be covered by one or more United States, intern ational or 
+foreign trademarks and trademark applications. Diodes does not convey any license under any of its intellectual property rights or 
+the rights of any third parties (including third parties whose products and services may be described in this docu ment or on Diodes’ 
+website) under this document.   
+ 
+5. Diodes’ products are provided subject to Diodes’ Standard Terms and Conditions of Sale 
+(https://www.diodes.com/about/company/terms -and-conditions/terms-and-conditions-of-sales/) or other applicable terms. This 
+document does not alter or expand the applicable warranties provided by Diodes. Diodes does not warrant or accept any liabili ty 
+whatsoever in respect of any products purchased through unauthorized sales channel.   
+ 
+6. Diodes’ products and technology may not be used for or incorporated into any products or systems whose manufacture, 
+use or sale is prohibited under any applicable laws and regulati ons. Should customers or users use Diodes’ products in 
+contravention of any applicable laws or regulations, or for any unintended or unauthorized application, customers and users w ill (a) 
+be solely responsible for any damages, losses or penalties arising i n connection therewith or as a result thereof, and (b) indemnify 
+and hold Diodes and its representatives and agents harmless against any and all claims, damages, expenses, and attorney fees 
+arising out of, directly or indirectly, any claim relating to any noncompliance with the applicable laws and regulations, as well as any 
+unintended or unauthorized application.  
+ 
+7. While efforts have been made to ensure the information contained in this document is accurate, complete and current, it 
+may contain technical  inaccuracies, omissions and typographical errors. Diodes does not warrant that information contained in this 
+document is error -free and Diodes is under no obligation to update or otherwise correct this information. Notwithstanding the 
+foregoing, Diodes re serves the right to make modifications, enhancements, improvements, corrections or other changes without 
+further notice to this document and any product described herein. This document is written in English but may be translated into 
+multiple languages for reference. Only the English version of this document is the final and determinative format released by Diodes.  
+ 
+8. Any unauthorized copying, modification, distribution, transmission, display or other use of this document (or any portion 
+hereof) is prohibited. Diodes assumes no responsibility for any losses incurred by the customers or users or any third parties arising 
+from any such unauthorized use. 
+ 
+9. This Notice may be periodically updated with the most recent version available at https://www.diodes.com/about/company/terms -
+and-conditions/important-notice 
+ 
+ 
+The Diodes logo is a registered trademark of Diodes Incorporated in the United States and other countries.  
+All other trademarks are the property of their respective owners.  
+© 2023 Diodes Incorporated. All Rights Reserved.  
+   
+www.diodes.com 
+ 
