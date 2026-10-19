@@ -1,56 +1,30 @@
 # Coral-C5
 
-Coral-C5 是一块围绕 STM32C5A3VGT6 做的开发板。板上放了百兆网口、带外置天线接口的 Wi-Fi／蓝牙模块和 microSD 卡座，也把主控的 GPIO 引到了两组长排针上，方便后面接自己的电路。
+Coral-C5 现在分成核心板和扩展板。STM32C5A3VGT6、时钟、电源、USB 和几个常用按键留在 CoralC5-Core，网口、无线、SD 卡和四线 SWD 放到 CoralC5-Expansion。两块板通过 98 触点金手指连接，核心板可以单独做低负载调试，扩展板负责把外设接齐。
 
-目前原理图做到 A2，PCB 已经摆放器件并同步这版网络，还没有走线。固件保留了 STM32 的 CMake 工程，`main.c` 在系统初始化后进入空循环，网口、无线和 SD 卡的应用还要继续写。现在下载下来，可以接着画板和开发固件，实物功能还没有验证。
+当前硬件版本为 B1。原理图已拆成两套工程，PCB 做了公共板形、接口和初步器件摆放，尚未布线。Core 的复检连接问题列在下方。固件仍保留之前的生成工程，应用代码与端口配置还没有按 B1 完整接入。
 
-## 先打开哪里
-
-用 KiCad 10 打开 [硬件工程](Hardware/STM32C5A3VGT6/STM32C5A3VGT6.kicad_pro)。项目名叫 Coral-C5，硬件和固件里的文件名暂时保留主控料号，现有工程、脚本和库引用都能继续沿用。
-
-原理图一共七页。想快速看电路，可以先翻 [原理图 PDF](Hardware/STM32C5A3VGT6/docs/STM32C5A3VGT6_Schematic.pdf)；准备接线时，查 [排针表](Hardware/STM32C5A3VGT6/docs/header_pinout.csv) 和 [硬件说明](Hardware/STM32C5A3VGT6/README_原理图说明.md)。
-
-| 目录 | 放的东西 |
+| 要做什么 | 从这里打开 |
 | --- | --- |
-| `Hardware/STM32C5A3VGT6` | KiCad 工程、七页原理图和当前 PCB |
-| `Hardware/STM32C5A3VGT6/DevBoard.pretty`、`Models` | 本地封装和 3D 模型，复制工程时一起带上 |
-| `Hardware/STM32C5A3VGT6/docs` | PDF、BOM、针脚表、资料和检查记录 |
-| `Hardware/STM32C5A3VGT6/design_tools` | 原理图生成、引脚规划和检查脚本 |
-| `Firmware` | STM32 配置文件、CMake 工程及厂商驱动 |
+| 继续画核心板 | [CoralC5-Core](Hardware/CoralC5-Core/CoralC5-Core.kicad_pro) |
+| 继续画扩展板 | [CoralC5-Expansion](Hardware/CoralC5-Expansion/CoralC5-Expansion.kicad_pro) |
+| 查金手指和兼容边界 | [双板接口说明](Hardware/Shared/interface.md)、[98 触点表](Hardware/Shared/interface.csv) |
+| 查扩展排针 | [J8、J9 针脚表](Hardware/CoralC5-Expansion/docs/header_pinout.csv) |
+| 看电路 | [Core 原理图](Hardware/CoralC5-Core/docs/CoralC5-Core_Schematic.pdf)、[Expansion 原理图](Hardware/CoralC5-Expansion/docs/CoralC5-Expansion_Schematic.pdf) |
+| 接着写固件 | [固件说明](Firmware/README.md) |
 
-## 板上留了什么
+Core 沿用 Streamline 的 70.00×51.45mm 公共板形和 PCIe x8 形状的金手指，参照 H562 公开照片整理摆放。MCU 沿用 −45° 方向放在板中上部，复位与 BOOT 竖放在左上，状态灯与降压电源在右上，USB-C 从右侧接入。这里传的是 GPIO 和电源，不能插电脑 PCIe 插槽。Expansion 的 100×86mm 板框是本项目暂定尺寸，顶部放核心板插槽，左右各一组 2×24 排针，下方放 RJ45 和 microSD，右侧放外置天线无线模块。
 
-| 部分 | 当前设计 |
-| --- | --- |
-| 主控 | STM32C5A3VGT6，LQFP100 |
-| 网口 | LAN8720A、独立 50MHz 时钟、HR911105A 百兆 RJ45，无 PoE |
-| 无线 | ESP32-C3-MINI-1U-N4X，2.4GHz Wi-Fi 和 Bluetooth LE |
-| 存储 | microSD，走 SPI1，带插卡检测 |
-| USB | USB-C，全速设备接口，带数据线保护和 VBUS 检测 |
-| 扩展 | 左侧 J9、右侧 J8，各一组 2×24、2.54mm 排针 |
-| 调试 | J12 四线 SWD，JST XH 2.50mm 插座 |
-| 操作 | 主控复位、BOOT、用户按键，无线复位和下载按键，两颗用户 LED |
+板上保留 LAN8720A 百兆网口、ESP32-C3-MINI-1U 的 2.4GHz Wi-Fi 和 Bluetooth LE，以及走 SPI3 的 microSD。无线天线座使用 I-PEX MHF III，选尾线时要按这个规格核对。两组排针覆盖 86 路 GPIO，其中四路与晶体共用，经过默认不装的零欧电阻预留。
 
-两组排针一共覆盖 86 路 GPIO。82 路直接连出，另外四路与晶体共用，通过默认不装的零欧电阻预留。板载外设也会占用其中一部分引脚，接扩展模块前先看针脚表里的共用功能。
+四线 SWD 在 Expansion，1 至 4 脚依次为 **3V3／VTref、SWDIO、SWCLK、GND**，插座为 JST XH 2.50mm。Core 另留四个小测试点，Expansion 也留了 NRST 测试点。五个按键统一改成常见的两脚 3×6×2.5 贴片款，参考 SD-1107 图纸，实际本体为 6.1×3.6mm、高 2.5mm，购买或焊接前核对实物脚距。LED 按现有物料改成黄绿色电源灯和红色用户灯，保持 0603 封装与 1kΩ 限流。
 
-J12 从 1 脚到 4 脚依次为 **3V3／VTref、SWDIO、SWCLK、GND**。它没有 NRST 和 SWO，调试时需要复位可以按 SW1。这里选用的是实际间距 2.50mm 的 XH 插座，买线束时按封装尺寸核对。
+整机从 Expansion 的 J1 输入稳压 5V、2A。Core 的 U2 和 Expansion 的 U6 分别降压，两个 3.3V 输出各带自己的负载。金手指上的 3V3 来自 Core，给调试参考和少量扩展负载使用，外接负载预算合计 100mA。USB 供电跳帽默认断开，闭合后供低负载调试使用；插拔核心板前先断电。
 
-## 供电和天线先看这两处
+2026 年 10 月 19 日清理后重新检查，Expansion 的 ERC 为 0 错误、0 警告，原理图与 PCB 一致性问题为 0。Core 得到 3 个错误、2 个警告，涉及 USB-C 的 D+ 和 U2 的 FB 连接，另有 4 个原理图与 PCB 网络一致性问题。恢复清理前的完整符号库后结果相同，原理图与 PCB 的文件内容均未改动；旧的零错误报告不再作为当前通过记录。
 
-整板主电源从 J1 接入，1 脚为稳压 5V，2 脚为 GND，按 2A 电源准备。板上用 AP63203 降到 3.3V。USB 供电跳线 JP1 默认断开，闭合后供低负载调试使用；网口和无线一起工作时，从 J1 供电。
+额外检查覆盖全部 100 个 MCU 引脚、86 路 GPIO、98 个触点、供电隔离和封装网络，共通过 1780 项，8 项未通过，集中在上述 Core 连接及其一致性检查。板级 DRC 仍有 5 处原库封装的孔到铜间距问题，Core 的 USB-C 占 4 处，Expansion 的母座占 1 处；未布线连接项分别为 212 和 316。详细记录在两套工程的 docs/verification.json、docs/drc.json 和 [共同检查记录](Hardware/Shared/verification.json)，还不能直接拿去制板。
 
-无线模块已经带天线座，需要另配 2.4GHz、50Ω 的外置天线，插头选 **I-PEX MHF III**。常见较大号 U.FL 尾线插不上这个座。ESP32-C3 支持低功耗蓝牙，经典蓝牙不在这块板的能力范围内。
+硬件目录只保留 Core、Expansion 和 Shared。两块板各自带着实际使用的本地封装与模型，共同针脚表、检查工具和厂家资料放在 Shared。固件的配置、源码与厂商支持包保留在 Firmware。复制单块板工程时，把它的 DevBoard.pretty、DevBoard.kicad_sym、Models 及库表一起带上。第三方来源见 [资源说明](THIRD_PARTY.md)。
 
-## 接着写固件
-
-工程入口和构建命令放在 [固件说明](Firmware/README.md)。A2 里，无线 AT 串口使用 USART3 的 PB10／PC4，SD 卡使用 SPI1 的 PA5／PA6／PA7。完整端口分配以 [硬件说明里的功能表](Hardware/STM32C5A3VGT6/README_原理图说明.md#mcu-功能分配) 为准。
-
-先把供电、时钟和 SWD 调通，再逐个接入外设会比较容易定位问题。目前没有已经跑通的网络协议栈、ESP-AT 应用或 SD 文件系统示例。
-
-## 检查到了哪一步
-
-本次重新检查得到 **3 个 ERC 错误、2 个警告**，涉及 USB-C 的 A6 和降压芯片的 FB 引脚连接，问题尚未修复。额外连接检查也在 USB D+ 处停止，见 [ERC 报告](Hardware/STM32C5A3VGT6/docs/erc.json) 和 [检查明细](Hardware/STM32C5A3VGT6/docs/verification.json)。这些检查能发现一部分静态连接问题，实物上电、通信、射频和温升还要等首板验证。
-
-3D 模型里，U4、J3、Y3 使用了明确标注的通用外形。需要确认外壳或装配空间时，仍要回到厂家尺寸图。当前 PCB 未布线，也没有完成板级 DRC、信号完整性和制板检查。
-
-第三方代码和资源的来源见 [资源说明](THIRD_PARTY.md)。
+原单板及清理前的完整快照已备份到项目同级的 Coral-C5-archive 目录，归档时核对过原 PCB 哈希。旧单板、一次性生成脚本、历史缓存和临时预览已从当前项目移除，后续直接用 KiCad 修改两套 B1 工程。

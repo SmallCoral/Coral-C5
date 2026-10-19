@@ -17,8 +17,12 @@ ST 设备支持包、HAL 和系统调用代码保留了原文件头及随附许�
 
 ## 元件库和资料
 
-本地库的大部分通用符号、封装与外形模型来自 KiCad 安装库。无线模块的封装和 STEP 来自 [Espressif KiCad 库](https://github.com/espressif/kicad-libraries)。项目把模型路径改成了相对路径，相关来源记录和模块库文件保存在 `Hardware/STM32C5A3VGT6/docs/library_sources`。
+本地库的大部分通用符号、封装与外形模型来自 KiCad 安装库。无线模块的封装和 STEP 来自 [Espressif KiCad 库](https://github.com/espressif/kicad-libraries)。项目把模型路径改成了相对路径，当前使用的封装、符号和模型分别保存在两块板的本地库中，资料入口见 [厂家资料](Hardware/Shared/sources/README.md)。
 
-U4、J3、Y3 的 `GENERIC_` 模型是通用外形替代，具体限制写在 [硬件说明](Hardware/STM32C5A3VGT6/README_原理图说明.md#校验结果与模型说明) 中。它们不能代替厂家的精确结构模型。
+B1 的 U4、J3、Y3 以及 SW1 至 SW5 的 `GENERIC_` 模型是通用外形替代，具体限制写在 [双板说明](Hardware/Shared/interface.md) 中。它们不能代替厂家的精确结构模型。分立 LED 使用 KiCad 原模型，按用户现有颜色调整了显示材质，几何尺寸未改。
 
-`docs/sources` 保存了设计时使用的厂家资料及文本提取结果，便于复核原理图检查脚本。手册、产品图纸和其中的内容归原权利人所有。关键版本、章节和原始链接列在 [资料依据](Hardware/STM32C5A3VGT6/README_原理图说明.md#资料依据) 中。
+Streamline 公共符号、板框金手指封装、母座封装及 STEP 来自 [CurrentMakers 官方库](https://github.com/currentmakers/streamline_kicad_libraries/tree/27dc9a9413d3e3f1fc1cdf63371ded3b01293c0f)，保留了 [MIT 许可证](Hardware/Shared/Streamline/LICENSE)，版权归 CurrentMakers，2026。项目对资源作了名称和模型路径本地化，移除未设置的丝印变量，接口符号按 C5A3 实际引脚重新绘制。母座封装中的原始 UUID 与几何尺寸保持原样。
+
+新两脚按键封装与通用外形按 [SD-1107 产品页](https://sungmun.cn/qingchukaiguan/qingchu3625liangjiaotiepiananj.html) 中的厂家图纸绘制。图纸原件保存在 Hardware/Shared/sources，版权归原权利人所有。板形摆放参考了 STM32World 公开的 H562 照片和 C551、H562 原理图，来源记录保存在 Hardware/Shared/Streamline。
+
+`Hardware/Shared/sources` 保存了设计时使用的厂家资料，并保留 DS15137 的文本提取结果供检查脚本使用。手册、产品图纸和其中的内容归原权利人所有。关键版本、章节和原始链接列在 [资料依据](Hardware/Shared/sources/README.md) 中。

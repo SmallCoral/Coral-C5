@@ -1,92 +1,0 @@
-===== PDF PAGE 1 =====
-Electronics Company Limited 
-/g53/g53 /g53 /g53 /g53 /g53
-for 10/100Base-T NIC Applications 
-with Integrated Magnetics and LED 
-Single Port RJ45 Connector 
-HR911105A 
-Electrical Specification @25° C
-Schematics 
-Address: No.16, Industrial Road Central, Industrial  Zone, Xiaolan Town, 
-Zhongshan City, Guangdong Province, China 
-Tel: (0760)22126805 22132332  Fax: (0760)22132339  Post code: 528416 
-E-Mail: sales@hanrun.com   http: //www.hanrun.com 
-Specifications subject to change without notice . R efer to the approval sheet for lastly edition. 
-===== PDF PAGE 2 =====
-	
-		 
-55 5 5 5 5
-		
- 
-	 
- !!!"# 
-		
-	
-$ 
-#
-
-$%&!'()
-	()
-	 *(+	,( 
-*
-	(-).	(	 
-,$/"0'"122!2'3"22!4244256$/"0'"122!4244  
-$23!' 
-7	$
-
-8)&$99&)& 
-	:		
-
-);<	)	& :.
-:
-		& 
-===== PDF PAGE 3 =====
-Electronics Company Limited 
-/g53/g53 /g53 /g53 /g53 /g53
-with Integrated Magnetics and LED 
-Single Port RJ45 Connector 
-HR911105A 
-Address: No.16, Industrial Road Central, Industrial  Zone, Xiaolan Town, 
-Zhongshan City, Guangdong Province, China 
-Tel: (0760)22126805 22132332  Fax: (0760)22132339  Post code: 528416 
-E-Mail: sales@hanrun.com   http: //www.hanrun.com 
-Specifications subject to change without notice . R efer to the approval sheet for lastly edition. 
-Suggested Panel Cutout: 
-PCB Layout: 
-===== PDF PAGE 4 =====
-	
- 
-
- 
-55 5 5 5 5
- 
-	  
-!"###$ % 
- 
-&
-	 
-%'(#)*+*+, *-.* 
-,*/+0* 
-.1$2)$344#4)5$ 44#64664781$2)$344#6466"  45#) 
-9:+(
-;;(+( 
-	
-+<=+( 
-
-0( 
-===== PDF PAGE 5 =====
-X-ON Electronics
- 
-Largest Supplier of Electrical and Electronic Components
- 
-Click to view similar products for Modular Connectors / Ethernet Connectors category:
- 
-Click to view products by  HanRun manufacturer:  
- 
-Other Similar products are found below :  
-8949-H88/06BLKA/SN  74441-0010/BKN  PHP-6P6C-5  GAX-3-66  GAX-8-62  GDCX-PN-66  GLX-A-44  GLX-N-1010M-BLK  GMX-
-SMT4-N-88  GSGX-N-2-88  GSGX-N-4-88  GSX-NS2-88-3.05  GSX-NS-88-3.68  PT-108A-8C-UL  PTS-J531-8CS-50UL  1-1775629-2  A-
-2014-0-4  GWLX-S9-88-YG  DC-1021-8-WH-6  1300530003  1324640-4  RJ11FTVC2G  RJ11FTVC2N  RJFTVX2SA1G  132764-001 
-1413235  MPS88RX-5000  E5288-S000K3-L  155302-001  AX101050  AX101063  AX101065  AX101072  AX101307  AX101314  AX101315
-AX101318  AX102271  AX102288  AX102651  AX102660  HXJ5EOR  J0012D21NL  J0026D01ENL  PC4D0018P  8949-B88/6  2-6609208-5 
-937-SP-3088-2PC-A192  303066VFL  303068V  

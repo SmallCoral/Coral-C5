@@ -42,14 +42,7 @@ compile_commands.json
 *.pem
 *.key
 
-# Design history and intermediate exports stay on this machine
-Hardware/STM32C5A3VGT6/docs/before_layout_remap/
-Hardware/STM32C5A3VGT6/docs/initial_*
-Hardware/STM32C5A3VGT6/docs/reference_netlists/
-Hardware/STM32C5A3VGT6/docs/original_project/*.kicad_sch
-Hardware/STM32C5A3VGT6/docs/previews/HR_*.png
-Hardware/STM32C5A3VGT6/docs/previews/page_*.png
-Hardware/STM32C5A3VGT6/docs/previews/svg/
-Hardware/STM32C5A3VGT6/docs/layout_review/saved_placement.pdf
-Hardware/STM32C5A3VGT6/docs/layout_review/saved_placement.png
+# Rendered review intermediates; deliverable PDFs and board previews are retained
+Hardware/*/docs/previews/
+Hardware/Shared/sources/*_drawing.png
 

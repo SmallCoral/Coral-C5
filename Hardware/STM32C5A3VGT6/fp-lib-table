@@ -1,3 +1,0 @@
-(fp_lib_table
- (lib (name "DevBoard")(type "KiCad")(uri "${KIPRJMOD}/DevBoard.pretty")(options "")(descr "Project footprints with portable model bindings"))
-)

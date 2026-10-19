@@ -1,0 +1,528 @@
+{
+  "project": "CoralC5-Core",
+  "erc_errors": 3,
+  "erc_warnings": 2,
+  "schematic_parity_issues": 4,
+  "physical_footprints": 55,
+  "mounted_components": 50,
+  "model_bound_components": 50,
+  "bare_board_features": [
+    "J13",
+    "TP1",
+    "TP2",
+    "TP3",
+    "TP4"
+  ],
+  "generic_envelope_models": [
+    "SW1",
+    "SW2",
+    "SW5"
+  ],
+  "schematic_pages": 4,
+  "stage": "unrouted placement template",
+  "remaining_erc": [
+    {
+      "description": "未连接的连线端点",
+      "items": [
+        {
+          "description": "水平线, 长度 0.4826 mm",
+          "pos": {
+            "x": 0.5842,
+            "y": 1.8542
+          },
+          "uuid": "71f9f74c-ca72-58b2-83f5-9912e04be5fa"
+        }
+      ],
+      "severity": "warning",
+      "type": "unconnected_wire_endpoint"
+    },
+    {
+      "description": "未连接的连线端点",
+      "items": [
+        {
+          "description": "水平线, 长度 0.5588 mm",
+          "pos": {
+            "x": 1.4986,
+            "y": 0.635
+          },
+          "uuid": "97cb10ee-b843-502e-8d94-684e2896b58c"
+        }
+      ],
+      "severity": "warning",
+      "type": "unconnected_wire_endpoint"
+    },
+    {
+      "description": "Pin not connected",
+      "items": [
+        {
+          "description": "Symbol J2 引脚 A6 [D+, Bidirectional, Line]",
+          "pos": {
+            "x": 0.5842,
+            "y": 1.8542
+          },
+          "uuid": "01aa67de-ecb9-5381-8dea-d7869c974bb6"
+        }
+      ],
+      "severity": "error",
+      "type": "pin_not_connected"
+    },
+    {
+      "description": "Pin not connected",
+      "items": [
+        {
+          "description": "Symbol U2 引脚 1 [FB, Input, Line]",
+          "pos": {
+            "x": 1.4986,
+            "y": 0.635
+          },
+          "uuid": "843d792a-9bdb-530f-afeb-f238caf29142"
+        }
+      ],
+      "severity": "error",
+      "type": "pin_not_connected"
+    },
+    {
+      "description": "Input pin not driven by any Output pins",
+      "items": [
+        {
+          "description": "Symbol U2 引脚 1 [FB, Input, Line]",
+          "pos": {
+            "x": 1.4986,
+            "y": 0.635
+          },
+          "uuid": "843d792a-9bdb-530f-afeb-f238caf29142"
+        }
+      ],
+      "severity": "error",
+      "type": "pin_not_driven"
+    }
+  ],
+  "remaining_drc": [
+    {
+      "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2500 mm; 实际 0.1944 mm)",
+      "items": [
+        {
+          "description": "F.Cu 上 J2 的焊盘 A1 [GND]",
+          "pos": {
+            "x": 133.109999,
+            "y": 88.7
+          },
+          "uuid": "a83d8fff-e698-441e-8fd4-b1a02699c892"
+        },
+        {
+          "description": "J2 的 NPTH 焊盘",
+          "pos": {
+            "x": 134.184999,
+            "y": 88.39
+          },
+          "uuid": "5c6b3a6e-4b3f-4399-b1c8-012c5de03046"
+        }
+      ],
+      "severity": "error",
+      "type": "hole_clearance"
+    },
+    {
+      "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2500 mm; 实际 0.1944 mm)",
+      "items": [
+        {
+          "description": "F.Cu 上 J2 的焊盘 B12 [GND]",
+          "pos": {
+            "x": 133.109999,
+            "y": 88.7
+          },
+          "uuid": "fde48006-4262-49d1-bfe3-0fb60ec51857"
+        },
+        {
+          "description": "J2 的 NPTH 焊盘",
+          "pos": {
+            "x": 134.184999,
+            "y": 88.39
+          },
+          "uuid": "5c6b3a6e-4b3f-4399-b1c8-012c5de03046"
+        }
+      ],
+      "severity": "error",
+      "type": "hole_clearance"
+    },
+    {
+      "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2500 mm; 实际 0.1944 mm)",
+      "items": [
+        {
+          "description": "F.Cu 上 J2 的焊盘 A12 [GND]",
+          "pos": {
+            "x": 133.109999,
+            "y": 82.3
+          },
+          "uuid": "0df3c0f3-746a-4e90-8a30-845258cc7a2b"
+        },
+        {
+          "description": "J2 的 NPTH 焊盘",
+          "pos": {
+            "x": 134.184999,
+            "y": 82.61
+          },
+          "uuid": "06b7a89a-2d9b-4eee-b739-4e65e8c00810"
+        }
+      ],
+      "severity": "error",
+      "type": "hole_clearance"
+    },
+    {
+      "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2500 mm; 实际 0.1944 mm)",
+      "items": [
+        {
+          "description": "F.Cu 上 J2 的焊盘 B1 [GND]",
+          "pos": {
+            "x": 133.109999,
+            "y": 82.3
+          },
+          "uuid": "df007aa5-3db8-4cca-8805-e48466a9a07c"
+        },
+        {
+          "description": "J2 的 NPTH 焊盘",
+          "pos": {
+            "x": 134.184999,
+            "y": 82.61
+          },
+          "uuid": "06b7a89a-2d9b-4eee-b739-4e65e8c00810"
+        }
+      ],
+      "severity": "error",
+      "type": "hole_clearance"
+    }
+  ],
+  "unconnected_items": 212,
+  "resources": {
+    "C1": {
+      "footprint": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/C_0603_1608Metric.step"
+      ]
+    },
+    "C2": {
+      "footprint": "DevBoard:Capacitor_SMD__C_1206_3216Metric",
+      "models": [
+        "${KIPRJMOD}/Models/C_1206_3216Metric.step"
+      ]
+    },
+    "C3": {
+      "footprint": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/C_0603_1608Metric.step"
+      ]
+    },
+    "C4": {
+      "footprint": "DevBoard:Capacitor_SMD__C_1206_3216Metric",
+      "models": [
+        "${KIPRJMOD}/Models/C_1206_3216Metric.step"
+      ]
+    },
+    "C5": {
+      "footprint": "DevBoard:Capacitor_SMD__C_1206_3216Metric",
+      "models": [
+        "${KIPRJMOD}/Models/C_1206_3216Metric.step"
+      ]
+    },
+    "C6": {
+      "footprint": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/C_0603_1608Metric.step"
+      ]
+    },
+    "D2": {
+      "footprint": "DevBoard:Diode_SMD__D_SMA",
+      "models": [
+        "${KIPRJMOD}/Models/D_SMA.step"
+      ]
+    },
+    "J2": {
+      "footprint": "DevBoard:Connector_USB__USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
+      "models": [
+        "${KIPRJMOD}/Models/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step"
+      ]
+    },
+    "JP1": {
+      "footprint": "DevBoard:Connector_PinHeader_2.54mm__PinHeader_1x02_P2.54mm_Vertical",
+      "models": [
+        "${KIPRJMOD}/Models/PinHeader_1x02_P2.54mm_Vertical.step"
+      ]
+    },
+    "L1": {
+      "footprint": "DevBoard:Inductor_SMD__L_Bourns_SRN6045TA",
+      "models": [
+        "${KIPRJMOD}/Models/L_Bourns_SRN6045TA.step"
+      ]
+    },
+    "R1": {
+      "footprint": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/R_0603_1608Metric.step"
+      ]
+    },
+    "R2": {
+      "footprint": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/R_0603_1608Metric.step"
+      ]
+    },
+    "R3": {
+      "footprint": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/R_0603_1608Metric.step"
+      ]
+    },
+    "R4": {
+      "footprint": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/R_0603_1608Metric.step"
+      ]
+    },
+    "R52": {
+      "footprint": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/R_0603_1608Metric.step"
+      ]
+    },
+    "R53": {
+      "footprint": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/R_0603_1608Metric.step"
+      ]
+    },
+    "U2": {
+      "footprint": "DevBoard:Package_TO_SOT_SMD__TSOT-23-6",
+      "models": [
+        "${KIPRJMOD}/Models/TSOT-23-6.step"
+      ]
+    },
+    "U3": {
+      "footprint": "DevBoard:Package_TO_SOT_SMD__SOT-23-6",
+      "models": [
+        "${KIPRJMOD}/Models/SOT-23-6.step"
+      ]
+    },
+    "C7": {
+      "footprint": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/C_0603_1608Metric.step"
+      ]
+    },
+    "C8": {
+      "footprint": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/C_0603_1608Metric.step"
+      ]
+    },
+    "C9": {
+      "footprint": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/C_0603_1608Metric.step"
+      ]
+    },
+    "C10": {
+      "footprint": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/C_0603_1608Metric.step"
+      ]
+    },
+    "C11": {
+      "footprint": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/C_0603_1608Metric.step"
+      ]
+    },
+    "C12": {
+      "footprint": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/C_0603_1608Metric.step"
+      ]
+    },
+    "C13": {
+      "footprint": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/C_0603_1608Metric.step"
+      ]
+    },
+    "C14": {
+      "footprint": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/C_0603_1608Metric.step"
+      ]
+    },
+    "C15": {
+      "footprint": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/C_0603_1608Metric.step"
+      ]
+    },
+    "C16": {
+      "footprint": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/C_0603_1608Metric.step"
+      ]
+    },
+    "C17": {
+      "footprint": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/C_0603_1608Metric.step"
+      ]
+    },
+    "C18": {
+      "footprint": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/C_0603_1608Metric.step"
+      ]
+    },
+    "C19": {
+      "footprint": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/C_0603_1608Metric.step"
+      ]
+    },
+    "C20": {
+      "footprint": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/C_0603_1608Metric.step"
+      ]
+    },
+    "R5": {
+      "footprint": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/R_0603_1608Metric.step"
+      ]
+    },
+    "R6": {
+      "footprint": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/R_0603_1608Metric.step"
+      ]
+    },
+    "R7": {
+      "footprint": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/R_0603_1608Metric.step"
+      ]
+    },
+    "SW1": {
+      "footprint": "DevBoard:SW_SD1107_2P_6x3_H2.5",
+      "models": [
+        "${KIPRJMOD}/Models/GENERIC_SD1107_H2.5.wrl"
+      ]
+    },
+    "SW2": {
+      "footprint": "DevBoard:SW_SD1107_2P_6x3_H2.5",
+      "models": [
+        "${KIPRJMOD}/Models/GENERIC_SD1107_H2.5.wrl"
+      ]
+    },
+    "U1": {
+      "footprint": "DevBoard:Package_QFP__LQFP-100_14x14mm_P0.5mm",
+      "models": [
+        "${KIPRJMOD}/Models/LQFP-100_14x14mm_P0.5mm.step"
+      ]
+    },
+    "Y1": {
+      "footprint": "DevBoard:Crystal__Crystal_SMD_3225-4Pin_3.2x2.5mm",
+      "models": [
+        "${KIPRJMOD}/Models/Crystal_SMD_3225-4Pin_3.2x2.5mm.step"
+      ]
+    },
+    "Y2": {
+      "footprint": "DevBoard:Crystal__Crystal_SMD_3215-2Pin_3.2x1.5mm",
+      "models": [
+        "${KIPRJMOD}/Models/Crystal_SMD_3215-2Pin_3.2x1.5mm.step"
+      ]
+    },
+    "D3": {
+      "footprint": "DevBoard:LED_0603_YellowGreen",
+      "models": [
+        "${KIPRJMOD}/Models/LED_0603_YellowGreen.step"
+      ]
+    },
+    "D4": {
+      "footprint": "DevBoard:LED_0603_Red",
+      "models": [
+        "${KIPRJMOD}/Models/LED_0603_Red.step"
+      ]
+    },
+    "J13": {
+      "footprint": "DevBoard:Streamline_Core_Edge",
+      "models": []
+    },
+    "R45": {
+      "footprint": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/R_0603_1608Metric.step"
+      ]
+    },
+    "R46": {
+      "footprint": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/R_0603_1608Metric.step"
+      ]
+    },
+    "R47": {
+      "footprint": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/R_0603_1608Metric.step"
+      ]
+    },
+    "R48": {
+      "footprint": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/R_0603_1608Metric.step"
+      ]
+    },
+    "R49": {
+      "footprint": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/R_0603_1608Metric.step"
+      ]
+    },
+    "R50": {
+      "footprint": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/R_0603_1608Metric.step"
+      ]
+    },
+    "R51": {
+      "footprint": "DevBoard:Resistor_SMD__R_0603_1608Metric",
+      "models": [
+        "${KIPRJMOD}/Models/R_0603_1608Metric.step"
+      ]
+    },
+    "SW5": {
+      "footprint": "DevBoard:SW_SD1107_2P_6x3_H2.5",
+      "models": [
+        "${KIPRJMOD}/Models/GENERIC_SD1107_H2.5.wrl"
+      ]
+    },
+    "TP1": {
+      "footprint": "DevBoard:TestPoint__TestPoint_Pad_D1.0mm",
+      "models": []
+    },
+    "TP2": {
+      "footprint": "DevBoard:TestPoint__TestPoint_Pad_D1.0mm",
+      "models": []
+    },
+    "TP3": {
+      "footprint": "DevBoard:TestPoint__TestPoint_Pad_D1.0mm",
+      "models": []
+    },
+    "TP4": {
+      "footprint": "DevBoard:TestPoint__TestPoint_Pad_D1.0mm",
+      "models": []
+    }
+  },
+  "passed_checks_shared_total": 1780,
+  "failed_checks_shared": [
+    "CoralC5-Core J2.A6 PCB net",
+    "CoralC5-Core J2.B6 PCB net",
+    "CoralC5-Core U2.1 PCB net",
+    "CoralC5-Core U3.3 PCB net",
+    "CoralC5-Core ERC clean",
+    "CoralC5-Core schematic parity clean",
+    "Core buck feedback",
+    "USB A6"
+  ]
+}

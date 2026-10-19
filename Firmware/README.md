@@ -1,6 +1,6 @@
 # Coral-C5 固件
 
-这里保留了 STM32C5A3VGT6 的配置文件和生成的 CMake 工程。当前 `main.c` 只调用 `mx_system_init()`，初始化成功后进入空循环。网口、ESP32-C3 和 microSD 的应用代码还没有接进去。
+这里保留了 STM32C5A3VGT6 的配置文件和生成的 CMake 工程。当前 `main.c` 只调用 `mx_system_init()`，初始化成功后进入空循环。硬件已拆成 B1 的 Core 和 Expansion，配置与应用尚未按这次端口分配重新生成，网口、ESP32-C3 和 microSD 的应用代码也还没有接进去。
 
 ## 文件放在哪里
 
@@ -24,8 +24,10 @@ cmake --build --preset debug_GCC_STM32C5A3VGT6
 
 ## 写外设代码前
 
-A2 原理图已经按器件位置调整过端口。无线 AT 串口用 USART3，PB10 发、PC4 收；PC5 控制 EN，PB0 控制 BOOT。SD 卡走 SPI1，PA5 为 SCK，PA6 为 MISO，PA7 为 MOSI，PA4 为片选，PA3 为卡检测。
+B1 无线 AT 串口改用 USART3 的 PD8 发、PD9 收，PD3 控制 EN，PD4 控制 BOOT。SD 卡改走 SPI3，PC10 为 SCK，PC11 为 MISO，PC12 为 MOSI，PA15 为片选，PH4 为卡检测。旧单板的 SPI1 和 PB10／PC4 串口分配不再适用。
 
-网口使用 RMII，PHY 地址为 0，独立振荡器提供 50MHz。PHY 中断 PH4、SD 检测 PA3 和用户按键 PD2 分别占用 EXTI4、EXTI3、EXTI2。其余引脚和时钟限制见 [硬件说明](../Hardware/STM32C5A3VGT6/README_原理图说明.md)。这些连接尚未在应用固件中逐项实现。
+网口使用 RMII，PHY 地址为 0，独立振荡器提供 50MHz。REF_CLK、MDIO、MDC 为 PA1、PA2、PC1，CRS_DV、RXD0、RXD1 为 PA7、PC4、PC5，TXD0、TX_EN、TXD1 为 PB12、PB13、PB15。PC4 的 RXD0 使用 AF12，PC5 的 RXD1 使用 AF13，其余以资料表核对结果为准。PHY 复位为 PE0，中断为 PE1。
+
+PHY 中断 PE1、SD 检测 PH4 和用户按键 PD2 分别占用 EXTI1、EXTI4、EXTI2。用户红灯使用 PE3，高电平点亮，黄绿色 D3 改为直接显示电源状态。其余引脚和时钟限制见 [双板接口说明](../Hardware/Shared/interface.md)。这些连接尚未在应用固件中逐项实现，本次没有编译或烧录。
 
 如果重新生成工程，先保存自己加的代码，再检查生成结果有没有覆盖它。需要提交的是配置和源码，`build`、调试缓存及编译产物由根目录的 `.gitignore` 排除。
