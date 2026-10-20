@@ -7,7 +7,6 @@ C5,22uF / 10V X7R,DevBoard:Capacitor_SMD__C_1206_3216Metric,False,${KIPRJMOD}/Mo
 C6,1uF / 16V,DevBoard:Capacitor_SMD__C_0603_1608Metric,False,${KIPRJMOD}/Models/C_0603_1608Metric.step
 D2,SS14,DevBoard:Diode_SMD__D_SMA,False,${KIPRJMOD}/Models/D_SMA.step
 J2,USB-C / USB2.0 FS,DevBoard:Connector_USB__USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,False,${KIPRJMOD}/Models/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step
-JP1,USB POWER / OPEN,DevBoard:Connector_PinHeader_2.54mm__PinHeader_1x02_P2.54mm_Vertical,False,${KIPRJMOD}/Models/PinHeader_1x02_P2.54mm_Vertical.step
 L1,6.8uH / SRN6045TA-6R8M,DevBoard:Inductor_SMD__L_Bourns_SRN6045TA,False,${KIPRJMOD}/Models/L_Bourns_SRN6045TA.step
 R1,5.1k / 1%,DevBoard:Resistor_SMD__R_0603_1608Metric,False,${KIPRJMOD}/Models/R_0603_1608Metric.step
 R2,5.1k / 1%,DevBoard:Resistor_SMD__R_0603_1608Metric,False,${KIPRJMOD}/Models/R_0603_1608Metric.step

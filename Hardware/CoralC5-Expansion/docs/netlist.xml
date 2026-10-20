@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>C:\Users\sc\Documents\Dev\Hardware\stm32c5a3\Hardware\CoralC5-Expansion\CoralC5-Expansion.kicad_sch</source>
-    <date>2026-10-19T21:20:01</date>
-    <tool>Eeschema 10.0.6</tool>
+    <source>D:\dev\qrs\stm32\Coral-C5\Hardware\CoralC5-Expansion\CoralC5-Expansion.kicad_sch</source>
+    <date>2026-10-20T11:39:26</date>
+    <tool>Eeschema 10.0.5</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
         <title>CoralC5-Expansion 模块总览</title>
@@ -2426,102 +2426,102 @@
         <pin num="50" name="MP1_/_GND" type="passive"/>
         <pin num="51" name="MP2_/_GND" type="passive"/>
         <pin num="A1" name="A1_/_GND" type="power_in"/>
-        <pin num="A2" name="A2_/_NRST" type="bidirectional"/>
-        <pin num="A3" name="A3_/_VBAT" type="bidirectional"/>
-        <pin num="A4" name="A4_/_PA2" type="bidirectional"/>
-        <pin num="A5" name="A5_/_PA1" type="bidirectional"/>
-        <pin num="A6" name="A6_/_PA0" type="bidirectional"/>
-        <pin num="A7" name="A7_/_PC3" type="bidirectional"/>
-        <pin num="A8" name="A8_/_PC2" type="bidirectional"/>
-        <pin num="A9" name="A9_/_PC1" type="bidirectional"/>
-        <pin num="A10" name="A10_/_PC0" type="bidirectional"/>
-        <pin num="A11" name="A11_/_PC15" type="bidirectional"/>
-        <pin num="A12" name="A12_/_PC14" type="bidirectional"/>
-        <pin num="A13" name="A13_/_PC13" type="bidirectional"/>
-        <pin num="A14" name="A14_/_PE6" type="bidirectional"/>
-        <pin num="A15" name="A15_/_PE5" type="bidirectional"/>
-        <pin num="A16" name="A16_/_PE4" type="bidirectional"/>
-        <pin num="A17" name="A17_/_PE3" type="bidirectional"/>
-        <pin num="A18" name="A18_/_PE2" type="bidirectional"/>
-        <pin num="A19" name="A19_/_PH15" type="bidirectional"/>
-        <pin num="A20" name="A20_/_PE1" type="bidirectional"/>
-        <pin num="A21" name="A21_/_PE0" type="bidirectional"/>
-        <pin num="A22" name="A22_/_PB9" type="bidirectional"/>
-        <pin num="A23" name="A23_/_PB8" type="bidirectional"/>
-        <pin num="A24" name="A24_/_PB7" type="bidirectional"/>
-        <pin num="A25" name="A25_/_PB6" type="bidirectional"/>
-        <pin num="A26" name="A26_/_PB5" type="bidirectional"/>
-        <pin num="A27" name="A27_/_PH4" type="bidirectional"/>
-        <pin num="A28" name="A28_/_PB4" type="bidirectional"/>
-        <pin num="A29" name="A29_/_PB3" type="bidirectional"/>
-        <pin num="A30" name="A30_/_PD7" type="bidirectional"/>
-        <pin num="A31" name="A31_/_PD6" type="bidirectional"/>
-        <pin num="A32" name="A32_/_PD5" type="bidirectional"/>
-        <pin num="A33" name="A33_/_PD4" type="bidirectional"/>
-        <pin num="A34" name="A34_/_PD3" type="bidirectional"/>
-        <pin num="A35" name="A35_/_PD2" type="bidirectional"/>
-        <pin num="A36" name="A36_/_PD1" type="bidirectional"/>
-        <pin num="A37" name="A37_/_PD0" type="bidirectional"/>
-        <pin num="A38" name="A38_/_PH0" type="bidirectional"/>
-        <pin num="A39" name="A39_/_PC12" type="bidirectional"/>
-        <pin num="A40" name="A40_/_PC11" type="bidirectional"/>
-        <pin num="A41" name="A41_/_PC10" type="bidirectional"/>
-        <pin num="A42" name="A42_/_PA15" type="bidirectional"/>
-        <pin num="A43" name="A43_/_PA14" type="bidirectional"/>
-        <pin num="A44" name="A44_/_PA11" type="bidirectional"/>
-        <pin num="A45" name="A45_/_PA12" type="bidirectional"/>
-        <pin num="A46" name="A46_/_PA13" type="bidirectional"/>
-        <pin num="A47" name="A47_/_3V3" type="power_in"/>
-        <pin num="A48" name="A48_/_5V" type="power_in"/>
+        <pin num="A2" name="A2_/_PA2" type="bidirectional"/>
+        <pin num="A3" name="A3_/_PA1" type="bidirectional"/>
+        <pin num="A4" name="A4_/_PA0" type="bidirectional"/>
+        <pin num="A5" name="A5_/_PH5" type="bidirectional"/>
+        <pin num="A6" name="A6_/_VREF_MCU" type="bidirectional"/>
+        <pin num="A7" name="A7_/_PH4" type="bidirectional"/>
+        <pin num="A8" name="A8_/_PC3" type="bidirectional"/>
+        <pin num="A9" name="A9_/_PC2" type="bidirectional"/>
+        <pin num="A10" name="A10_/_PC1" type="bidirectional"/>
+        <pin num="A11" name="A11_/_PC0" type="bidirectional"/>
+        <pin num="A12" name="A12_/_NRST" type="bidirectional"/>
+        <pin num="A13" name="A13_/_PH1_EDGE" type="bidirectional"/>
+        <pin num="A14" name="A14_/_PH0_EDGE" type="bidirectional"/>
+        <pin num="A15" name="A15_/_PC15_EDGE" type="bidirectional"/>
+        <pin num="A16" name="A16_/_PC14_EDGE" type="bidirectional"/>
+        <pin num="A17" name="A17_/_PC13" type="bidirectional"/>
+        <pin num="A18" name="A18_/_PH15" type="bidirectional"/>
+        <pin num="A19" name="A19_/_PE6" type="bidirectional"/>
+        <pin num="A20" name="A20_/_PE5" type="bidirectional"/>
+        <pin num="A21" name="A21_/_PE4" type="bidirectional"/>
+        <pin num="A22" name="A22_/_PE3" type="bidirectional"/>
+        <pin num="A23" name="A23_/_PE2" type="bidirectional"/>
+        <pin num="A24" name="A24_/_PE1" type="bidirectional"/>
+        <pin num="A25" name="A25_/_PE0" type="bidirectional"/>
+        <pin num="A26" name="A26_/_PB9" type="bidirectional"/>
+        <pin num="A27" name="A27_/_PB8" type="bidirectional"/>
+        <pin num="A28" name="A28_/_PH2" type="bidirectional"/>
+        <pin num="A29" name="A29_/_PB7" type="bidirectional"/>
+        <pin num="A30" name="A30_/_PB6" type="bidirectional"/>
+        <pin num="A31" name="A31_/_PB5" type="bidirectional"/>
+        <pin num="A32" name="A32_/_PB4" type="bidirectional"/>
+        <pin num="A33" name="A33_/_PB3" type="bidirectional"/>
+        <pin num="A34" name="A34_/_PD7" type="bidirectional"/>
+        <pin num="A35" name="A35_/_PD6" type="bidirectional"/>
+        <pin num="A36" name="A36_/_PD5" type="bidirectional"/>
+        <pin num="A37" name="A37_/_PD4" type="bidirectional"/>
+        <pin num="A38" name="A38_/_PD3" type="bidirectional"/>
+        <pin num="A39" name="A39_/_PD2" type="bidirectional"/>
+        <pin num="A40" name="A40_/_PD1" type="bidirectional"/>
+        <pin num="A41" name="A41_/_PD0" type="bidirectional"/>
+        <pin num="A42" name="A42_/_PC12" type="bidirectional"/>
+        <pin num="A43" name="A43_/_PC11" type="bidirectional"/>
+        <pin num="A44" name="A44_/_PC10" type="bidirectional"/>
+        <pin num="A45" name="A45_/_PA15" type="bidirectional"/>
+        <pin num="A46" name="A46_/_PA14" type="bidirectional"/>
+        <pin num="A47" name="A47_/_+3V3" type="power_in"/>
+        <pin num="A48" name="A48_/_+5V_SYS" type="power_in"/>
         <pin num="A49" name="A49_/_GND" type="power_in"/>
         <pin num="B1" name="B1_/_GND" type="power_in"/>
-        <pin num="B2" name="B2_/_PH2" type="bidirectional"/>
-        <pin num="B3" name="B3_/_VA" type="bidirectional"/>
-        <pin num="B4" name="B4_/_PA3" type="bidirectional"/>
-        <pin num="B5" name="B5_/_PA4" type="bidirectional"/>
-        <pin num="B6" name="B6_/_PA5" type="bidirectional"/>
-        <pin num="B7" name="B7_/_PA6" type="bidirectional"/>
-        <pin num="B8" name="B8_/_PA7" type="bidirectional"/>
-        <pin num="B9" name="B9_/_PC4" type="bidirectional"/>
-        <pin num="B10" name="B10_/_PC5" type="bidirectional"/>
-        <pin num="B11" name="B11_/_PB0" type="bidirectional"/>
-        <pin num="B12" name="B12_/_PB1" type="bidirectional"/>
-        <pin num="B13" name="B13_/_PB2" type="bidirectional"/>
-        <pin num="B14" name="B14_/_PE7" type="bidirectional"/>
-        <pin num="B15" name="B15_/_PE8" type="bidirectional"/>
-        <pin num="B16" name="B16_/_PE9" type="bidirectional"/>
-        <pin num="B17" name="B17_/_PE10" type="bidirectional"/>
-        <pin num="B18" name="B18_/_PE11" type="bidirectional"/>
-        <pin num="B19" name="B19_/_PH3" type="bidirectional"/>
-        <pin num="B20" name="B20_/_PE12" type="bidirectional"/>
-        <pin num="B21" name="B21_/_PE13" type="bidirectional"/>
-        <pin num="B22" name="B22_/_PE14" type="bidirectional"/>
-        <pin num="B23" name="B23_/_PE15" type="bidirectional"/>
-        <pin num="B24" name="B24_/_PB10" type="bidirectional"/>
-        <pin num="B25" name="B25_/_PB11" type="bidirectional"/>
-        <pin num="B26" name="B26_/_PB12" type="bidirectional"/>
-        <pin num="B27" name="B27_/_PH5" type="bidirectional"/>
-        <pin num="B28" name="B28_/_PB13" type="bidirectional"/>
-        <pin num="B29" name="B29_/_PB14" type="bidirectional"/>
-        <pin num="B30" name="B30_/_PB15" type="bidirectional"/>
-        <pin num="B31" name="B31_/_PD8" type="bidirectional"/>
-        <pin num="B32" name="B32_/_PD9" type="bidirectional"/>
-        <pin num="B33" name="B33_/_PD10" type="bidirectional"/>
-        <pin num="B34" name="B34_/_PD11" type="bidirectional"/>
-        <pin num="B35" name="B35_/_PD12" type="bidirectional"/>
-        <pin num="B36" name="B36_/_PD13" type="bidirectional"/>
-        <pin num="B37" name="B37_/_PD14" type="bidirectional"/>
-        <pin num="B38" name="B38_/_PH1" type="bidirectional"/>
-        <pin num="B39" name="B39_/_PD15" type="bidirectional"/>
-        <pin num="B40" name="B40_/_PC6" type="bidirectional"/>
-        <pin num="B41" name="B41_/_PC7" type="bidirectional"/>
-        <pin num="B42" name="B42_/_PC8" type="bidirectional"/>
-        <pin num="B43" name="B43_/_PC9" type="bidirectional"/>
-        <pin num="B44" name="B44_/_PA8" type="bidirectional"/>
-        <pin num="B45" name="B45_/_PA9" type="bidirectional"/>
-        <pin num="B46" name="B46_/_PA10" type="bidirectional"/>
-        <pin num="B47" name="B47_/_3V3" type="power_in"/>
-        <pin num="B48" name="B48_/_5V" type="power_in"/>
+        <pin num="B2" name="B2_/_PA3" type="bidirectional"/>
+        <pin num="B3" name="B3_/_PA4" type="bidirectional"/>
+        <pin num="B4" name="B4_/_PA5" type="bidirectional"/>
+        <pin num="B5" name="B5_/_PA6" type="bidirectional"/>
+        <pin num="B6" name="B6_/_PA7" type="bidirectional"/>
+        <pin num="B7" name="B7_/_PC4" type="bidirectional"/>
+        <pin num="B8" name="B8_/_PC5" type="bidirectional"/>
+        <pin num="B9" name="B9_/_PB0" type="bidirectional"/>
+        <pin num="B10" name="B10_/_PB1" type="bidirectional"/>
+        <pin num="B11" name="B11_/_PB2" type="bidirectional"/>
+        <pin num="B12" name="B12_/_PE7" type="bidirectional"/>
+        <pin num="B13" name="B13_/_PE8" type="bidirectional"/>
+        <pin num="B14" name="B14_/_PE9" type="bidirectional"/>
+        <pin num="B15" name="B15_/_PE10" type="bidirectional"/>
+        <pin num="B16" name="B16_/_PE11" type="bidirectional"/>
+        <pin num="B17" name="B17_/_PE12" type="bidirectional"/>
+        <pin num="B18" name="B18_/_PE13" type="bidirectional"/>
+        <pin num="B19" name="B19_/_PE14" type="bidirectional"/>
+        <pin num="B20" name="B20_/_PE15" type="bidirectional"/>
+        <pin num="B21" name="B21_/_PB10" type="bidirectional"/>
+        <pin num="B22" name="B22_/_PB12" type="bidirectional"/>
+        <pin num="B23" name="B23_/_PB13" type="bidirectional"/>
+        <pin num="B24" name="B24_/_PB14" type="bidirectional"/>
+        <pin num="B25" name="B25_/_PB15" type="bidirectional"/>
+        <pin num="B26" name="B26_/_PD8" type="bidirectional"/>
+        <pin num="B27" name="B27_/_PD9" type="bidirectional"/>
+        <pin num="B28" name="B28_/_PD10" type="bidirectional"/>
+        <pin num="B29" name="B29_/_PD11" type="bidirectional"/>
+        <pin num="B30" name="B30_/_PD12" type="bidirectional"/>
+        <pin num="B31" name="B31_/_PD13" type="bidirectional"/>
+        <pin num="B32" name="B32_/_PD14" type="bidirectional"/>
+        <pin num="B33" name="B33_/_PD15" type="bidirectional"/>
+        <pin num="B34" name="B34_/_PC6" type="bidirectional"/>
+        <pin num="B35" name="B35_/_PC7" type="bidirectional"/>
+        <pin num="B36" name="B36_/_PC8" type="bidirectional"/>
+        <pin num="B37" name="B37_/_PC9" type="bidirectional"/>
+        <pin num="B38" name="B38_/_PA8" type="bidirectional"/>
+        <pin num="B39" name="B39_/_PA9" type="bidirectional"/>
+        <pin num="B40" name="B40_/_PA10" type="bidirectional"/>
+        <pin num="B41" name="B41_/_PA11" type="bidirectional"/>
+        <pin num="B42" name="B42_/_PA12" type="bidirectional"/>
+        <pin num="B43" name="B43_/_PA13" type="bidirectional"/>
+        <pin num="B44" name="B44_/_PH3" type="bidirectional"/>
+        <pin num="B45" name="B45_/_NC" type="bidirectional"/>
+        <pin num="B46" name="B46_/_NC" type="bidirectional"/>
+        <pin num="B47" name="B47_/_+3V3" type="power_in"/>
+        <pin num="B48" name="B48_/_+5V_SYS" type="power_in"/>
         <pin num="B49" name="B49_/_GND" type="power_in"/>
       </pins>
     </libpart>
@@ -2795,8 +2795,8 @@
   <nets>
     <net code="1" name="+3V3" class="Default">
       <node ref="J12" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
-      <node ref="J14" pin="A47" pinfunction="A47_/_3V3_A47" pintype="power_in"/>
-      <node ref="J14" pin="B47" pinfunction="B47_/_3V3_B47" pintype="power_in"/>
+      <node ref="J14" pin="A47" pinfunction="A47_/_+3V3_A47" pintype="power_in"/>
+      <node ref="J14" pin="B47" pinfunction="B47_/_+3V3_B47" pintype="power_in"/>
       <node ref="J8" pin="44" pinfunction="Pin_44_44" pintype="passive"/>
       <node ref="J8" pin="47" pinfunction="Pin_47_47" pintype="passive"/>
       <node ref="J9" pin="44" pinfunction="Pin_44_44" pintype="passive"/>
@@ -2859,8 +2859,8 @@
       <node ref="C35" pin="1" pintype="passive"/>
       <node ref="C36" pin="1" pintype="passive"/>
       <node ref="D1" pin="1" pinfunction="K_1" pintype="passive"/>
-      <node ref="J14" pin="A48" pinfunction="A48_/_5V_A48" pintype="power_in"/>
-      <node ref="J14" pin="B48" pinfunction="B48_/_5V_B48" pintype="power_in"/>
+      <node ref="J14" pin="A48" pinfunction="A48_/_+5V_SYS_A48" pintype="power_in"/>
+      <node ref="J14" pin="B48" pinfunction="B48_/_+5V_SYS_B48" pintype="power_in"/>
       <node ref="J8" pin="46" pinfunction="Pin_46_46" pintype="passive"/>
       <node ref="J9" pin="46" pinfunction="Pin_46_46" pintype="passive"/>
       <node ref="U6" pin="2" pinfunction="EN_2" pintype="input"/>
@@ -3010,7 +3010,7 @@
       <node ref="Y3" pin="2" pinfunction="GND_2" pintype="power_in"/>
     </net>
     <net code="22" name="NRST" class="Default">
-      <node ref="J14" pin="A2" pinfunction="A2_/_NRST_A2" pintype="bidirectional"/>
+      <node ref="J14" pin="A12" pinfunction="A12_/_NRST_A12" pintype="bidirectional"/>
       <node ref="TP5" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
     <net code="23" name="Net-(D1-A)" class="Default">
@@ -3102,380 +3102,380 @@
       <node ref="Y3" pin="3" pinfunction="OUT_3" pintype="output"/>
     </net>
     <net code="43" name="PA0" class="Default">
-      <node ref="J14" pin="A6" pinfunction="A6_/_PA0_A6" pintype="bidirectional"/>
+      <node ref="J14" pin="A4" pinfunction="A4_/_PA0_A4" pintype="bidirectional"/>
       <node ref="J9" pin="41" pinfunction="Pin_41_41" pintype="passive"/>
     </net>
     <net code="44" name="PA1" class="Default">
-      <node ref="J14" pin="A5" pinfunction="A5_/_PA1_A5" pintype="bidirectional"/>
+      <node ref="J14" pin="A3" pinfunction="A3_/_PA1_A3" pintype="bidirectional"/>
       <node ref="J9" pin="42" pinfunction="Pin_42_42" pintype="passive"/>
       <node ref="R27" pin="2" pintype="passive"/>
     </net>
     <net code="45" name="PA2" class="Default">
-      <node ref="J14" pin="A4" pinfunction="A4_/_PA2_A4" pintype="bidirectional"/>
+      <node ref="J14" pin="A2" pinfunction="A2_/_PA2_A2" pintype="bidirectional"/>
       <node ref="J9" pin="43" pinfunction="Pin_43_43" pintype="passive"/>
       <node ref="R14" pin="2" pintype="passive"/>
       <node ref="U4" pin="12" pinfunction="MDIO_12" pintype="bidirectional"/>
     </net>
     <net code="46" name="PA3" class="Default">
-      <node ref="J14" pin="B4" pinfunction="B4_/_PA3_B4" pintype="bidirectional"/>
+      <node ref="J14" pin="B2" pinfunction="B2_/_PA3_B2" pintype="bidirectional"/>
       <node ref="J8" pin="43" pinfunction="Pin_43_43" pintype="passive"/>
     </net>
     <net code="47" name="PA4" class="Default">
-      <node ref="J14" pin="B5" pinfunction="B5_/_PA4_B5" pintype="bidirectional"/>
+      <node ref="J14" pin="B3" pinfunction="B3_/_PA4_B3" pintype="bidirectional"/>
       <node ref="J8" pin="42" pinfunction="Pin_42_42" pintype="passive"/>
     </net>
     <net code="48" name="PA5" class="Default">
-      <node ref="J14" pin="B6" pinfunction="B6_/_PA5_B6" pintype="bidirectional"/>
+      <node ref="J14" pin="B4" pinfunction="B4_/_PA5_B4" pintype="bidirectional"/>
       <node ref="J8" pin="41" pinfunction="Pin_41_41" pintype="passive"/>
     </net>
     <net code="49" name="PA6" class="Default">
-      <node ref="J14" pin="B7" pinfunction="B7_/_PA6_B7" pintype="bidirectional"/>
+      <node ref="J14" pin="B5" pinfunction="B5_/_PA6_B5" pintype="bidirectional"/>
       <node ref="J8" pin="40" pinfunction="Pin_40_40" pintype="passive"/>
     </net>
     <net code="50" name="PA7" class="Default">
-      <node ref="J14" pin="B8" pinfunction="B8_/_PA7_B8" pintype="bidirectional"/>
+      <node ref="J14" pin="B6" pinfunction="B6_/_PA7_B6" pintype="bidirectional"/>
       <node ref="J8" pin="39" pinfunction="Pin_39_39" pintype="passive"/>
       <node ref="R12" pin="2" pintype="passive"/>
       <node ref="U4" pin="11" pinfunction="CRS_DV/MODE2_11" pintype="bidirectional"/>
     </net>
     <net code="51" name="PA8" class="Default">
-      <node ref="J14" pin="B44" pinfunction="B44_/_PA8_B44" pintype="bidirectional"/>
+      <node ref="J14" pin="B38" pinfunction="B38_/_PA8_B38" pintype="bidirectional"/>
       <node ref="J8" pin="7" pinfunction="Pin_7_7" pintype="passive"/>
     </net>
     <net code="52" name="PA9" class="Default">
-      <node ref="J14" pin="B45" pinfunction="B45_/_PA9_B45" pintype="bidirectional"/>
+      <node ref="J14" pin="B39" pinfunction="B39_/_PA9_B39" pintype="bidirectional"/>
       <node ref="J8" pin="6" pinfunction="Pin_6_6" pintype="passive"/>
     </net>
     <net code="53" name="PA10" class="Default">
-      <node ref="J14" pin="B46" pinfunction="B46_/_PA10_B46" pintype="bidirectional"/>
+      <node ref="J14" pin="B40" pinfunction="B40_/_PA10_B40" pintype="bidirectional"/>
       <node ref="J8" pin="5" pinfunction="Pin_5_5" pintype="passive"/>
     </net>
     <net code="54" name="PA11" class="Default">
-      <node ref="J14" pin="A44" pinfunction="A44_/_PA11_A44" pintype="bidirectional"/>
+      <node ref="J14" pin="B41" pinfunction="B41_/_PA11_B41" pintype="bidirectional"/>
       <node ref="J8" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
     </net>
     <net code="55" name="PA12" class="Default">
-      <node ref="J14" pin="A45" pinfunction="A45_/_PA12_A45" pintype="bidirectional"/>
+      <node ref="J14" pin="B42" pinfunction="B42_/_PA12_B42" pintype="bidirectional"/>
       <node ref="J8" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
     </net>
     <net code="56" name="PA13" class="Default">
       <node ref="J12" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
-      <node ref="J14" pin="A46" pinfunction="A46_/_PA13_A46" pintype="bidirectional"/>
+      <node ref="J14" pin="B43" pinfunction="B43_/_PA13_B43" pintype="bidirectional"/>
       <node ref="J8" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
     </net>
     <net code="57" name="PA14" class="Default">
       <node ref="J12" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
-      <node ref="J14" pin="A43" pinfunction="A43_/_PA14_A43" pintype="bidirectional"/>
+      <node ref="J14" pin="A46" pinfunction="A46_/_PA14_A46" pintype="bidirectional"/>
       <node ref="J9" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
     </net>
     <net code="58" name="PA15" class="Default">
-      <node ref="J14" pin="A42" pinfunction="A42_/_PA15_A42" pintype="bidirectional"/>
+      <node ref="J14" pin="A45" pinfunction="A45_/_PA15_A45" pintype="bidirectional"/>
       <node ref="J7" pin="2" pinfunction="DAT3/CD_2" pintype="bidirectional"/>
       <node ref="J9" pin="2" pinfunction="Pin_2_2" pintype="passive"/>
       <node ref="R38" pin="2" pintype="passive"/>
     </net>
     <net code="59" name="PB0" class="Default">
-      <node ref="J14" pin="B11" pinfunction="B11_/_PB0_B11" pintype="bidirectional"/>
+      <node ref="J14" pin="B9" pinfunction="B9_/_PB0_B9" pintype="bidirectional"/>
       <node ref="J8" pin="36" pinfunction="Pin_36_36" pintype="passive"/>
     </net>
     <net code="60" name="PB1" class="Default">
-      <node ref="J14" pin="B12" pinfunction="B12_/_PB1_B12" pintype="bidirectional"/>
+      <node ref="J14" pin="B10" pinfunction="B10_/_PB1_B10" pintype="bidirectional"/>
       <node ref="J8" pin="35" pinfunction="Pin_35_35" pintype="passive"/>
     </net>
     <net code="61" name="PB2" class="Default">
-      <node ref="J14" pin="B13" pinfunction="B13_/_PB2_B13" pintype="bidirectional"/>
+      <node ref="J14" pin="B11" pinfunction="B11_/_PB2_B11" pintype="bidirectional"/>
       <node ref="J8" pin="34" pinfunction="Pin_34_34" pintype="passive"/>
     </net>
     <net code="62" name="PB3" class="Default">
-      <node ref="J14" pin="A29" pinfunction="A29_/_PB3_A29" pintype="bidirectional"/>
+      <node ref="J14" pin="A33" pinfunction="A33_/_PB3_A33" pintype="bidirectional"/>
       <node ref="J9" pin="14" pinfunction="Pin_14_14" pintype="passive"/>
     </net>
     <net code="63" name="PB4" class="Default">
-      <node ref="J14" pin="A28" pinfunction="A28_/_PB4_A28" pintype="bidirectional"/>
+      <node ref="J14" pin="A32" pinfunction="A32_/_PB4_A32" pintype="bidirectional"/>
       <node ref="J9" pin="15" pinfunction="Pin_15_15" pintype="passive"/>
     </net>
     <net code="64" name="PB5" class="Default">
-      <node ref="J14" pin="A26" pinfunction="A26_/_PB5_A26" pintype="bidirectional"/>
+      <node ref="J14" pin="A31" pinfunction="A31_/_PB5_A31" pintype="bidirectional"/>
       <node ref="J9" pin="16" pinfunction="Pin_16_16" pintype="passive"/>
     </net>
     <net code="65" name="PB6" class="Default">
-      <node ref="J14" pin="A25" pinfunction="A25_/_PB6_A25" pintype="bidirectional"/>
+      <node ref="J14" pin="A30" pinfunction="A30_/_PB6_A30" pintype="bidirectional"/>
       <node ref="J9" pin="17" pinfunction="Pin_17_17" pintype="passive"/>
     </net>
     <net code="66" name="PB7" class="Default">
-      <node ref="J14" pin="A24" pinfunction="A24_/_PB7_A24" pintype="bidirectional"/>
+      <node ref="J14" pin="A29" pinfunction="A29_/_PB7_A29" pintype="bidirectional"/>
       <node ref="J9" pin="18" pinfunction="Pin_18_18" pintype="passive"/>
     </net>
     <net code="67" name="PB8" class="Default">
-      <node ref="J14" pin="A23" pinfunction="A23_/_PB8_A23" pintype="bidirectional"/>
+      <node ref="J14" pin="A27" pinfunction="A27_/_PB8_A27" pintype="bidirectional"/>
       <node ref="J9" pin="20" pinfunction="Pin_20_20" pintype="passive"/>
     </net>
     <net code="68" name="PB9" class="Default">
-      <node ref="J14" pin="A22" pinfunction="A22_/_PB9_A22" pintype="bidirectional"/>
+      <node ref="J14" pin="A26" pinfunction="A26_/_PB9_A26" pintype="bidirectional"/>
       <node ref="J9" pin="21" pinfunction="Pin_21_21" pintype="passive"/>
     </net>
     <net code="69" name="PB10" class="Default">
-      <node ref="J14" pin="B24" pinfunction="B24_/_PB10_B24" pintype="bidirectional"/>
+      <node ref="J14" pin="B21" pinfunction="B21_/_PB10_B21" pintype="bidirectional"/>
       <node ref="J8" pin="24" pinfunction="Pin_24_24" pintype="passive"/>
     </net>
     <net code="70" name="PB12" class="Default">
-      <node ref="J14" pin="B26" pinfunction="B26_/_PB12_B26" pintype="bidirectional"/>
+      <node ref="J14" pin="B22" pinfunction="B22_/_PB12_B22" pintype="bidirectional"/>
       <node ref="J8" pin="23" pinfunction="Pin_23_23" pintype="passive"/>
       <node ref="U4" pin="17" pinfunction="TXD0_17" pintype="input"/>
     </net>
     <net code="71" name="PB13" class="Default">
-      <node ref="J14" pin="B28" pinfunction="B28_/_PB13_B28" pintype="bidirectional"/>
+      <node ref="J14" pin="B23" pinfunction="B23_/_PB13_B23" pintype="bidirectional"/>
       <node ref="J8" pin="22" pinfunction="Pin_22_22" pintype="passive"/>
       <node ref="U4" pin="16" pinfunction="TXEN_16" pintype="input"/>
     </net>
     <net code="72" name="PB14" class="Default">
-      <node ref="J14" pin="B29" pinfunction="B29_/_PB14_B29" pintype="bidirectional"/>
+      <node ref="J14" pin="B24" pinfunction="B24_/_PB14_B24" pintype="bidirectional"/>
       <node ref="J8" pin="21" pinfunction="Pin_21_21" pintype="passive"/>
     </net>
     <net code="73" name="PB15" class="Default">
-      <node ref="J14" pin="B30" pinfunction="B30_/_PB15_B30" pintype="bidirectional"/>
+      <node ref="J14" pin="B25" pinfunction="B25_/_PB15_B25" pintype="bidirectional"/>
       <node ref="J8" pin="20" pinfunction="Pin_20_20" pintype="passive"/>
       <node ref="U4" pin="18" pinfunction="TXD1_18" pintype="input"/>
     </net>
     <net code="74" name="PC0" class="Default">
-      <node ref="J14" pin="A10" pinfunction="A10_/_PC0_A10" pintype="bidirectional"/>
+      <node ref="J14" pin="A11" pinfunction="A11_/_PC0_A11" pintype="bidirectional"/>
       <node ref="J9" pin="35" pinfunction="Pin_35_35" pintype="passive"/>
     </net>
     <net code="75" name="PC1" class="Default">
-      <node ref="J14" pin="A9" pinfunction="A9_/_PC1_A9" pintype="bidirectional"/>
+      <node ref="J14" pin="A10" pinfunction="A10_/_PC1_A10" pintype="bidirectional"/>
       <node ref="J9" pin="36" pinfunction="Pin_36_36" pintype="passive"/>
       <node ref="U4" pin="13" pinfunction="MDC_13" pintype="input"/>
     </net>
     <net code="76" name="PC2" class="Default">
-      <node ref="J14" pin="A8" pinfunction="A8_/_PC2_A8" pintype="bidirectional"/>
+      <node ref="J14" pin="A9" pinfunction="A9_/_PC2_A9" pintype="bidirectional"/>
       <node ref="J9" pin="37" pinfunction="Pin_37_37" pintype="passive"/>
     </net>
     <net code="77" name="PC3" class="Default">
-      <node ref="J14" pin="A7" pinfunction="A7_/_PC3_A7" pintype="bidirectional"/>
+      <node ref="J14" pin="A8" pinfunction="A8_/_PC3_A8" pintype="bidirectional"/>
       <node ref="J9" pin="38" pinfunction="Pin_38_38" pintype="passive"/>
     </net>
     <net code="78" name="PC4" class="Default">
-      <node ref="J14" pin="B9" pinfunction="B9_/_PC4_B9" pintype="bidirectional"/>
+      <node ref="J14" pin="B7" pinfunction="B7_/_PC4_B7" pintype="bidirectional"/>
       <node ref="J8" pin="38" pinfunction="Pin_38_38" pintype="passive"/>
       <node ref="R10" pin="2" pintype="passive"/>
       <node ref="U4" pin="8" pinfunction="RXD0/MODE0_8" pintype="bidirectional"/>
     </net>
     <net code="79" name="PC5" class="Default">
-      <node ref="J14" pin="B10" pinfunction="B10_/_PC5_B10" pintype="bidirectional"/>
+      <node ref="J14" pin="B8" pinfunction="B8_/_PC5_B8" pintype="bidirectional"/>
       <node ref="J8" pin="37" pinfunction="Pin_37_37" pintype="passive"/>
       <node ref="R11" pin="2" pintype="passive"/>
       <node ref="U4" pin="7" pinfunction="RXD1/MODE1_7" pintype="bidirectional"/>
     </net>
     <net code="80" name="PC6" class="Default">
-      <node ref="J14" pin="B40" pinfunction="B40_/_PC6_B40" pintype="bidirectional"/>
+      <node ref="J14" pin="B34" pinfunction="B34_/_PC6_B34" pintype="bidirectional"/>
       <node ref="J8" pin="11" pinfunction="Pin_11_11" pintype="passive"/>
     </net>
     <net code="81" name="PC7" class="Default">
-      <node ref="J14" pin="B41" pinfunction="B41_/_PC7_B41" pintype="bidirectional"/>
+      <node ref="J14" pin="B35" pinfunction="B35_/_PC7_B35" pintype="bidirectional"/>
       <node ref="J8" pin="10" pinfunction="Pin_10_10" pintype="passive"/>
     </net>
     <net code="82" name="PC8" class="Default">
-      <node ref="J14" pin="B42" pinfunction="B42_/_PC8_B42" pintype="bidirectional"/>
+      <node ref="J14" pin="B36" pinfunction="B36_/_PC8_B36" pintype="bidirectional"/>
       <node ref="J8" pin="9" pinfunction="Pin_9_9" pintype="passive"/>
     </net>
     <net code="83" name="PC9" class="Default">
-      <node ref="J14" pin="B43" pinfunction="B43_/_PC9_B43" pintype="bidirectional"/>
+      <node ref="J14" pin="B37" pinfunction="B37_/_PC9_B37" pintype="bidirectional"/>
       <node ref="J8" pin="8" pinfunction="Pin_8_8" pintype="passive"/>
     </net>
     <net code="84" name="PC10" class="Default">
-      <node ref="J14" pin="A41" pinfunction="A41_/_PC10_A41" pintype="bidirectional"/>
+      <node ref="J14" pin="A44" pinfunction="A44_/_PC10_A44" pintype="bidirectional"/>
       <node ref="J9" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
       <node ref="R43" pin="1" pintype="passive"/>
     </net>
     <net code="85" name="PC11" class="Default">
-      <node ref="J14" pin="A40" pinfunction="A40_/_PC11_A40" pintype="bidirectional"/>
+      <node ref="J14" pin="A43" pinfunction="A43_/_PC11_A43" pintype="bidirectional"/>
       <node ref="J7" pin="7" pinfunction="DAT0_7" pintype="bidirectional"/>
       <node ref="J9" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
       <node ref="R40" pin="2" pintype="passive"/>
     </net>
     <net code="86" name="PC12" class="Default">
-      <node ref="J14" pin="A39" pinfunction="A39_/_PC12_A39" pintype="bidirectional"/>
+      <node ref="J14" pin="A42" pinfunction="A42_/_PC12_A42" pintype="bidirectional"/>
       <node ref="J9" pin="5" pinfunction="Pin_5_5" pintype="passive"/>
       <node ref="R42" pin="1" pintype="passive"/>
     </net>
     <net code="87" name="PC13" class="Default">
-      <node ref="J14" pin="A13" pinfunction="A13_/_PC13_A13" pintype="bidirectional"/>
+      <node ref="J14" pin="A17" pinfunction="A17_/_PC13_A17" pintype="bidirectional"/>
       <node ref="J9" pin="30" pinfunction="Pin_30_30" pintype="passive"/>
     </net>
     <net code="88" name="PC14_EDGE" class="Default">
-      <node ref="J14" pin="A12" pinfunction="A12_/_PC14_A12" pintype="bidirectional"/>
+      <node ref="J14" pin="A16" pinfunction="A16_/_PC14_EDGE_A16" pintype="bidirectional"/>
       <node ref="J9" pin="31" pinfunction="Pin_31_31" pintype="passive"/>
     </net>
     <net code="89" name="PC15_EDGE" class="Default">
-      <node ref="J14" pin="A11" pinfunction="A11_/_PC15_A11" pintype="bidirectional"/>
+      <node ref="J14" pin="A15" pinfunction="A15_/_PC15_EDGE_A15" pintype="bidirectional"/>
       <node ref="J9" pin="32" pinfunction="Pin_32_32" pintype="passive"/>
     </net>
     <net code="90" name="PD0" class="Default">
-      <node ref="J14" pin="A37" pinfunction="A37_/_PD0_A37" pintype="bidirectional"/>
+      <node ref="J14" pin="A41" pinfunction="A41_/_PD0_A41" pintype="bidirectional"/>
       <node ref="J9" pin="6" pinfunction="Pin_6_6" pintype="passive"/>
     </net>
     <net code="91" name="PD1" class="Default">
-      <node ref="J14" pin="A36" pinfunction="A36_/_PD1_A36" pintype="bidirectional"/>
+      <node ref="J14" pin="A40" pinfunction="A40_/_PD1_A40" pintype="bidirectional"/>
       <node ref="J9" pin="7" pinfunction="Pin_7_7" pintype="passive"/>
     </net>
     <net code="92" name="PD2" class="Default">
-      <node ref="J14" pin="A35" pinfunction="A35_/_PD2_A35" pintype="bidirectional"/>
+      <node ref="J14" pin="A39" pinfunction="A39_/_PD2_A39" pintype="bidirectional"/>
       <node ref="J9" pin="8" pinfunction="Pin_8_8" pintype="passive"/>
     </net>
     <net code="93" name="PD3" class="Default">
-      <node ref="J14" pin="A34" pinfunction="A34_/_PD3_A34" pintype="bidirectional"/>
+      <node ref="J14" pin="A38" pinfunction="A38_/_PD3_A38" pintype="bidirectional"/>
       <node ref="J9" pin="9" pinfunction="Pin_9_9" pintype="passive"/>
       <node ref="R30" pin="1" pintype="passive"/>
     </net>
     <net code="94" name="PD4" class="Default">
-      <node ref="J14" pin="A33" pinfunction="A33_/_PD4_A33" pintype="bidirectional"/>
+      <node ref="J14" pin="A37" pinfunction="A37_/_PD4_A37" pintype="bidirectional"/>
       <node ref="J9" pin="10" pinfunction="Pin_10_10" pintype="passive"/>
       <node ref="R34" pin="1" pintype="passive"/>
     </net>
     <net code="95" name="PD5" class="Default">
-      <node ref="J14" pin="A32" pinfunction="A32_/_PD5_A32" pintype="bidirectional"/>
+      <node ref="J14" pin="A36" pinfunction="A36_/_PD5_A36" pintype="bidirectional"/>
       <node ref="J9" pin="11" pinfunction="Pin_11_11" pintype="passive"/>
     </net>
     <net code="96" name="PD6" class="Default">
-      <node ref="J14" pin="A31" pinfunction="A31_/_PD6_A31" pintype="bidirectional"/>
+      <node ref="J14" pin="A35" pinfunction="A35_/_PD6_A35" pintype="bidirectional"/>
       <node ref="J9" pin="12" pinfunction="Pin_12_12" pintype="passive"/>
     </net>
     <net code="97" name="PD7" class="Default">
-      <node ref="J14" pin="A30" pinfunction="A30_/_PD7_A30" pintype="bidirectional"/>
+      <node ref="J14" pin="A34" pinfunction="A34_/_PD7_A34" pintype="bidirectional"/>
       <node ref="J9" pin="13" pinfunction="Pin_13_13" pintype="passive"/>
     </net>
     <net code="98" name="PD8" class="Default">
-      <node ref="J14" pin="B31" pinfunction="B31_/_PD8_B31" pintype="bidirectional"/>
+      <node ref="J14" pin="B26" pinfunction="B26_/_PD8_B26" pintype="bidirectional"/>
       <node ref="J6" pin="3" pinfunction="Pin_3_3" pintype="passive"/>
       <node ref="J8" pin="19" pinfunction="Pin_19_19" pintype="passive"/>
       <node ref="R35" pin="1" pintype="passive"/>
     </net>
     <net code="99" name="PD9" class="Default">
-      <node ref="J14" pin="B32" pinfunction="B32_/_PD9_B32" pintype="bidirectional"/>
+      <node ref="J14" pin="B27" pinfunction="B27_/_PD9_B27" pintype="bidirectional"/>
       <node ref="J6" pin="4" pinfunction="Pin_4_4" pintype="passive"/>
       <node ref="J8" pin="18" pinfunction="Pin_18_18" pintype="passive"/>
       <node ref="R36" pin="1" pintype="passive"/>
     </net>
     <net code="100" name="PD10" class="Default">
-      <node ref="J14" pin="B33" pinfunction="B33_/_PD10_B33" pintype="bidirectional"/>
+      <node ref="J14" pin="B28" pinfunction="B28_/_PD10_B28" pintype="bidirectional"/>
       <node ref="J8" pin="17" pinfunction="Pin_17_17" pintype="passive"/>
     </net>
     <net code="101" name="PD11" class="Default">
-      <node ref="J14" pin="B34" pinfunction="B34_/_PD11_B34" pintype="bidirectional"/>
+      <node ref="J14" pin="B29" pinfunction="B29_/_PD11_B29" pintype="bidirectional"/>
       <node ref="J8" pin="16" pinfunction="Pin_16_16" pintype="passive"/>
     </net>
     <net code="102" name="PD12" class="Default">
-      <node ref="J14" pin="B35" pinfunction="B35_/_PD12_B35" pintype="bidirectional"/>
+      <node ref="J14" pin="B30" pinfunction="B30_/_PD12_B30" pintype="bidirectional"/>
       <node ref="J8" pin="15" pinfunction="Pin_15_15" pintype="passive"/>
     </net>
     <net code="103" name="PD13" class="Default">
-      <node ref="J14" pin="B36" pinfunction="B36_/_PD13_B36" pintype="bidirectional"/>
+      <node ref="J14" pin="B31" pinfunction="B31_/_PD13_B31" pintype="bidirectional"/>
       <node ref="J8" pin="14" pinfunction="Pin_14_14" pintype="passive"/>
     </net>
     <net code="104" name="PD14" class="Default">
-      <node ref="J14" pin="B37" pinfunction="B37_/_PD14_B37" pintype="bidirectional"/>
+      <node ref="J14" pin="B32" pinfunction="B32_/_PD14_B32" pintype="bidirectional"/>
       <node ref="J8" pin="13" pinfunction="Pin_13_13" pintype="passive"/>
     </net>
     <net code="105" name="PD15" class="Default">
-      <node ref="J14" pin="B39" pinfunction="B39_/_PD15_B39" pintype="bidirectional"/>
+      <node ref="J14" pin="B33" pinfunction="B33_/_PD15_B33" pintype="bidirectional"/>
       <node ref="J8" pin="12" pinfunction="Pin_12_12" pintype="passive"/>
     </net>
     <net code="106" name="PE0" class="Default">
-      <node ref="J14" pin="A21" pinfunction="A21_/_PE0_A21" pintype="bidirectional"/>
+      <node ref="J14" pin="A25" pinfunction="A25_/_PE0_A25" pintype="bidirectional"/>
       <node ref="J9" pin="22" pinfunction="Pin_22_22" pintype="passive"/>
       <node ref="R15" pin="2" pintype="passive"/>
       <node ref="U4" pin="15" pinfunction="~{RST}_15" pintype="input"/>
     </net>
     <net code="107" name="PE1" class="Default">
-      <node ref="J14" pin="A20" pinfunction="A20_/_PE1_A20" pintype="bidirectional"/>
+      <node ref="J14" pin="A24" pinfunction="A24_/_PE1_A24" pintype="bidirectional"/>
       <node ref="J9" pin="23" pinfunction="Pin_23_23" pintype="passive"/>
       <node ref="R16" pin="2" pintype="passive"/>
       <node ref="U4" pin="14" pinfunction="~{INT}/REFCLKO_14" pintype="output"/>
     </net>
     <net code="108" name="PE2" class="Default">
-      <node ref="J14" pin="A18" pinfunction="A18_/_PE2_A18" pintype="bidirectional"/>
+      <node ref="J14" pin="A23" pinfunction="A23_/_PE2_A23" pintype="bidirectional"/>
       <node ref="J9" pin="24" pinfunction="Pin_24_24" pintype="passive"/>
     </net>
     <net code="109" name="PE3" class="Default">
-      <node ref="J14" pin="A17" pinfunction="A17_/_PE3_A17" pintype="bidirectional"/>
+      <node ref="J14" pin="A22" pinfunction="A22_/_PE3_A22" pintype="bidirectional"/>
       <node ref="J9" pin="25" pinfunction="Pin_25_25" pintype="passive"/>
     </net>
     <net code="110" name="PE4" class="Default">
-      <node ref="J14" pin="A16" pinfunction="A16_/_PE4_A16" pintype="bidirectional"/>
+      <node ref="J14" pin="A21" pinfunction="A21_/_PE4_A21" pintype="bidirectional"/>
       <node ref="J9" pin="26" pinfunction="Pin_26_26" pintype="passive"/>
     </net>
     <net code="111" name="PE5" class="Default">
-      <node ref="J14" pin="A15" pinfunction="A15_/_PE5_A15" pintype="bidirectional"/>
+      <node ref="J14" pin="A20" pinfunction="A20_/_PE5_A20" pintype="bidirectional"/>
       <node ref="J9" pin="27" pinfunction="Pin_27_27" pintype="passive"/>
     </net>
     <net code="112" name="PE6" class="Default">
-      <node ref="J14" pin="A14" pinfunction="A14_/_PE6_A14" pintype="bidirectional"/>
+      <node ref="J14" pin="A19" pinfunction="A19_/_PE6_A19" pintype="bidirectional"/>
       <node ref="J9" pin="28" pinfunction="Pin_28_28" pintype="passive"/>
     </net>
     <net code="113" name="PE7" class="Default">
-      <node ref="J14" pin="B14" pinfunction="B14_/_PE7_B14" pintype="bidirectional"/>
+      <node ref="J14" pin="B12" pinfunction="B12_/_PE7_B12" pintype="bidirectional"/>
       <node ref="J8" pin="33" pinfunction="Pin_33_33" pintype="passive"/>
     </net>
     <net code="114" name="PE8" class="Default">
-      <node ref="J14" pin="B15" pinfunction="B15_/_PE8_B15" pintype="bidirectional"/>
+      <node ref="J14" pin="B13" pinfunction="B13_/_PE8_B13" pintype="bidirectional"/>
       <node ref="J8" pin="32" pinfunction="Pin_32_32" pintype="passive"/>
     </net>
     <net code="115" name="PE9" class="Default">
-      <node ref="J14" pin="B16" pinfunction="B16_/_PE9_B16" pintype="bidirectional"/>
+      <node ref="J14" pin="B14" pinfunction="B14_/_PE9_B14" pintype="bidirectional"/>
       <node ref="J8" pin="31" pinfunction="Pin_31_31" pintype="passive"/>
     </net>
     <net code="116" name="PE10" class="Default">
-      <node ref="J14" pin="B17" pinfunction="B17_/_PE10_B17" pintype="bidirectional"/>
+      <node ref="J14" pin="B15" pinfunction="B15_/_PE10_B15" pintype="bidirectional"/>
       <node ref="J8" pin="30" pinfunction="Pin_30_30" pintype="passive"/>
     </net>
     <net code="117" name="PE11" class="Default">
-      <node ref="J14" pin="B18" pinfunction="B18_/_PE11_B18" pintype="bidirectional"/>
+      <node ref="J14" pin="B16" pinfunction="B16_/_PE11_B16" pintype="bidirectional"/>
       <node ref="J8" pin="29" pinfunction="Pin_29_29" pintype="passive"/>
     </net>
     <net code="118" name="PE12" class="Default">
-      <node ref="J14" pin="B20" pinfunction="B20_/_PE12_B20" pintype="bidirectional"/>
+      <node ref="J14" pin="B17" pinfunction="B17_/_PE12_B17" pintype="bidirectional"/>
       <node ref="J8" pin="28" pinfunction="Pin_28_28" pintype="passive"/>
     </net>
     <net code="119" name="PE13" class="Default">
-      <node ref="J14" pin="B21" pinfunction="B21_/_PE13_B21" pintype="bidirectional"/>
+      <node ref="J14" pin="B18" pinfunction="B18_/_PE13_B18" pintype="bidirectional"/>
       <node ref="J8" pin="27" pinfunction="Pin_27_27" pintype="passive"/>
     </net>
     <net code="120" name="PE14" class="Default">
-      <node ref="J14" pin="B22" pinfunction="B22_/_PE14_B22" pintype="bidirectional"/>
+      <node ref="J14" pin="B19" pinfunction="B19_/_PE14_B19" pintype="bidirectional"/>
       <node ref="J8" pin="26" pinfunction="Pin_26_26" pintype="passive"/>
     </net>
     <net code="121" name="PE15" class="Default">
-      <node ref="J14" pin="B23" pinfunction="B23_/_PE15_B23" pintype="bidirectional"/>
+      <node ref="J14" pin="B20" pinfunction="B20_/_PE15_B20" pintype="bidirectional"/>
       <node ref="J8" pin="25" pinfunction="Pin_25_25" pintype="passive"/>
     </net>
     <net code="122" name="PH0_EDGE" class="Default">
-      <node ref="J14" pin="A38" pinfunction="A38_/_PH0_A38" pintype="bidirectional"/>
+      <node ref="J14" pin="A14" pinfunction="A14_/_PH0_EDGE_A14" pintype="bidirectional"/>
       <node ref="J9" pin="33" pinfunction="Pin_33_33" pintype="passive"/>
     </net>
     <net code="123" name="PH1_EDGE" class="Default">
-      <node ref="J14" pin="B38" pinfunction="B38_/_PH1_B38" pintype="bidirectional"/>
+      <node ref="J14" pin="A13" pinfunction="A13_/_PH1_EDGE_A13" pintype="bidirectional"/>
       <node ref="J9" pin="34" pinfunction="Pin_34_34" pintype="passive"/>
     </net>
     <net code="124" name="PH2" class="Default">
-      <node ref="J14" pin="B2" pinfunction="B2_/_PH2_B2" pintype="bidirectional"/>
+      <node ref="J14" pin="A28" pinfunction="A28_/_PH2_A28" pintype="bidirectional"/>
       <node ref="J9" pin="19" pinfunction="Pin_19_19" pintype="passive"/>
     </net>
     <net code="125" name="PH3" class="Default">
-      <node ref="J14" pin="B19" pinfunction="B19_/_PH3_B19" pintype="bidirectional"/>
+      <node ref="J14" pin="B44" pinfunction="B44_/_PH3_B44" pintype="bidirectional"/>
       <node ref="J8" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
     </net>
     <net code="126" name="PH4" class="Default">
-      <node ref="J14" pin="A27" pinfunction="A27_/_PH4_A27" pintype="bidirectional"/>
+      <node ref="J14" pin="A7" pinfunction="A7_/_PH4_A7" pintype="bidirectional"/>
       <node ref="J7" pin="10" pinfunction="DET_A_10" pintype="passive"/>
       <node ref="J9" pin="39" pinfunction="Pin_39_39" pintype="passive"/>
       <node ref="R44" pin="2" pintype="passive"/>
     </net>
     <net code="127" name="PH5" class="Default">
-      <node ref="J14" pin="B27" pinfunction="B27_/_PH5_B27" pintype="bidirectional"/>
+      <node ref="J14" pin="A5" pinfunction="A5_/_PH5_A5" pintype="bidirectional"/>
       <node ref="J9" pin="40" pinfunction="Pin_40_40" pintype="passive"/>
     </net>
     <net code="128" name="PH15" class="Default">
-      <node ref="J14" pin="A19" pinfunction="A19_/_PH15_A19" pintype="bidirectional"/>
+      <node ref="J14" pin="A18" pinfunction="A18_/_PH15_A18" pintype="bidirectional"/>
       <node ref="J9" pin="29" pinfunction="Pin_29_29" pintype="passive"/>
     </net>
     <net code="129" name="PHY_1V2" class="Default">
@@ -3484,17 +3484,17 @@
       <node ref="U4" pin="6" pinfunction="VDDCR_6" pintype="power_out"/>
     </net>
     <net code="130" name="VREF_MCU" class="Default">
-      <node ref="J14" pin="B3" pinfunction="B3_/_VA_B3" pintype="bidirectional"/>
+      <node ref="J14" pin="A6" pinfunction="A6_/_VREF_MCU_A6" pintype="bidirectional"/>
       <node ref="TP6" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
     <net code="131" name="unconnected-(J3-NC-Pad7)" class="Default">
       <node ref="J3" pin="7" pinfunction="NC_7" pintype="no_connect"/>
     </net>
-    <net code="132" name="unconnected-(J14A-A3_{slash}_VBAT-PadA3)" class="Default">
-      <node ref="J14" pin="A3" pinfunction="A3_/_VBAT_A3" pintype="bidirectional+no_connect"/>
+    <net code="132" name="unconnected-(J14B-B45_{slash}_NC-PadB45)" class="Default">
+      <node ref="J14" pin="B45" pinfunction="B45_/_NC_B45" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="133" name="unconnected-(J14A-B25_{slash}_PB11-PadB25)" class="Default">
-      <node ref="J14" pin="B25" pinfunction="B25_/_PB11_B25" pintype="bidirectional+no_connect"/>
+    <net code="133" name="unconnected-(J14B-B46_{slash}_NC-PadB46)" class="Default">
+      <node ref="J14" pin="B46" pinfunction="B46_/_NC_B46" pintype="bidirectional+no_connect"/>
     </net>
     <net code="134" name="unconnected-(U4-XTAL2-Pad4)" class="Default">
       <node ref="U4" pin="4" pinfunction="XTAL2_4" pintype="output+no_connect"/>

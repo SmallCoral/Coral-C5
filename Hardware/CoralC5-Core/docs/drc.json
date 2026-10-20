@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/drc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-10-19T21:41:49",
+    "date": "2026-10-20T11:43:23",
     "ignored_checks": [
         {
             "description": "Footprint has no courtyard defined",
@@ -28,94 +28,10 @@
         "error",
         "warning"
     ],
-    "kicad_version": "10.0.6",
-    "schematic_parity": [
-        {
-            "description": "焊盘网络 (Net-(J2-D+-PadA6)) 与原理图 (unconnected-(J2-D+-PadA6)) 指定的网络不匹配",
-            "items": [
-                {
-                    "description": "F.Cu 上 J2 的焊盘 A6 [Net-(J2-D+-PadA6)]",
-                    "pos": {
-                        "x": 133.109999,
-                        "y": 85.75
-                    },
-                    "uuid": "88784ec6-5c0d-4e16-8edb-bbd22c251fb9"
-                }
-            ],
-            "severity": "warning",
-            "type": "net_conflict"
-        },
-        {
-            "description": "焊盘网络 (Net-(J2-D+-PadA6)) 与原理图 (Net-(J2-D+-PadB6)) 指定的网络不匹配",
-            "items": [
-                {
-                    "description": "F.Cu 上 J2 的焊盘 B6 [Net-(J2-D+-PadA6)]",
-                    "pos": {
-                        "x": 133.109999,
-                        "y": 84.75
-                    },
-                    "uuid": "bbaf1031-9753-42b9-ae68-1fd84157824c"
-                }
-            ],
-            "severity": "warning",
-            "type": "net_conflict"
-        },
-        {
-            "description": "焊盘网络 (+3V3) 与原理图 (unconnected-(U2-FB-Pad1)) 指定的网络不匹配",
-            "items": [
-                {
-                    "description": "F.Cu 上 U2 的焊盘 1 [+3V3]",
-                    "pos": {
-                        "x": 129.3625,
-                        "y": 62.8375
-                    },
-                    "uuid": "076c54f5-1c82-4570-8737-c61a1038a710"
-                }
-            ],
-            "severity": "warning",
-            "type": "net_conflict"
-        },
-        {
-            "description": "焊盘网络 (Net-(J2-D+-PadA6)) 与原理图 (Net-(J2-D+-PadB6)) 指定的网络不匹配",
-            "items": [
-                {
-                    "description": "F.Cu 上 U3 的焊盘 3 [Net-(J2-D+-PadA6)]",
-                    "pos": {
-                        "x": 127.737499,
-                        "y": 83.1375
-                    },
-                    "uuid": "168d5103-8be6-44c9-88d5-151869a1c7dd"
-                }
-            ],
-            "severity": "warning",
-            "type": "net_conflict"
-        }
-    ],
+    "kicad_version": "10.0.5",
+    "schematic_parity": [],
     "source": "CoralC5-Core.kicad_pcb",
     "unconnected_items": [
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 SW2 的焊盘 1 [PH2]",
-                    "pos": {
-                        "x": 82.0,
-                        "y": 61.25
-                    },
-                    "uuid": "01167179-e3c6-4327-8eae-0efec24cea61"
-                },
-                {
-                    "description": "F.Cu 上 J13 的焊盘 B2 [PH2]",
-                    "pos": {
-                        "x": 81.0,
-                        "y": 100.0
-                    },
-                    "uuid": "6c44b681-90ec-4579-b53d-58252bb59152"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
         {
             "description": "Missing connection between items",
             "items": [
@@ -166,6 +82,29 @@
             "description": "Missing connection between items",
             "items": [
                 {
+                    "description": "B.Cu 上 J13 的焊盘 A28 [PH2]",
+                    "pos": {
+                        "x": 109.0,
+                        "y": 100.0
+                    },
+                    "uuid": "aaecafb9-633d-4b24-a5a1-d8aae6af3af5"
+                },
+                {
+                    "description": "F.Cu 上 U1 的焊盘 94 [PH2]",
+                    "pos": {
+                        "x": 108.105724,
+                        "y": 65.651635
+                    },
+                    "uuid": "6d1b4499-61a3-4a97-adc6-9084ea2e4c4e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
                     "description": "F.Cu 上 TP1 的焊盘 1 [+3V3]",
                     "pos": {
                         "x": 73.0,
@@ -180,6 +119,52 @@
                         "y": 85.7
                     },
                     "uuid": "9de58c52-aab2-4d5f-a46a-9ca90ef91e20"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 R6 的焊盘 1 [+3V3]",
+                    "pos": {
+                        "x": 76.175,
+                        "y": 65.599999
+                    },
+                    "uuid": "94a090ee-4b7f-4872-958a-e6922ebc66c1"
+                },
+                {
+                    "description": "F.Cu 上 R5 的焊盘 1 [+3V3]",
+                    "pos": {
+                        "x": 86.675,
+                        "y": 75.0
+                    },
+                    "uuid": "f9f1bc2a-103b-46af-9d9f-04fde8e4cbff"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 R49 的焊盘 1 [+3V3]",
+                    "pos": {
+                        "x": 76.675,
+                        "y": 85.7
+                    },
+                    "uuid": "9de58c52-aab2-4d5f-a46a-9ca90ef91e20"
+                },
+                {
+                    "description": "F.Cu 上 R5 的焊盘 1 [+3V3]",
+                    "pos": {
+                        "x": 86.675,
+                        "y": 75.0
+                    },
+                    "uuid": "f9f1bc2a-103b-46af-9d9f-04fde8e4cbff"
                 }
             ],
             "severity": "error",
@@ -220,35 +205,12 @@
                     "uuid": "f9f1bc2a-103b-46af-9d9f-04fde8e4cbff"
                 },
                 {
-                    "description": "F.Cu 上 R6 的焊盘 1 [+3V3]",
+                    "description": "F.Cu 上 C13 的焊盘 1 [+3V3]",
                     "pos": {
-                        "x": 76.175,
-                        "y": 65.599999
+                        "x": 90.025,
+                        "y": 77.4
                     },
-                    "uuid": "94a090ee-4b7f-4872-958a-e6922ebc66c1"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 R5 的焊盘 1 [+3V3]",
-                    "pos": {
-                        "x": 86.675,
-                        "y": 75.0
-                    },
-                    "uuid": "f9f1bc2a-103b-46af-9d9f-04fde8e4cbff"
-                },
-                {
-                    "description": "F.Cu 上 R49 的焊盘 1 [+3V3]",
-                    "pos": {
-                        "x": 76.675,
-                        "y": 85.7
-                    },
-                    "uuid": "9de58c52-aab2-4d5f-a46a-9ca90ef91e20"
+                    "uuid": "17053720-5cc4-42f0-b851-80a09986c325"
                 }
             ],
             "severity": "error",
@@ -272,29 +234,6 @@
                         "y": 77.4
                     },
                     "uuid": "84c50624-20e2-4276-8320-1af3b24d0aa5"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 C13 的焊盘 1 [+3V3]",
-                    "pos": {
-                        "x": 90.025,
-                        "y": 77.4
-                    },
-                    "uuid": "17053720-5cc4-42f0-b851-80a09986c325"
-                },
-                {
-                    "description": "F.Cu 上 R5 的焊盘 1 [+3V3]",
-                    "pos": {
-                        "x": 86.675,
-                        "y": 75.0
-                    },
-                    "uuid": "f9f1bc2a-103b-46af-9d9f-04fde8e4cbff"
                 }
             ],
             "severity": "error",
@@ -364,6 +303,29 @@
                         "y": 66.5
                     },
                     "uuid": "8c1f5282-64a5-48cb-b0fd-94abf38cabff"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 28 [+3V3]",
+                    "pos": {
+                        "x": 95.837422,
+                        "y": 75.091511
+                    },
+                    "uuid": "9799f3f4-f1a3-495d-b010-437dd549af73"
+                },
+                {
+                    "description": "F.Cu 上 U1 的焊盘 50 [+3V3]",
+                    "pos": {
+                        "x": 103.615596,
+                        "y": 82.869685
+                    },
+                    "uuid": "941fbd7c-7d46-4885-998e-9ed81a2d8cdc"
                 }
             ],
             "severity": "error",
@@ -396,52 +358,6 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 U1 的焊盘 50 [+3V3]",
-                    "pos": {
-                        "x": 103.615596,
-                        "y": 82.869685
-                    },
-                    "uuid": "941fbd7c-7d46-4885-998e-9ed81a2d8cdc"
-                },
-                {
-                    "description": "F.Cu 上 U1 的焊盘 28 [+3V3]",
-                    "pos": {
-                        "x": 95.837422,
-                        "y": 75.091511
-                    },
-                    "uuid": "9799f3f4-f1a3-495d-b010-437dd549af73"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 U1 的焊盘 50 [+3V3]",
-                    "pos": {
-                        "x": 103.615596,
-                        "y": 82.869685
-                    },
-                    "uuid": "941fbd7c-7d46-4885-998e-9ed81a2d8cdc"
-                },
-                {
-                    "description": "F.Cu 上 U1 的焊盘 75 [+3V3]",
-                    "pos": {
-                        "x": 114.469685,
-                        "y": 74.384404
-                    },
-                    "uuid": "71ca6151-9571-40b3-9ce7-5074b966bb03"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
                     "description": "F.Cu 上 C10 的焊盘 1 [+3V3]",
                     "pos": {
                         "x": 104.6,
@@ -456,6 +372,29 @@
                         "y": 82.869685
                     },
                     "uuid": "941fbd7c-7d46-4885-998e-9ed81a2d8cdc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 100 [+3V3]",
+                    "pos": {
+                        "x": 105.984404,
+                        "y": 63.530315
+                    },
+                    "uuid": "6b58db68-565e-4a6d-8b3b-32f534beb3d8"
+                },
+                {
+                    "description": "走线 [+3V3] (F.Cu), 长度: 1.5777 mm",
+                    "pos": {
+                        "x": 114.469685,
+                        "y": 74.384404
+                    },
+                    "uuid": "ccd1dc93-1a9c-446f-a66e-2983ed45a3f9"
                 }
             ],
             "severity": "error",
@@ -488,66 +427,20 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 U1 的焊盘 75 [+3V3]",
-                    "pos": {
-                        "x": 114.469685,
-                        "y": 74.384404
-                    },
-                    "uuid": "71ca6151-9571-40b3-9ce7-5074b966bb03"
-                },
-                {
-                    "description": "F.Cu 上 C11 的焊盘 1 [+3V3]",
-                    "pos": {
-                        "x": 117.425,
-                        "y": 74.7
-                    },
-                    "uuid": "fc13993d-bd7c-4236-99b7-a34dc9f03f4f"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 C11 的焊盘 1 [+3V3]",
-                    "pos": {
-                        "x": 117.425,
-                        "y": 74.7
-                    },
-                    "uuid": "fc13993d-bd7c-4236-99b7-a34dc9f03f4f"
-                },
-                {
-                    "description": "F.Cu 上 U2 的焊盘 1 [+3V3]",
-                    "pos": {
-                        "x": 129.3625,
-                        "y": 62.8375
-                    },
-                    "uuid": "076c54f5-1c82-4570-8737-c61a1038a710"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "B.Cu 上 J13 的焊盘 A47 [+3V3]",
-                    "pos": {
-                        "x": 128.0,
-                        "y": 100.0
-                    },
-                    "uuid": "e906d67c-8921-4eb3-afbb-389a85855447"
-                },
-                {
                     "description": "F.Cu 上 J13 的焊盘 B47 [+3V3]",
                     "pos": {
                         "x": 128.0,
                         "y": 100.0
                     },
                     "uuid": "002739f8-da12-4f3d-9a2c-b9bc59f2b77b"
+                },
+                {
+                    "description": "B.Cu 上 J13 的焊盘 A47 [+3V3]",
+                    "pos": {
+                        "x": 128.0,
+                        "y": 100.0
+                    },
+                    "uuid": "e906d67c-8921-4eb3-afbb-389a85855447"
                 }
             ],
             "severity": "error",
@@ -565,12 +458,12 @@
                     "uuid": "e906d67c-8921-4eb3-afbb-389a85855447"
                 },
                 {
-                    "description": "F.Cu 上 C10 的焊盘 1 [+3V3]",
+                    "description": "走线 [+3V3] (F.Cu), 长度: 4.9497 mm",
                     "pos": {
-                        "x": 104.6,
-                        "y": 86.375
+                        "x": 121.0,
+                        "y": 75.5
                     },
-                    "uuid": "7978554b-6ff9-440b-803e-31e5e06f0080"
+                    "uuid": "9594d7c6-0029-4b4d-b295-30818646a445"
                 }
             ],
             "severity": "error",
@@ -580,35 +473,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 R50 的焊盘 1 [+3V3]",
+                    "description": "走线 [+3V3] (F.Cu), 长度: 1.0375 mm",
                     "pos": {
-                        "x": 128.9,
-                        "y": 59.025
+                        "x": 130.3,
+                        "y": 68.6375
                     },
-                    "uuid": "5c827594-4fda-4b87-8c73-b4cdf2b60639"
-                },
-                {
-                    "description": "F.Cu 上 U2 的焊盘 1 [+3V3]",
-                    "pos": {
-                        "x": 129.3625,
-                        "y": 62.8375
-                    },
-                    "uuid": "076c54f5-1c82-4570-8737-c61a1038a710"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 L1 的焊盘 2 [+3V3]",
-                    "pos": {
-                        "x": 134.774999,
-                        "y": 70.5
-                    },
-                    "uuid": "a0f75ca6-02be-47b7-bc3f-4cd0ea32e971"
+                    "uuid": "8046f806-3441-45fa-ab1b-b5dc637321c6"
                 },
                 {
                     "description": "F.Cu 上 C4 的焊盘 1 [+3V3]",
@@ -628,11 +498,26 @@
                 {
                     "description": "F.Cu 上 L1 的焊盘 2 [+3V3]",
                     "pos": {
-                        "x": 134.774999,
-                        "y": 70.5
+                        "x": 131.75,
+                        "y": 59.175
                     },
                     "uuid": "a0f75ca6-02be-47b7-bc3f-4cd0ea32e971"
                 },
+                {
+                    "description": "走线 [+3V3] (F.Cu), 长度: 1.0375 mm",
+                    "pos": {
+                        "x": 130.3,
+                        "y": 68.6375
+                    },
+                    "uuid": "8046f806-3441-45fa-ab1b-b5dc637321c6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
                 {
                     "description": "F.Cu 上 C5 的焊盘 1 [+3V3]",
                     "pos": {
@@ -640,29 +525,14 @@
                         "y": 73.475
                     },
                     "uuid": "71d3e367-907a-432b-8df9-3984131880fe"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 L1 的焊盘 2 [+3V3]",
-                    "pos": {
-                        "x": 134.774999,
-                        "y": 70.5
-                    },
-                    "uuid": "a0f75ca6-02be-47b7-bc3f-4cd0ea32e971"
                 },
                 {
-                    "description": "F.Cu 上 U2 的焊盘 1 [+3V3]",
+                    "description": "F.Cu 上 C4 的焊盘 1 [+3V3]",
                     "pos": {
-                        "x": 129.3625,
-                        "y": 62.8375
+                        "x": 138.0,
+                        "y": 68.475
                     },
-                    "uuid": "076c54f5-1c82-4570-8737-c61a1038a710"
+                    "uuid": "1b4ff981-3300-4bd2-af77-d2f643414937"
                 }
             ],
             "severity": "error",
@@ -672,12 +542,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J13 的焊盘 B3 [VREF_MCU]",
+                    "description": "B.Cu 上 J13 的焊盘 A6 [VREF_MCU]",
                     "pos": {
-                        "x": 82.0,
+                        "x": 85.0,
                         "y": 100.0
                     },
-                    "uuid": "3c0d68d0-d3f7-4c3b-ad3b-32421b7e12f3"
+                    "uuid": "db3452f4-2f99-4cd4-88f1-a1b906d69f1f"
                 },
                 {
                     "description": "F.Cu 上 R5 的焊盘 2 [VREF_MCU]",
@@ -764,20 +634,20 @@
             "description": "Missing connection between items",
             "items": [
                 {
+                    "description": "B.Cu 上 J13 的焊盘 A13 [PH1_EDGE]",
+                    "pos": {
+                        "x": 94.0,
+                        "y": 100.0
+                    },
+                    "uuid": "fd8fa105-9d19-4a49-8767-03fab8ed9bb8"
+                },
+                {
                     "description": "F.Cu 上 R46 的焊盘 1 [PH1_EDGE]",
                     "pos": {
                         "x": 98.1,
                         "y": 64.725
                     },
                     "uuid": "1a92da35-d8ec-455e-a325-f7fd59e32150"
-                },
-                {
-                    "description": "F.Cu 上 J13 的焊盘 B38 [PH1_EDGE]",
-                    "pos": {
-                        "x": 119.0,
-                        "y": 100.0
-                    },
-                    "uuid": "7b12a75f-550a-43b5-878f-1a516235989b"
                 }
             ],
             "severity": "error",
@@ -856,20 +726,43 @@
             "description": "Missing connection between items",
             "items": [
                 {
+                    "description": "F.Cu 上 C3 的焊盘 1 [+5V_SYS]",
+                    "pos": {
+                        "x": 128.75,
+                        "y": 67.475
+                    },
+                    "uuid": "3051ae42-7330-4e41-81b7-966e4d04a312"
+                },
+                {
                     "description": "F.Cu 上 C2 的焊盘 1 [+5V_SYS]",
                     "pos": {
-                        "x": 126.3,
-                        "y": 63.975
+                        "x": 126.75,
+                        "y": 67.475
                     },
                     "uuid": "6884bd12-2d7e-4b28-be95-6822ea1b4761"
-                },
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
                 {
                     "description": "F.Cu 上 C3 的焊盘 1 [+5V_SYS]",
                     "pos": {
-                        "x": 125.225,
-                        "y": 66.099999
+                        "x": 128.75,
+                        "y": 67.475
                     },
                     "uuid": "3051ae42-7330-4e41-81b7-966e4d04a312"
+                },
+                {
+                    "description": "F.Cu 上 U2 的焊盘 2 [+5V_SYS]",
+                    "pos": {
+                        "x": 131.25,
+                        "y": 68.6375
+                    },
+                    "uuid": "3c5b10cb-c0c8-48df-880b-f6f4154fb337"
                 }
             ],
             "severity": "error",
@@ -887,12 +780,12 @@
                     "uuid": "d3a8a629-98cf-405e-be7c-d7f2065124cb"
                 },
                 {
-                    "description": "F.Cu 上 J13 的焊盘 B48 [+5V_SYS]",
+                    "description": "走线 [+5V_SYS] (F.Cu), 长度: 6.0000 mm",
                     "pos": {
                         "x": 129.0,
-                        "y": 100.0
+                        "y": 94.0
                     },
-                    "uuid": "458dd4e5-6a31-4f0b-9582-b2d96c844774"
+                    "uuid": "ffba48b6-3254-4ba9-882f-8a15e2ed566c"
                 }
             ],
             "severity": "error",
@@ -902,89 +795,20 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A48 [+5V_SYS]",
+                    "description": "走线 [+5V_SYS] (F.Cu), 长度: 2.8125 mm",
                     "pos": {
-                        "x": 129.0,
-                        "y": 100.0
+                        "x": 132.2,
+                        "y": 71.45
                     },
-                    "uuid": "d3a8a629-98cf-405e-be7c-d7f2065124cb"
+                    "uuid": "0612a3c3-0d0f-426a-aa65-34bb3f007929"
                 },
-                {
-                    "description": "F.Cu 上 D2 的焊盘 1 [+5V_SYS]",
-                    "pos": {
-                        "x": 132.022499,
-                        "y": 77.0
-                    },
-                    "uuid": "0274586a-8f80-4286-9751-3c2efae4c7d5"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
                 {
                     "description": "F.Cu 上 U2 的焊盘 2 [+5V_SYS]",
                     "pos": {
-                        "x": 129.3625,
-                        "y": 63.7875
+                        "x": 131.25,
+                        "y": 68.6375
                     },
                     "uuid": "3c5b10cb-c0c8-48df-880b-f6f4154fb337"
-                },
-                {
-                    "description": "F.Cu 上 U2 的焊盘 3 [+5V_SYS]",
-                    "pos": {
-                        "x": 129.3625,
-                        "y": 64.7375
-                    },
-                    "uuid": "80c5bba4-f37c-4fba-bc4d-1287c25757cf"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 U2 的焊盘 2 [+5V_SYS]",
-                    "pos": {
-                        "x": 129.3625,
-                        "y": 63.7875
-                    },
-                    "uuid": "3c5b10cb-c0c8-48df-880b-f6f4154fb337"
-                },
-                {
-                    "description": "F.Cu 上 C2 的焊盘 1 [+5V_SYS]",
-                    "pos": {
-                        "x": 126.3,
-                        "y": 63.975
-                    },
-                    "uuid": "6884bd12-2d7e-4b28-be95-6822ea1b4761"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 D2 的焊盘 1 [+5V_SYS]",
-                    "pos": {
-                        "x": 132.022499,
-                        "y": 77.0
-                    },
-                    "uuid": "0274586a-8f80-4286-9751-3c2efae4c7d5"
-                },
-                {
-                    "description": "F.Cu 上 U2 的焊盘 3 [+5V_SYS]",
-                    "pos": {
-                        "x": 129.3625,
-                        "y": 64.7375
-                    },
-                    "uuid": "80c5bba4-f37c-4fba-bc4d-1287c25757cf"
                 }
             ],
             "severity": "error",
@@ -1008,29 +832,6 @@
                         "y": 56.475
                     },
                     "uuid": "df3a4856-d738-42f8-bc1a-78dbb226e6b7"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 SW5 的焊盘 2 [GND]",
-                    "pos": {
-                        "x": 77.5,
-                        "y": 73.55
-                    },
-                    "uuid": "a2076486-ebd5-4c89-9966-fcc2dc4065a7"
-                },
-                {
-                    "description": "F.Cu 上 C16 的焊盘 2 [GND]",
-                    "pos": {
-                        "x": 81.275,
-                        "y": 65.599999
-                    },
-                    "uuid": "b4205ae6-47cc-4194-a064-74b09d0f0957"
                 }
             ],
             "severity": "error",
@@ -1094,12 +895,12 @@
                     "uuid": "b4205ae6-47cc-4194-a064-74b09d0f0957"
                 },
                 {
-                    "description": "F.Cu 上 C14 的焊盘 2 [GND]",
+                    "description": "F.Cu 上 SW5 的焊盘 2 [GND]",
                     "pos": {
-                        "x": 88.275,
-                        "y": 70.3
+                        "x": 77.25,
+                        "y": 73.3
                     },
-                    "uuid": "c4eb780f-a24c-436a-9746-7ddd1fb7bac2"
+                    "uuid": "a2076486-ebd5-4c89-9966-fcc2dc4065a7"
                 }
             ],
             "severity": "error",
@@ -1108,83 +909,6 @@
         {
             "description": "Missing connection between items",
             "items": [
-                {
-                    "description": "F.Cu 上 C14 的焊盘 2 [GND]",
-                    "pos": {
-                        "x": 88.275,
-                        "y": 70.3
-                    },
-                    "uuid": "c4eb780f-a24c-436a-9746-7ddd1fb7bac2"
-                },
-                {
-                    "description": "F.Cu 上 C15 的焊盘 2 [GND]",
-                    "pos": {
-                        "x": 88.275,
-                        "y": 72.6
-                    },
-                    "uuid": "04ba5997-2b2d-43b7-8c0a-fae74d181287"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 C13 的焊盘 2 [GND]",
-                    "pos": {
-                        "x": 91.575,
-                        "y": 77.4
-                    },
-                    "uuid": "2905f6cc-1936-4d75-aca8-b8d0b9c5cb0d"
-                },
-                {
-                    "description": "F.Cu 上 C9 的焊盘 2 [GND]",
-                    "pos": {
-                        "x": 95.175,
-                        "y": 77.4
-                    },
-                    "uuid": "971410c4-7ca3-43b9-9a96-858d18f52b6d"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 C13 的焊盘 2 [GND]",
-                    "pos": {
-                        "x": 91.575,
-                        "y": 77.4
-                    },
-                    "uuid": "2905f6cc-1936-4d75-aca8-b8d0b9c5cb0d"
-                },
-                {
-                    "description": "F.Cu 上 C15 的焊盘 2 [GND]",
-                    "pos": {
-                        "x": 88.275,
-                        "y": 72.6
-                    },
-                    "uuid": "04ba5997-2b2d-43b7-8c0a-fae74d181287"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 C13 的焊盘 2 [GND]",
-                    "pos": {
-                        "x": 91.575,
-                        "y": 77.4
-                    },
-                    "uuid": "2905f6cc-1936-4d75-aca8-b8d0b9c5cb0d"
-                },
                 {
                     "description": "F.Cu 上 TP4 的焊盘 1 [GND]",
                     "pos": {
@@ -1192,6 +916,14 @@
                         "y": 90.0
                     },
                     "uuid": "e2b6db93-1b44-44ab-b59d-5eba7c82b193"
+                },
+                {
+                    "description": "F.Cu 上 C13 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 91.575,
+                        "y": 77.4
+                    },
+                    "uuid": "2905f6cc-1936-4d75-aca8-b8d0b9c5cb0d"
                 }
             ],
             "severity": "error",
@@ -1200,83 +932,6 @@
         {
             "description": "Missing connection between items",
             "items": [
-                {
-                    "description": "F.Cu 上 Y1 的焊盘 4 [GND]",
-                    "pos": {
-                        "x": 93.35,
-                        "y": 64.3
-                    },
-                    "uuid": "fb610ea7-cab1-488b-b976-cb6ce01cb9cc"
-                },
-                {
-                    "description": "F.Cu 上 C17 的焊盘 2 [GND]",
-                    "pos": {
-                        "x": 93.775,
-                        "y": 66.7
-                    },
-                    "uuid": "cd62eead-c5b1-4cc0-b8ca-37b9bd0c0531"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 Y1 的焊盘 4 [GND]",
-                    "pos": {
-                        "x": 93.35,
-                        "y": 64.3
-                    },
-                    "uuid": "fb610ea7-cab1-488b-b976-cb6ce01cb9cc"
-                },
-                {
-                    "description": "F.Cu 上 Y1 的焊盘 2 [GND]",
-                    "pos": {
-                        "x": 95.05,
-                        "y": 62.1
-                    },
-                    "uuid": "2268cf45-9b91-4b57-a417-61914660294f"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 C17 的焊盘 2 [GND]",
-                    "pos": {
-                        "x": 93.775,
-                        "y": 66.7
-                    },
-                    "uuid": "cd62eead-c5b1-4cc0-b8ca-37b9bd0c0531"
-                },
-                {
-                    "description": "F.Cu 上 C8 的焊盘 2 [GND]",
-                    "pos": {
-                        "x": 97.175,
-                        "y": 66.5
-                    },
-                    "uuid": "25fa9828-5fe3-4e77-9433-f0605b5d86f3"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 C18 的焊盘 2 [GND]",
-                    "pos": {
-                        "x": 94.975,
-                        "y": 59.7
-                    },
-                    "uuid": "88cf08f9-5305-4c68-8a35-1fea7f350485"
-                },
                 {
                     "description": "F.Cu 上 R7 的焊盘 2 [GND]",
                     "pos": {
@@ -1284,21 +939,6 @@
                         "y": 56.475
                     },
                     "uuid": "df3a4856-d738-42f8-bc1a-78dbb226e6b7"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 Y1 的焊盘 2 [GND]",
-                    "pos": {
-                        "x": 95.05,
-                        "y": 62.1
-                    },
-                    "uuid": "2268cf45-9b91-4b57-a417-61914660294f"
                 },
                 {
                     "description": "F.Cu 上 C18 的焊盘 2 [GND]",
@@ -1316,6 +956,144 @@
             "description": "Missing connection between items",
             "items": [
                 {
+                    "description": "F.Cu 上 C14 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 88.275,
+                        "y": 70.3
+                    },
+                    "uuid": "c4eb780f-a24c-436a-9746-7ddd1fb7bac2"
+                },
+                {
+                    "description": "F.Cu 上 C15 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 88.275,
+                        "y": 72.6
+                    },
+                    "uuid": "04ba5997-2b2d-43b7-8c0a-fae74d181287"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 C14 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 88.275,
+                        "y": 70.3
+                    },
+                    "uuid": "c4eb780f-a24c-436a-9746-7ddd1fb7bac2"
+                },
+                {
+                    "description": "F.Cu 上 C16 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 81.275,
+                        "y": 65.599999
+                    },
+                    "uuid": "b4205ae6-47cc-4194-a064-74b09d0f0957"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 C15 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 88.275,
+                        "y": 72.6
+                    },
+                    "uuid": "04ba5997-2b2d-43b7-8c0a-fae74d181287"
+                },
+                {
+                    "description": "F.Cu 上 C13 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 91.575,
+                        "y": 77.4
+                    },
+                    "uuid": "2905f6cc-1936-4d75-aca8-b8d0b9c5cb0d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 Y1 的焊盘 4 [GND]",
+                    "pos": {
+                        "x": 93.35,
+                        "y": 64.3
+                    },
+                    "uuid": "fb610ea7-cab1-488b-b976-cb6ce01cb9cc"
+                },
+                {
+                    "description": "F.Cu 上 Y1 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 95.05,
+                        "y": 62.1
+                    },
+                    "uuid": "2268cf45-9b91-4b57-a417-61914660294f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 C17 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 93.775,
+                        "y": 66.7
+                    },
+                    "uuid": "cd62eead-c5b1-4cc0-b8ca-37b9bd0c0531"
+                },
+                {
+                    "description": "F.Cu 上 Y1 的焊盘 4 [GND]",
+                    "pos": {
+                        "x": 93.35,
+                        "y": 64.3
+                    },
+                    "uuid": "fb610ea7-cab1-488b-b976-cb6ce01cb9cc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 C18 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 94.975,
+                        "y": 59.7
+                    },
+                    "uuid": "88cf08f9-5305-4c68-8a35-1fea7f350485"
+                },
+                {
+                    "description": "F.Cu 上 Y1 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 95.05,
+                        "y": 62.1
+                    },
+                    "uuid": "2268cf45-9b91-4b57-a417-61914660294f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
                     "description": "F.Cu 上 C9 的焊盘 2 [GND]",
                     "pos": {
                         "x": 95.175,
@@ -1330,6 +1108,29 @@
                         "y": 74.737957
                     },
                     "uuid": "1e511501-0a70-4c52-8de3-a903b042d0d7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 C9 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 95.175,
+                        "y": 77.4
+                    },
+                    "uuid": "971410c4-7ca3-43b9-9a96-858d18f52b6d"
+                },
+                {
+                    "description": "F.Cu 上 C13 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 91.575,
+                        "y": 77.4
+                    },
+                    "uuid": "2905f6cc-1936-4d75-aca8-b8d0b9c5cb0d"
                 }
             ],
             "severity": "error",
@@ -1370,12 +1171,12 @@
                     "uuid": "25fa9828-5fe3-4e77-9433-f0605b5d86f3"
                 },
                 {
-                    "description": "F.Cu 上 U1 的焊盘 10 [GND]",
+                    "description": "F.Cu 上 C17 的焊盘 2 [GND]",
                     "pos": {
-                        "x": 100.433616,
-                        "y": 66.712295
+                        "x": 93.775,
+                        "y": 66.7
                     },
-                    "uuid": "3de30076-88d9-443d-8c97-bcc00bd55ea0"
+                    "uuid": "cd62eead-c5b1-4cc0-b8ca-37b9bd0c0531"
                 }
             ],
             "severity": "error",
@@ -1407,83 +1208,6 @@
         {
             "description": "Missing connection between items",
             "items": [
-                {
-                    "description": "F.Cu 上 U1 的焊盘 10 [GND]",
-                    "pos": {
-                        "x": 100.433616,
-                        "y": 66.712295
-                    },
-                    "uuid": "3de30076-88d9-443d-8c97-bcc00bd55ea0"
-                },
-                {
-                    "description": "F.Cu 上 U1 的焊盘 99 [GND]",
-                    "pos": {
-                        "x": 106.337957,
-                        "y": 63.883868
-                    },
-                    "uuid": "6cbb9d95-b676-404a-a7b7-73507dc47b52"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 C7 的焊盘 2 [GND]",
-                    "pos": {
-                        "x": 101.0,
-                        "y": 84.825
-                    },
-                    "uuid": "0de08ad9-d6ef-4c77-9e6c-d8de7293b645"
-                },
-                {
-                    "description": "F.Cu 上 C9 的焊盘 2 [GND]",
-                    "pos": {
-                        "x": 95.175,
-                        "y": 77.4
-                    },
-                    "uuid": "971410c4-7ca3-43b9-9a96-858d18f52b6d"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 U1 的焊盘 49 [GND]",
-                    "pos": {
-                        "x": 103.262043,
-                        "y": 82.516132
-                    },
-                    "uuid": "11fbecdc-6b90-4448-a498-a5128b196909"
-                },
-                {
-                    "description": "F.Cu 上 C7 的焊盘 2 [GND]",
-                    "pos": {
-                        "x": 101.0,
-                        "y": 84.825
-                    },
-                    "uuid": "0de08ad9-d6ef-4c77-9e6c-d8de7293b645"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 C20 的焊盘 2 [GND]",
-                    "pos": {
-                        "x": 103.875,
-                        "y": 55.8
-                    },
-                    "uuid": "d4f447b5-3d85-4e9b-b032-feadec7b6777"
-                },
                 {
                     "description": "F.Cu 上 C19 的焊盘 2 [GND]",
                     "pos": {
@@ -1491,90 +1215,6 @@
                         "y": 55.8
                     },
                     "uuid": "f51e49d2-f3fb-4448-a536-afeb960b9805"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 C10 的焊盘 2 [GND]",
-                    "pos": {
-                        "x": 104.6,
-                        "y": 84.825
-                    },
-                    "uuid": "4423c9df-fc67-487c-b7bc-743e581e7d51"
-                },
-                {
-                    "description": "F.Cu 上 U1 的焊盘 49 [GND]",
-                    "pos": {
-                        "x": 103.262043,
-                        "y": 82.516132
-                    },
-                    "uuid": "11fbecdc-6b90-4448-a498-a5128b196909"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 U1 的焊盘 99 [GND]",
-                    "pos": {
-                        "x": 106.337957,
-                        "y": 63.883868
-                    },
-                    "uuid": "6cbb9d95-b676-404a-a7b7-73507dc47b52"
-                },
-                {
-                    "description": "F.Cu 上 C12 的焊盘 2 [GND]",
-                    "pos": {
-                        "x": 107.9,
-                        "y": 60.225
-                    },
-                    "uuid": "fc0c625e-be60-4972-ac80-c5ff902089b9"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 U1 的焊盘 99 [GND]",
-                    "pos": {
-                        "x": 106.337957,
-                        "y": 63.883868
-                    },
-                    "uuid": "6cbb9d95-b676-404a-a7b7-73507dc47b52"
-                },
-                {
-                    "description": "F.Cu 上 U1 的焊盘 74 [GND]",
-                    "pos": {
-                        "x": 114.116132,
-                        "y": 74.737957
-                    },
-                    "uuid": "b4009310-a2cc-4f59-b5cf-7e6d46118a69"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 C12 的焊盘 2 [GND]",
-                    "pos": {
-                        "x": 107.9,
-                        "y": 60.225
-                    },
-                    "uuid": "fc0c625e-be60-4972-ac80-c5ff902089b9"
                 },
                 {
                     "description": "F.Cu 上 C20 的焊盘 2 [GND]",
@@ -1592,20 +1232,20 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 U1 的焊盘 74 [GND]",
+                    "description": "F.Cu 上 U1 的焊盘 10 [GND]",
                     "pos": {
-                        "x": 114.116132,
-                        "y": 74.737957
+                        "x": 100.433616,
+                        "y": 66.712295
                     },
-                    "uuid": "b4009310-a2cc-4f59-b5cf-7e6d46118a69"
+                    "uuid": "3de30076-88d9-443d-8c97-bcc00bd55ea0"
                 },
                 {
-                    "description": "F.Cu 上 C11 的焊盘 2 [GND]",
+                    "description": "F.Cu 上 C8 的焊盘 2 [GND]",
                     "pos": {
-                        "x": 118.975,
-                        "y": 74.7
+                        "x": 97.175,
+                        "y": 66.5
                     },
-                    "uuid": "125b5497-5700-4f65-8432-23291597cf9b"
+                    "uuid": "25fa9828-5fe3-4e77-9433-f0605b5d86f3"
                 }
             ],
             "severity": "error",
@@ -1615,20 +1255,250 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 C11 的焊盘 2 [GND]",
+                    "description": "F.Cu 上 C7 的焊盘 2 [GND]",
                     "pos": {
-                        "x": 118.975,
-                        "y": 74.7
+                        "x": 101.0,
+                        "y": 84.825
                     },
-                    "uuid": "125b5497-5700-4f65-8432-23291597cf9b"
+                    "uuid": "0de08ad9-d6ef-4c77-9e6c-d8de7293b645"
+                },
+                {
+                    "description": "F.Cu 上 U1 的焊盘 49 [GND]",
+                    "pos": {
+                        "x": 103.262043,
+                        "y": 82.516132
+                    },
+                    "uuid": "11fbecdc-6b90-4448-a498-a5128b196909"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 C7 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 101.0,
+                        "y": 84.825
+                    },
+                    "uuid": "0de08ad9-d6ef-4c77-9e6c-d8de7293b645"
+                },
+                {
+                    "description": "F.Cu 上 C9 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 95.175,
+                        "y": 77.4
+                    },
+                    "uuid": "971410c4-7ca3-43b9-9a96-858d18f52b6d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 49 [GND]",
+                    "pos": {
+                        "x": 103.262043,
+                        "y": 82.516132
+                    },
+                    "uuid": "11fbecdc-6b90-4448-a498-a5128b196909"
+                },
+                {
+                    "description": "F.Cu 上 C10 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 104.6,
+                        "y": 84.825
+                    },
+                    "uuid": "4423c9df-fc67-487c-b7bc-743e581e7d51"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 C20 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 103.875,
+                        "y": 55.8
+                    },
+                    "uuid": "d4f447b5-3d85-4e9b-b032-feadec7b6777"
+                },
+                {
+                    "description": "F.Cu 上 D4 的焊盘 1 [GND]",
+                    "pos": {
+                        "x": 107.75,
+                        "y": 54.992501
+                    },
+                    "uuid": "ca3ec0cb-fc9d-424d-99ed-fb56ebd42a0d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 99 [GND]",
+                    "pos": {
+                        "x": 106.337957,
+                        "y": 63.883868
+                    },
+                    "uuid": "6cbb9d95-b676-404a-a7b7-73507dc47b52"
+                },
+                {
+                    "description": "F.Cu 上 C12 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 107.9,
+                        "y": 60.225
+                    },
+                    "uuid": "fc0c625e-be60-4972-ac80-c5ff902089b9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 99 [GND]",
+                    "pos": {
+                        "x": 106.337957,
+                        "y": 63.883868
+                    },
+                    "uuid": "6cbb9d95-b676-404a-a7b7-73507dc47b52"
+                },
+                {
+                    "description": "F.Cu 上 U1 的焊盘 10 [GND]",
+                    "pos": {
+                        "x": 100.433616,
+                        "y": 66.712295
+                    },
+                    "uuid": "3de30076-88d9-443d-8c97-bcc00bd55ea0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 99 [GND]",
+                    "pos": {
+                        "x": 106.337957,
+                        "y": 63.883868
+                    },
+                    "uuid": "6cbb9d95-b676-404a-a7b7-73507dc47b52"
+                },
+                {
+                    "description": "F.Cu 上 U1 的焊盘 74 [GND]",
+                    "pos": {
+                        "x": 114.116132,
+                        "y": 74.737957
+                    },
+                    "uuid": "b4009310-a2cc-4f59-b5cf-7e6d46118a69"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 D4 的焊盘 1 [GND]",
+                    "pos": {
+                        "x": 107.75,
+                        "y": 54.992501
+                    },
+                    "uuid": "ca3ec0cb-fc9d-424d-99ed-fb56ebd42a0d"
+                },
+                {
+                    "description": "F.Cu 上 C12 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 107.9,
+                        "y": 60.225
+                    },
+                    "uuid": "fc0c625e-be60-4972-ac80-c5ff902089b9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 74 [GND]",
+                    "pos": {
+                        "x": 114.116132,
+                        "y": 74.737957
+                    },
+                    "uuid": "b4009310-a2cc-4f59-b5cf-7e6d46118a69"
                 },
                 {
                     "description": "F.Cu 上 C6 的焊盘 2 [GND]",
                     "pos": {
-                        "x": 127.475,
-                        "y": 78.0
+                        "x": 126.75,
+                        "y": 81.475
                     },
                     "uuid": "dd99f2ea-d998-447c-a2bf-03439ab5c413"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 U3 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 127.8875,
+                        "y": 85.5
+                    },
+                    "uuid": "ef71c8b4-22ee-4d09-834c-bb733ce5e14f"
+                },
+                {
+                    "description": "F.Cu 上 C6 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 126.75,
+                        "y": 81.475
+                    },
+                    "uuid": "dd99f2ea-d998-447c-a2bf-03439ab5c413"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 U3 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 127.8875,
+                        "y": 85.5
+                    },
+                    "uuid": "ef71c8b4-22ee-4d09-834c-bb733ce5e14f"
+                },
+                {
+                    "description": "F.Cu 上 R1 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 130.5,
+                        "y": 89.325
+                    },
+                    "uuid": "c76ca564-7a92-4e83-99cd-f2d0514d038e"
                 }
             ],
             "severity": "error",
@@ -1640,18 +1510,18 @@
                 {
                     "description": "F.Cu 上 R53 的焊盘 2 [GND]",
                     "pos": {
-                        "x": 125.325,
-                        "y": 89.3
+                        "x": 128.4,
+                        "y": 91.25
                     },
                     "uuid": "03dc245f-40b7-4afa-b79f-0811c8158107"
                 },
                 {
-                    "description": "F.Cu 上 R1 的焊盘 2 [GND]",
+                    "description": "B.Cu 上 J13 的焊盘 A49 [GND]",
                     "pos": {
-                        "x": 130.199999,
-                        "y": 86.175
+                        "x": 130.0,
+                        "y": 100.0
                     },
-                    "uuid": "c76ca564-7a92-4e83-99cd-f2d0514d038e"
+                    "uuid": "3712dcd4-7e55-4ec5-810d-0c9dcfcbf005"
                 }
             ],
             "severity": "error",
@@ -1660,67 +1530,21 @@
         {
             "description": "Missing connection between items",
             "items": [
-                {
-                    "description": "F.Cu 上 D4 的焊盘 1 [GND]",
-                    "pos": {
-                        "x": 125.8,
-                        "y": 55.767501
-                    },
-                    "uuid": "ca3ec0cb-fc9d-424d-99ed-fb56ebd42a0d"
-                },
-                {
-                    "description": "F.Cu 上 C2 的焊盘 2 [GND]",
-                    "pos": {
-                        "x": 126.3,
-                        "y": 61.025
-                    },
-                    "uuid": "2610e1ac-42d9-41e2-8b53-f1878a2db8d1"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 C2 的焊盘 2 [GND]",
-                    "pos": {
-                        "x": 126.3,
-                        "y": 61.025
-                    },
-                    "uuid": "2610e1ac-42d9-41e2-8b53-f1878a2db8d1"
-                },
                 {
                     "description": "F.Cu 上 C3 的焊盘 2 [GND]",
                     "pos": {
-                        "x": 126.775,
-                        "y": 66.099999
+                        "x": 128.75,
+                        "y": 69.025
                     },
                     "uuid": "ef47cf79-d2c2-4dff-890d-87564699cac1"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 C6 的焊盘 2 [GND]",
-                    "pos": {
-                        "x": 127.475,
-                        "y": 78.0
-                    },
-                    "uuid": "dd99f2ea-d998-447c-a2bf-03439ab5c413"
                 },
                 {
-                    "description": "F.Cu 上 R2 的焊盘 2 [GND]",
+                    "description": "F.Cu 上 C2 的焊盘 2 [GND]",
                     "pos": {
-                        "x": 130.199999,
-                        "y": 82.375
+                        "x": 126.75,
+                        "y": 64.525
                     },
-                    "uuid": "db0fce85-1b87-4c1f-933e-ae2ed7cfe841"
+                    "uuid": "2610e1ac-42d9-41e2-8b53-f1878a2db8d1"
                 }
             ],
             "severity": "error",
@@ -1732,18 +1556,18 @@
                 {
                     "description": "F.Cu 上 D3 的焊盘 1 [GND]",
                     "pos": {
-                        "x": 128.9,
-                        "y": 55.767501
+                        "x": 129.4625,
+                        "y": 73.5
                     },
                     "uuid": "e775b880-db3c-4858-9751-ba17a56ccb1e"
                 },
                 {
-                    "description": "F.Cu 上 D4 的焊盘 1 [GND]",
+                    "description": "F.Cu 上 C11 的焊盘 2 [GND]",
                     "pos": {
-                        "x": 125.8,
-                        "y": 55.767501
+                        "x": 131.025,
+                        "y": 70.5
                     },
-                    "uuid": "ca3ec0cb-fc9d-424d-99ed-fb56ebd42a0d"
+                    "uuid": "125b5497-5700-4f65-8432-23291597cf9b"
                 }
             ],
             "severity": "error",
@@ -1752,14 +1576,6 @@
         {
             "description": "Missing connection between items",
             "items": [
-                {
-                    "description": "B.Cu 上 J13 的焊盘 A49 [GND]",
-                    "pos": {
-                        "x": 130.0,
-                        "y": 100.0
-                    },
-                    "uuid": "3712dcd4-7e55-4ec5-810d-0c9dcfcbf005"
-                },
                 {
                     "description": "F.Cu 上 J13 的焊盘 B49 [GND]",
                     "pos": {
@@ -1767,6 +1583,14 @@
                         "y": 100.0
                     },
                     "uuid": "701f92e7-2357-459f-992c-90a67a2553c0"
+                },
+                {
+                    "description": "B.Cu 上 J13 的焊盘 A49 [GND]",
+                    "pos": {
+                        "x": 130.0,
+                        "y": 100.0
+                    },
+                    "uuid": "3712dcd4-7e55-4ec5-810d-0c9dcfcbf005"
                 }
             ],
             "severity": "error",
@@ -1778,18 +1602,18 @@
                 {
                     "description": "F.Cu 上 R2 的焊盘 2 [GND]",
                     "pos": {
-                        "x": 130.199999,
-                        "y": 82.375
+                        "x": 130.5,
+                        "y": 81.425
                     },
                     "uuid": "db0fce85-1b87-4c1f-933e-ae2ed7cfe841"
                 },
                 {
-                    "description": "F.Cu 上 U3 的焊盘 2 [GND]",
+                    "description": "F.Cu 上 C6 的焊盘 2 [GND]",
                     "pos": {
-                        "x": 126.787499,
-                        "y": 83.1375
+                        "x": 126.75,
+                        "y": 81.475
                     },
-                    "uuid": "ef71c8b4-22ee-4d09-834c-bb733ce5e14f"
+                    "uuid": "dd99f2ea-d998-447c-a2bf-03439ab5c413"
                 }
             ],
             "severity": "error",
@@ -1801,18 +1625,41 @@
                 {
                     "description": "F.Cu 上 R2 的焊盘 2 [GND]",
                     "pos": {
-                        "x": 130.199999,
-                        "y": 82.375
+                        "x": 130.5,
+                        "y": 81.425
                     },
                     "uuid": "db0fce85-1b87-4c1f-933e-ae2ed7cfe841"
                 },
+                {
+                    "description": "F.Cu 上 D3 的焊盘 1 [GND]",
+                    "pos": {
+                        "x": 129.4625,
+                        "y": 73.5
+                    },
+                    "uuid": "e775b880-db3c-4858-9751-ba17a56ccb1e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
                 {
                     "description": "F.Cu 上 R1 的焊盘 2 [GND]",
                     "pos": {
-                        "x": 130.199999,
-                        "y": 86.175
+                        "x": 130.5,
+                        "y": 89.325
                     },
                     "uuid": "c76ca564-7a92-4e83-99cd-f2d0514d038e"
+                },
+                {
+                    "description": "F.Cu 上 R53 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 128.4,
+                        "y": 91.25
+                    },
+                    "uuid": "03dc245f-40b7-4afa-b79f-0811c8158107"
                 }
             ],
             "severity": "error",
@@ -1822,18 +1669,18 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 U2 的焊盘 4 [GND]",
+                    "description": "F.Cu 上 C11 的焊盘 2 [GND]",
                     "pos": {
-                        "x": 131.6375,
-                        "y": 64.7375
+                        "x": 131.025,
+                        "y": 70.5
                     },
-                    "uuid": "0633474b-d2da-4720-aa55-f5dced8889b4"
+                    "uuid": "125b5497-5700-4f65-8432-23291597cf9b"
                 },
                 {
                     "description": "F.Cu 上 C3 的焊盘 2 [GND]",
                     "pos": {
-                        "x": 126.775,
-                        "y": 66.099999
+                        "x": 128.75,
+                        "y": 69.025
                     },
                     "uuid": "ef47cf79-d2c2-4dff-890d-87564699cac1"
                 }
@@ -1847,8 +1694,31 @@
                 {
                     "description": "F.Cu 上 U2 的焊盘 4 [GND]",
                     "pos": {
-                        "x": 131.6375,
-                        "y": 64.7375
+                        "x": 132.2,
+                        "y": 66.3625
+                    },
+                    "uuid": "0633474b-d2da-4720-aa55-f5dced8889b4"
+                },
+                {
+                    "description": "F.Cu 上 C11 的焊盘 2 [GND]",
+                    "pos": {
+                        "x": 131.025,
+                        "y": 70.5
+                    },
+                    "uuid": "125b5497-5700-4f65-8432-23291597cf9b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 U2 的焊盘 4 [GND]",
+                    "pos": {
+                        "x": 132.2,
+                        "y": 66.3625
                     },
                     "uuid": "0633474b-d2da-4720-aa55-f5dced8889b4"
                 },
@@ -1868,18 +1738,18 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J2 的焊盘 B1 [GND]",
+                    "description": "F.Cu 上 J2 的焊盘 A12 [GND]",
                     "pos": {
                         "x": 133.109999,
                         "y": 82.3
                     },
-                    "uuid": "df007aa5-3db8-4cca-8805-e48466a9a07c"
+                    "uuid": "0df3c0f3-746a-4e90-8a30-845258cc7a2b"
                 },
                 {
                     "description": "F.Cu 上 R2 的焊盘 2 [GND]",
                     "pos": {
-                        "x": 130.199999,
-                        "y": 82.375
+                        "x": 130.5,
+                        "y": 81.425
                     },
                     "uuid": "db0fce85-1b87-4c1f-933e-ae2ed7cfe841"
                 }
@@ -1891,18 +1761,41 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J2 的焊盘 B12 [GND]",
+                    "description": "F.Cu 上 J2 的焊盘 A1 [GND]",
                     "pos": {
                         "x": 133.109999,
                         "y": 88.7
                     },
-                    "uuid": "fde48006-4262-49d1-bfe3-0fb60ec51857"
+                    "uuid": "a83d8fff-e698-441e-8fd4-b1a02699c892"
+                },
+                {
+                    "description": "J2 的PTH 焊盘 SH [GND]",
+                    "pos": {
+                        "x": 133.684999,
+                        "y": 89.82
+                    },
+                    "uuid": "cdfe392a-6b83-4b48-b03d-73aa3edb7224"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 J2 的焊盘 A1 [GND]",
+                    "pos": {
+                        "x": 133.109999,
+                        "y": 88.7
+                    },
+                    "uuid": "a83d8fff-e698-441e-8fd4-b1a02699c892"
                 },
                 {
                     "description": "F.Cu 上 R1 的焊盘 2 [GND]",
                     "pos": {
-                        "x": 130.199999,
-                        "y": 86.175
+                        "x": 130.5,
+                        "y": 89.325
                     },
                     "uuid": "c76ca564-7a92-4e83-99cd-f2d0514d038e"
                 }
@@ -1922,35 +1815,12 @@
                     "uuid": "1d38f290-cba4-46f4-b6f1-4acccbc0b789"
                 },
                 {
-                    "description": "F.Cu 上 J2 的焊盘 B1 [GND]",
+                    "description": "F.Cu 上 J2 的焊盘 A12 [GND]",
                     "pos": {
                         "x": 133.109999,
                         "y": 82.3
                     },
-                    "uuid": "df007aa5-3db8-4cca-8805-e48466a9a07c"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "J2 的PTH 焊盘 SH [GND]",
-                    "pos": {
-                        "x": 133.684999,
-                        "y": 81.18
-                    },
-                    "uuid": "1d38f290-cba4-46f4-b6f1-4acccbc0b789"
-                },
-                {
-                    "description": "J2 的PTH 焊盘 SH [GND]",
-                    "pos": {
-                        "x": 137.864999,
-                        "y": 81.18
-                    },
-                    "uuid": "fc1fff3b-1396-4834-83a0-f5d2629355f3"
+                    "uuid": "0df3c0f3-746a-4e90-8a30-845258cc7a2b"
                 }
             ],
             "severity": "error",
@@ -1967,44 +1837,6 @@
                     },
                     "uuid": "cdfe392a-6b83-4b48-b03d-73aa3edb7224"
                 },
-                {
-                    "description": "F.Cu 上 J2 的焊盘 B12 [GND]",
-                    "pos": {
-                        "x": 133.109999,
-                        "y": 88.7
-                    },
-                    "uuid": "fde48006-4262-49d1-bfe3-0fb60ec51857"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "J2 的PTH 焊盘 SH [GND]",
-                    "pos": {
-                        "x": 133.684999,
-                        "y": 89.82
-                    },
-                    "uuid": "cdfe392a-6b83-4b48-b03d-73aa3edb7224"
-                },
-                {
-                    "description": "F.Cu 上 J13 的焊盘 B49 [GND]",
-                    "pos": {
-                        "x": 130.0,
-                        "y": 100.0
-                    },
-                    "uuid": "701f92e7-2357-459f-992c-90a67a2553c0"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
                 {
                     "description": "J2 的PTH 焊盘 SH [GND]",
                     "pos": {
@@ -2012,14 +1844,29 @@
                         "y": 89.82
                     },
                     "uuid": "7b97c6d1-2606-4a07-9dee-958ecaa833e8"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "J2 的PTH 焊盘 SH [GND]",
+                    "pos": {
+                        "x": 137.864999,
+                        "y": 81.18
+                    },
+                    "uuid": "fc1fff3b-1396-4834-83a0-f5d2629355f3"
                 },
                 {
                     "description": "J2 的PTH 焊盘 SH [GND]",
                     "pos": {
                         "x": 133.684999,
-                        "y": 89.82
+                        "y": 81.18
                     },
-                    "uuid": "cdfe392a-6b83-4b48-b03d-73aa3edb7224"
+                    "uuid": "1d38f290-cba4-46f4-b6f1-4acccbc0b789"
                 }
             ],
             "severity": "error",
@@ -2052,43 +1899,20 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 C5 的焊盘 2 [GND]",
-                    "pos": {
-                        "x": 138.0,
-                        "y": 70.525
-                    },
-                    "uuid": "081cc5c9-3f57-424e-9b6b-b483eefe8e43"
-                },
-                {
-                    "description": "J2 的PTH 焊盘 SH [GND]",
-                    "pos": {
-                        "x": 137.864999,
-                        "y": 81.18
-                    },
-                    "uuid": "fc1fff3b-1396-4834-83a0-f5d2629355f3"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
                     "description": "F.Cu 上 U2 的焊盘 5 [Net-(U2-SW)]",
                     "pos": {
-                        "x": 131.6375,
-                        "y": 63.7875
+                        "x": 131.25,
+                        "y": 66.3625
                     },
                     "uuid": "f482fc82-5408-4e07-96cd-72a53a409c99"
                 },
                 {
-                    "description": "F.Cu 上 L1 的焊盘 1 [Net-(U2-SW)]",
+                    "description": "F.Cu 上 C1 的焊盘 2 [Net-(U2-SW)]",
                     "pos": {
-                        "x": 130.624999,
-                        "y": 70.5
+                        "x": 134.25,
+                        "y": 65.725
                     },
-                    "uuid": "896e52a5-23d4-438d-ac32-cb559c32da70"
+                    "uuid": "2d2c05a0-2b7f-42e1-8eab-8e24ee02dabf"
                 }
             ],
             "severity": "error",
@@ -2098,18 +1922,18 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 C1 的焊盘 2 [Net-(U2-SW)]",
+                    "description": "F.Cu 上 L1 的焊盘 1 [Net-(U2-SW)]",
                     "pos": {
-                        "x": 134.4,
-                        "y": 62.325
+                        "x": 131.75,
+                        "y": 63.325
                     },
-                    "uuid": "2d2c05a0-2b7f-42e1-8eab-8e24ee02dabf"
+                    "uuid": "896e52a5-23d4-438d-ac32-cb559c32da70"
                 },
                 {
                     "description": "F.Cu 上 U2 的焊盘 5 [Net-(U2-SW)]",
                     "pos": {
-                        "x": 131.6375,
-                        "y": 63.7875
+                        "x": 131.25,
+                        "y": 66.3625
                     },
                     "uuid": "f482fc82-5408-4e07-96cd-72a53a409c99"
                 }
@@ -2123,64 +1947,18 @@
                 {
                     "description": "F.Cu 上 U2 的焊盘 6 [Net-(U2-BST)]",
                     "pos": {
-                        "x": 131.6375,
-                        "y": 62.8375
+                        "x": 130.3,
+                        "y": 66.3625
                     },
                     "uuid": "d0a6eef3-a134-42de-915b-34218a0dbbec"
                 },
                 {
                     "description": "F.Cu 上 C1 的焊盘 1 [Net-(U2-BST)]",
                     "pos": {
-                        "x": 134.4,
-                        "y": 63.875
+                        "x": 134.25,
+                        "y": 67.275
                     },
                     "uuid": "ada32bd6-b8bd-4ecc-ba3b-c945ca3e1fc6"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 D3 的焊盘 2 [Net-(D3-A)]",
-                    "pos": {
-                        "x": 128.9,
-                        "y": 54.192501
-                    },
-                    "uuid": "41de933b-63c0-4962-b4c1-97a4a130b1bb"
-                },
-                {
-                    "description": "F.Cu 上 R50 的焊盘 2 [Net-(D3-A)]",
-                    "pos": {
-                        "x": 128.9,
-                        "y": 57.375
-                    },
-                    "uuid": "150a682b-a48d-4c22-bf08-725893b38aca"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 R2 的焊盘 1 [Net-(J2-CC2)]",
-                    "pos": {
-                        "x": 130.199999,
-                        "y": 84.025
-                    },
-                    "uuid": "4e81e18e-4669-4cec-8ccc-3cc064eeda5d"
-                },
-                {
-                    "description": "F.Cu 上 J2 的焊盘 B5 [Net-(J2-CC2)]",
-                    "pos": {
-                        "x": 133.109999,
-                        "y": 83.75
-                    },
-                    "uuid": "f69f3684-2c6a-4854-be5a-5b09955fee72"
                 }
             ],
             "severity": "error",
@@ -2259,20 +2037,20 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 C16 的焊盘 1 [NRST]",
+                    "description": "B.Cu 上 J13 的焊盘 A12 [NRST]",
                     "pos": {
-                        "x": 79.725,
-                        "y": 65.599999
-                    },
-                    "uuid": "b32c7272-ab4f-48f1-b9aa-b763bcb5060a"
-                },
-                {
-                    "description": "B.Cu 上 J13 的焊盘 A2 [NRST]",
-                    "pos": {
-                        "x": 81.0,
+                        "x": 93.0,
                         "y": 100.0
                     },
-                    "uuid": "5cc2ef10-5c03-401a-b84d-9c5afeb65853"
+                    "uuid": "6c815c5e-cd49-48ae-a312-5f79dd4ea543"
+                },
+                {
+                    "description": "F.Cu 上 U1 的焊盘 14 [NRST]",
+                    "pos": {
+                        "x": 99.019402,
+                        "y": 68.126509
+                    },
+                    "uuid": "d0466008-70d0-4d39-b4a8-5c3132fbc0f4"
                 }
             ],
             "severity": "error",
@@ -2351,18 +2129,41 @@
             "description": "Missing connection between items",
             "items": [
                 {
+                    "description": "F.Cu 上 R52 的焊盘 2 [PA9]",
+                    "pos": {
+                        "x": 126.75,
+                        "y": 89.575
+                    },
+                    "uuid": "7d318f59-c965-4fc1-9850-bbe912316665"
+                },
+                {
+                    "description": "走线 [PA9] (F.Cu), 长度: 11.3209 mm",
+                    "pos": {
+                        "x": 111.995,
+                        "y": 76.8593
+                    },
+                    "uuid": "e3b4211c-1831-410f-b883-c9b3cc0fbbd4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
                     "description": "F.Cu 上 R53 的焊盘 1 [PA9]",
                     "pos": {
-                        "x": 123.675,
-                        "y": 89.3
+                        "x": 126.75,
+                        "y": 91.25
                     },
                     "uuid": "ae7beda5-d85d-490c-b3ce-6792c0586525"
                 },
                 {
                     "description": "F.Cu 上 R52 的焊盘 2 [PA9]",
                     "pos": {
-                        "x": 125.325,
-                        "y": 87.0
+                        "x": 126.75,
+                        "y": 89.575
                     },
                     "uuid": "7d318f59-c965-4fc1-9850-bbe912316665"
                 }
@@ -2374,20 +2175,20 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 R53 的焊盘 1 [PA9]",
+                    "description": "F.Cu 上 J13 的焊盘 B41 [PA11]",
                     "pos": {
-                        "x": 123.675,
-                        "y": 89.3
-                    },
-                    "uuid": "ae7beda5-d85d-490c-b3ce-6792c0586525"
-                },
-                {
-                    "description": "F.Cu 上 J13 的焊盘 B45 [PA9]",
-                    "pos": {
-                        "x": 126.0,
+                        "x": 122.0,
                         "y": 100.0
                     },
-                    "uuid": "7ce7ba8c-6f8d-4925-8656-8cb45895bba7"
+                    "uuid": "3c60fa95-3f3a-4c79-a583-faed6c7f5835"
+                },
+                {
+                    "description": "走线 [PA11] (F.Cu), 长度: 1.3258 mm",
+                    "pos": {
+                        "x": 122.175,
+                        "y": 86.45
+                    },
+                    "uuid": "fcda593b-18d3-4151-8128-e0b25012cb55"
                 }
             ],
             "severity": "error",
@@ -2396,106 +2197,6 @@
         {
             "description": "Missing connection between items",
             "items": [
-                {
-                    "description": "F.Cu 上 R52 的焊盘 2 [PA9]",
-                    "pos": {
-                        "x": 125.325,
-                        "y": 87.0
-                    },
-                    "uuid": "7d318f59-c965-4fc1-9850-bbe912316665"
-                },
-                {
-                    "description": "F.Cu 上 U1 的焊盘 68 [PA9]",
-                    "pos": {
-                        "x": 111.994811,
-                        "y": 76.859278
-                    },
-                    "uuid": "3b9553dc-d5bb-4579-9a3e-795ee6a8c7e9"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 R3 的焊盘 1 [Net-(R3-Pad1)]",
-                    "pos": {
-                        "x": 120.175,
-                        "y": 80.7
-                    },
-                    "uuid": "cdaaadbc-c42c-4a49-9504-79e0aa5470d5"
-                },
-                {
-                    "description": "F.Cu 上 U3 的焊盘 6 [Net-(R3-Pad1)]",
-                    "pos": {
-                        "x": 125.837499,
-                        "y": 80.8625
-                    },
-                    "uuid": "7ee30ae5-65bc-4855-9f9e-2c7383f85a2e"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 R3 的焊盘 2 [PA11]",
-                    "pos": {
-                        "x": 121.825,
-                        "y": 80.7
-                    },
-                    "uuid": "0212e746-5fbd-4b94-abd9-d5a3b19f8850"
-                },
-                {
-                    "description": "F.Cu 上 U1 的焊盘 70 [PA11]",
-                    "pos": {
-                        "x": 112.701918,
-                        "y": 76.152171
-                    },
-                    "uuid": "c0343e34-ec0a-4308-b6b9-fcee3e031bfb"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "B.Cu 上 J13 的焊盘 A44 [PA11]",
-                    "pos": {
-                        "x": 125.0,
-                        "y": 100.0
-                    },
-                    "uuid": "77f83838-fe08-477c-b04e-2634ae286cf3"
-                },
-                {
-                    "description": "F.Cu 上 R3 的焊盘 2 [PA11]",
-                    "pos": {
-                        "x": 121.825,
-                        "y": 80.7
-                    },
-                    "uuid": "0212e746-5fbd-4b94-abd9-d5a3b19f8850"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "B.Cu 上 J13 的焊盘 A18 [PE2]",
-                    "pos": {
-                        "x": 99.0,
-                        "y": 100.0
-                    },
-                    "uuid": "a5aa5b70-e46a-4e31-8093-afb1b09f2901"
-                },
                 {
                     "description": "F.Cu 上 U1 的焊盘 1 [PE2]",
                     "pos": {
@@ -2503,6 +2204,14 @@
                         "y": 63.530315
                     },
                     "uuid": "7bf989b6-8151-4fd2-ac8b-a145ef47e11b"
+                },
+                {
+                    "description": "B.Cu 上 J13 的焊盘 A23 [PE2]",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 100.0
+                    },
+                    "uuid": "fa2a4be0-13b4-491d-806e-1d9ce84dcd9b"
                 }
             ],
             "severity": "error",
@@ -2520,12 +2229,12 @@
                     "uuid": "5586152b-9b8f-425f-a05c-4e2f232fb7a4"
                 },
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A17 [PE3]",
+                    "description": "B.Cu 上 J13 的焊盘 A22 [PE3]",
                     "pos": {
-                        "x": 98.0,
+                        "x": 103.0,
                         "y": 100.0
                     },
-                    "uuid": "7318bbde-ccef-4fca-9748-7fec6268bb0f"
+                    "uuid": "1724bae0-580d-4456-b843-4a5e8dd342fa"
                 }
             ],
             "severity": "error",
@@ -2537,8 +2246,8 @@
                 {
                     "description": "F.Cu 上 R51 的焊盘 1 [PE3]",
                     "pos": {
-                        "x": 125.8,
-                        "y": 59.025
+                        "x": 107.75,
+                        "y": 58.25
                     },
                     "uuid": "bd8d429a-d07c-4937-80f4-c74949569150"
                 },
@@ -2558,12 +2267,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A16 [PE4]",
+                    "description": "B.Cu 上 J13 的焊盘 A21 [PE4]",
                     "pos": {
-                        "x": 97.0,
+                        "x": 102.0,
                         "y": 100.0
                     },
-                    "uuid": "9e418c74-fdd7-4741-bc12-a0fedaaff0e8"
+                    "uuid": "dbf87583-0e5d-4e80-a686-1de5da6d56bf"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 3 [PE4]",
@@ -2581,12 +2290,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A15 [PE5]",
+                    "description": "B.Cu 上 J13 的焊盘 A20 [PE5]",
                     "pos": {
-                        "x": 96.0,
+                        "x": 101.0,
                         "y": 100.0
                     },
-                    "uuid": "0e2396cd-9b28-4c69-a9f6-87d36ad8098f"
+                    "uuid": "ff10aca7-3138-4abf-a3d1-891ce3a569fb"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 4 [PE5]",
@@ -2604,12 +2313,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A14 [PE6]",
+                    "description": "B.Cu 上 J13 的焊盘 A19 [PE6]",
                     "pos": {
-                        "x": 95.0,
+                        "x": 100.0,
                         "y": 100.0
                     },
-                    "uuid": "9e591da8-f67e-4a11-a1e6-2d3f883cd272"
+                    "uuid": "0c6baba4-8872-44ad-8299-c6f3bb8c1c34"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 5 [PE6]",
@@ -2627,12 +2336,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A19 [PH15]",
+                    "description": "B.Cu 上 J13 的焊盘 A18 [PH15]",
                     "pos": {
-                        "x": 100.0,
+                        "x": 99.0,
                         "y": 100.0
                     },
-                    "uuid": "0c6baba4-8872-44ad-8299-c6f3bb8c1c34"
+                    "uuid": "a5aa5b70-e46a-4e31-8093-afb1b09f2901"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 6 [PH15]",
@@ -2650,12 +2359,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A13 [PC13]",
+                    "description": "B.Cu 上 J13 的焊盘 A17 [PC13]",
                     "pos": {
-                        "x": 94.0,
+                        "x": 98.0,
                         "y": 100.0
                     },
-                    "uuid": "fd8fa105-9d19-4a49-8767-03fab8ed9bb8"
+                    "uuid": "7318bbde-ccef-4fca-9748-7fec6268bb0f"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 7 [PC13]",
@@ -2811,12 +2520,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A10 [PC0]",
+                    "description": "B.Cu 上 J13 的焊盘 A11 [PC0]",
                     "pos": {
-                        "x": 89.0,
+                        "x": 90.0,
                         "y": 100.0
                     },
-                    "uuid": "9a3cc93d-4ef3-4720-a401-d7b30c6decfe"
+                    "uuid": "cea3a598-e16f-4bc8-9390-70d1e9def37b"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 15 [PC0]",
@@ -2834,12 +2543,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A9 [PC1]",
+                    "description": "B.Cu 上 J13 的焊盘 A10 [PC1]",
                     "pos": {
-                        "x": 88.0,
+                        "x": 89.0,
                         "y": 100.0
                     },
-                    "uuid": "c7d11047-d967-486a-ab45-cfa843448d1c"
+                    "uuid": "9a3cc93d-4ef3-4720-a401-d7b30c6decfe"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 16 [PC1]",
@@ -2857,12 +2566,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A8 [PC2]",
+                    "description": "B.Cu 上 J13 的焊盘 A9 [PC2]",
                     "pos": {
-                        "x": 87.0,
+                        "x": 88.0,
                         "y": 100.0
                     },
-                    "uuid": "965dc073-7210-42c4-bfa6-71e88c7e5bec"
+                    "uuid": "c7d11047-d967-486a-ab45-cfa843448d1c"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 17 [PC2]",
@@ -2880,12 +2589,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A7 [PC3]",
+                    "description": "B.Cu 上 J13 的焊盘 A8 [PC3]",
                     "pos": {
-                        "x": 86.0,
+                        "x": 87.0,
                         "y": 100.0
                     },
-                    "uuid": "94a55306-d2af-4b9b-bc51-4ca83ab206bf"
+                    "uuid": "965dc073-7210-42c4-bfa6-71e88c7e5bec"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 18 [PC3]",
@@ -2903,20 +2612,20 @@
             "description": "Missing connection between items",
             "items": [
                 {
+                    "description": "B.Cu 上 J13 的焊盘 A7 [PH4]",
+                    "pos": {
+                        "x": 86.0,
+                        "y": 100.0
+                    },
+                    "uuid": "94a55306-d2af-4b9b-bc51-4ca83ab206bf"
+                },
+                {
                     "description": "F.Cu 上 U1 的焊盘 19 [PH4]",
                     "pos": {
                         "x": 97.251635,
                         "y": 69.894276
                     },
                     "uuid": "50087f4b-7b11-4e65-b8c6-bb69ed33bafb"
-                },
-                {
-                    "description": "B.Cu 上 J13 的焊盘 A27 [PH4]",
-                    "pos": {
-                        "x": 108.0,
-                        "y": 100.0
-                    },
-                    "uuid": "298fa998-c729-4cae-86e5-130be692d316"
                 }
             ],
             "severity": "error",
@@ -2925,6 +2634,14 @@
         {
             "description": "Missing connection between items",
             "items": [
+                {
+                    "description": "B.Cu 上 J13 的焊盘 A5 [PH5]",
+                    "pos": {
+                        "x": 84.0,
+                        "y": 100.0
+                    },
+                    "uuid": "433ab3e5-febb-4e7d-808d-d26503f0f9fb"
+                },
                 {
                     "description": "F.Cu 上 U1 的焊盘 22 [PH5]",
                     "pos": {
@@ -2932,14 +2649,6 @@
                         "y": 70.954936
                     },
                     "uuid": "80f3a5b6-3523-4e8a-b4a9-ca6f6849547f"
-                },
-                {
-                    "description": "F.Cu 上 J13 的焊盘 B27 [PH5]",
-                    "pos": {
-                        "x": 108.0,
-                        "y": 100.0
-                    },
-                    "uuid": "6e159d0f-284b-49fc-82a7-8248405d359a"
                 }
             ],
             "severity": "error",
@@ -2949,12 +2658,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A6 [PA0]",
+                    "description": "B.Cu 上 J13 的焊盘 A4 [PA0]",
                     "pos": {
-                        "x": 85.0,
+                        "x": 83.0,
                         "y": 100.0
                     },
-                    "uuid": "db3452f4-2f99-4cd4-88f1-a1b906d69f1f"
+                    "uuid": "14c600d3-f2cd-4040-bd66-d05139e17460"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 23 [PA0]",
@@ -2972,12 +2681,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A5 [PA1]",
+                    "description": "B.Cu 上 J13 的焊盘 A3 [PA1]",
                     "pos": {
-                        "x": 84.0,
+                        "x": 82.0,
                         "y": 100.0
                     },
-                    "uuid": "433ab3e5-febb-4e7d-808d-d26503f0f9fb"
+                    "uuid": "bbade847-df82-4662-af5a-f0fd5a84a5c7"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 24 [PA1]",
@@ -2995,12 +2704,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A4 [PA2]",
+                    "description": "B.Cu 上 J13 的焊盘 A2 [PA2]",
                     "pos": {
-                        "x": 83.0,
+                        "x": 81.0,
                         "y": 100.0
                     },
-                    "uuid": "14c600d3-f2cd-4040-bd66-d05139e17460"
+                    "uuid": "5cc2ef10-5c03-401a-b84d-9c5afeb65853"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 25 [PA2]",
@@ -3018,12 +2727,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J13 的焊盘 B4 [PA3]",
+                    "description": "F.Cu 上 J13 的焊盘 B2 [PA3]",
                     "pos": {
-                        "x": 83.0,
+                        "x": 81.0,
                         "y": 100.0
                     },
-                    "uuid": "590613e6-6f4c-4f90-986f-c71850320660"
+                    "uuid": "6c44b681-90ec-4579-b53d-58252bb59152"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 26 [PA3]",
@@ -3041,12 +2750,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J13 的焊盘 B5 [PA4]",
+                    "description": "F.Cu 上 J13 的焊盘 B3 [PA4]",
                     "pos": {
-                        "x": 84.0,
+                        "x": 82.0,
                         "y": 100.0
                     },
-                    "uuid": "510d63fa-b7c8-4772-9312-3ec677bf3152"
+                    "uuid": "3c0d68d0-d3f7-4c3b-ad3b-32421b7e12f3"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 29 [PA4]",
@@ -3064,12 +2773,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J13 的焊盘 B6 [PA5]",
+                    "description": "F.Cu 上 J13 的焊盘 B4 [PA5]",
                     "pos": {
-                        "x": 85.0,
+                        "x": 83.0,
                         "y": 100.0
                     },
-                    "uuid": "dd3ed92f-2b4e-462f-8d35-092dd7e52281"
+                    "uuid": "590613e6-6f4c-4f90-986f-c71850320660"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 30 [PA5]",
@@ -3087,12 +2796,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J13 的焊盘 B7 [PA6]",
+                    "description": "F.Cu 上 J13 的焊盘 B5 [PA6]",
                     "pos": {
-                        "x": 86.0,
+                        "x": 84.0,
                         "y": 100.0
                     },
-                    "uuid": "e2f02bf6-7d0b-4545-b8d1-b157d0706e3b"
+                    "uuid": "510d63fa-b7c8-4772-9312-3ec677bf3152"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 31 [PA6]",
@@ -3110,12 +2819,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J13 的焊盘 B8 [PA7]",
+                    "description": "F.Cu 上 J13 的焊盘 B6 [PA7]",
                     "pos": {
-                        "x": 87.0,
+                        "x": 85.0,
                         "y": 100.0
                     },
-                    "uuid": "8f0aedec-7532-4a70-9b4f-333f556af667"
+                    "uuid": "dd3ed92f-2b4e-462f-8d35-092dd7e52281"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 32 [PA7]",
@@ -3133,12 +2842,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J13 的焊盘 B9 [PC4]",
+                    "description": "F.Cu 上 J13 的焊盘 B7 [PC4]",
                     "pos": {
-                        "x": 88.0,
+                        "x": 86.0,
                         "y": 100.0
                     },
-                    "uuid": "4239128a-b8bf-4bb4-a7bc-de5724c7bf6f"
+                    "uuid": "e2f02bf6-7d0b-4545-b8d1-b157d0706e3b"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 33 [PC4]",
@@ -3156,12 +2865,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J13 的焊盘 B10 [PC5]",
+                    "description": "F.Cu 上 J13 的焊盘 B8 [PC5]",
                     "pos": {
-                        "x": 89.0,
+                        "x": 87.0,
                         "y": 100.0
                     },
-                    "uuid": "3b3390f6-7d4b-4927-bfb2-64afed8f92d3"
+                    "uuid": "8f0aedec-7532-4a70-9b4f-333f556af667"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 34 [PC5]",
@@ -3179,12 +2888,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J13 的焊盘 B11 [PB0]",
+                    "description": "F.Cu 上 J13 的焊盘 B9 [PB0]",
                     "pos": {
-                        "x": 90.0,
+                        "x": 88.0,
                         "y": 100.0
                     },
-                    "uuid": "11713800-2429-4973-af77-881838c398da"
+                    "uuid": "4239128a-b8bf-4bb4-a7bc-de5724c7bf6f"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 35 [PB0]",
@@ -3202,12 +2911,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J13 的焊盘 B12 [PB1]",
+                    "description": "F.Cu 上 J13 的焊盘 B10 [PB1]",
                     "pos": {
-                        "x": 93.0,
+                        "x": 89.0,
                         "y": 100.0
                     },
-                    "uuid": "2ad0d05b-d4e8-4da8-8f17-92ba17ef4495"
+                    "uuid": "3b3390f6-7d4b-4927-bfb2-64afed8f92d3"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 36 [PB1]",
@@ -3225,12 +2934,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J13 的焊盘 B13 [PB2]",
+                    "description": "F.Cu 上 J13 的焊盘 B11 [PB2]",
                     "pos": {
-                        "x": 94.0,
+                        "x": 90.0,
                         "y": 100.0
                     },
-                    "uuid": "3d38fe67-19d2-48f1-b231-64c3699c72ff"
+                    "uuid": "11713800-2429-4973-af77-881838c398da"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 37 [PB2]",
@@ -3248,12 +2957,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J13 的焊盘 B14 [PE7]",
+                    "description": "F.Cu 上 J13 的焊盘 B12 [PE7]",
                     "pos": {
-                        "x": 95.0,
+                        "x": 93.0,
                         "y": 100.0
                     },
-                    "uuid": "b102462e-420b-4826-ba52-d1176271d19b"
+                    "uuid": "2ad0d05b-d4e8-4da8-8f17-92ba17ef4495"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 38 [PE7]",
@@ -3271,12 +2980,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J13 的焊盘 B15 [PE8]",
+                    "description": "F.Cu 上 J13 的焊盘 B13 [PE8]",
                     "pos": {
-                        "x": 96.0,
+                        "x": 94.0,
                         "y": 100.0
                     },
-                    "uuid": "d1b5a301-26a2-4480-b3eb-75e231f3370e"
+                    "uuid": "3d38fe67-19d2-48f1-b231-64c3699c72ff"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 39 [PE8]",
@@ -3294,12 +3003,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J13 的焊盘 B16 [PE9]",
+                    "description": "F.Cu 上 J13 的焊盘 B14 [PE9]",
                     "pos": {
-                        "x": 97.0,
+                        "x": 95.0,
                         "y": 100.0
                     },
-                    "uuid": "1f2366de-650f-4612-be4c-1365b8c94721"
+                    "uuid": "b102462e-420b-4826-ba52-d1176271d19b"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 40 [PE9]",
@@ -3317,12 +3026,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J13 的焊盘 B17 [PE10]",
+                    "description": "F.Cu 上 J13 的焊盘 B15 [PE10]",
                     "pos": {
-                        "x": 98.0,
+                        "x": 96.0,
                         "y": 100.0
                     },
-                    "uuid": "b2a85db0-a50d-4175-a3ed-b95f05e9604a"
+                    "uuid": "d1b5a301-26a2-4480-b3eb-75e231f3370e"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 41 [PE10]",
@@ -3340,12 +3049,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J13 的焊盘 B18 [PE11]",
+                    "description": "F.Cu 上 J13 的焊盘 B16 [PE11]",
                     "pos": {
-                        "x": 99.0,
+                        "x": 97.0,
                         "y": 100.0
                     },
-                    "uuid": "4375faa5-a6aa-44c2-bcd2-019c390da5e4"
+                    "uuid": "1f2366de-650f-4612-be4c-1365b8c94721"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 42 [PE11]",
@@ -3363,12 +3072,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J13 的焊盘 B20 [PE12]",
+                    "description": "F.Cu 上 J13 的焊盘 B17 [PE12]",
                     "pos": {
-                        "x": 101.0,
+                        "x": 98.0,
                         "y": 100.0
                     },
-                    "uuid": "71c1db94-3cef-48a1-956c-918a2185958b"
+                    "uuid": "b2a85db0-a50d-4175-a3ed-b95f05e9604a"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 43 [PE12]",
@@ -3386,20 +3095,20 @@
             "description": "Missing connection between items",
             "items": [
                 {
+                    "description": "F.Cu 上 J13 的焊盘 B18 [PE13]",
+                    "pos": {
+                        "x": 99.0,
+                        "y": 100.0
+                    },
+                    "uuid": "4375faa5-a6aa-44c2-bcd2-019c390da5e4"
+                },
+                {
                     "description": "F.Cu 上 U1 的焊盘 44 [PE13]",
                     "pos": {
                         "x": 101.494276,
                         "y": 80.748365
                     },
                     "uuid": "b74233b0-da8d-45bd-9763-56432a40aed0"
-                },
-                {
-                    "description": "F.Cu 上 J13 的焊盘 B21 [PE13]",
-                    "pos": {
-                        "x": 102.0,
-                        "y": 100.0
-                    },
-                    "uuid": "d4278784-95e7-43de-bb53-97f89449a6ec"
                 }
             ],
             "severity": "error",
@@ -3408,6 +3117,14 @@
         {
             "description": "Missing connection between items",
             "items": [
+                {
+                    "description": "F.Cu 上 J13 的焊盘 B19 [PE14]",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 100.0
+                    },
+                    "uuid": "d9ace15e-6443-4458-a180-847eb498e57b"
+                },
                 {
                     "description": "F.Cu 上 U1 的焊盘 45 [PE14]",
                     "pos": {
@@ -3415,14 +3132,6 @@
                         "y": 81.101918
                     },
                     "uuid": "ebf63709-8333-4e6d-8057-257a4f5acc0f"
-                },
-                {
-                    "description": "F.Cu 上 J13 的焊盘 B22 [PE14]",
-                    "pos": {
-                        "x": 103.0,
-                        "y": 100.0
-                    },
-                    "uuid": "f4b4dc91-1445-4489-a2da-ab8539647edf"
                 }
             ],
             "severity": "error",
@@ -3431,6 +3140,14 @@
         {
             "description": "Missing connection between items",
             "items": [
+                {
+                    "description": "F.Cu 上 J13 的焊盘 B20 [PE15]",
+                    "pos": {
+                        "x": 101.0,
+                        "y": 100.0
+                    },
+                    "uuid": "71c1db94-3cef-48a1-956c-918a2185958b"
+                },
                 {
                     "description": "F.Cu 上 U1 的焊盘 46 [PE15]",
                     "pos": {
@@ -3438,14 +3155,6 @@
                         "y": 81.455472
                     },
                     "uuid": "44834354-c547-4938-97ec-835293c5b8b0"
-                },
-                {
-                    "description": "F.Cu 上 J13 的焊盘 B23 [PE15]",
-                    "pos": {
-                        "x": 104.0,
-                        "y": 100.0
-                    },
-                    "uuid": "2908994c-c71f-4303-923d-fc059b8d473c"
                 }
             ],
             "severity": "error",
@@ -3455,20 +3164,20 @@
             "description": "Missing connection between items",
             "items": [
                 {
+                    "description": "F.Cu 上 J13 的焊盘 B21 [PB10]",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 100.0
+                    },
+                    "uuid": "d4278784-95e7-43de-bb53-97f89449a6ec"
+                },
+                {
                     "description": "F.Cu 上 U1 的焊盘 47 [PB10]",
                     "pos": {
                         "x": 102.554936,
                         "y": 81.809025
                     },
                     "uuid": "678815bd-06d2-42a5-aee8-42e7932edb02"
-                },
-                {
-                    "description": "F.Cu 上 J13 的焊盘 B24 [PB10]",
-                    "pos": {
-                        "x": 105.0,
-                        "y": 100.0
-                    },
-                    "uuid": "44923e48-9781-4fa2-9622-e891ed25ff59"
                 }
             ],
             "severity": "error",
@@ -3501,20 +3210,20 @@
             "description": "Missing connection between items",
             "items": [
                 {
+                    "description": "F.Cu 上 J13 的焊盘 B22 [PB12]",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 100.0
+                    },
+                    "uuid": "f4b4dc91-1445-4489-a2da-ab8539647edf"
+                },
+                {
                     "description": "F.Cu 上 U1 的焊盘 51 [PB12]",
                     "pos": {
                         "x": 105.984404,
                         "y": 82.869685
                     },
                     "uuid": "9efa330a-fee2-4d8c-879e-02bcf6a07ed7"
-                },
-                {
-                    "description": "F.Cu 上 J13 的焊盘 B26 [PB12]",
-                    "pos": {
-                        "x": 107.0,
-                        "y": 100.0
-                    },
-                    "uuid": "fc96827f-5636-42c2-b04c-437def6a80fe"
                 }
             ],
             "severity": "error",
@@ -3523,6 +3232,14 @@
         {
             "description": "Missing connection between items",
             "items": [
+                {
+                    "description": "F.Cu 上 J13 的焊盘 B23 [PB13]",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 100.0
+                    },
+                    "uuid": "2908994c-c71f-4303-923d-fc059b8d473c"
+                },
                 {
                     "description": "F.Cu 上 U1 的焊盘 52 [PB13]",
                     "pos": {
@@ -3530,14 +3247,6 @@
                         "y": 82.516132
                     },
                     "uuid": "d8ce4c2c-7060-4c1a-aa10-0331c2c6d16f"
-                },
-                {
-                    "description": "F.Cu 上 J13 的焊盘 B28 [PB13]",
-                    "pos": {
-                        "x": 109.0,
-                        "y": 100.0
-                    },
-                    "uuid": "4e7de12f-5470-46da-8130-d26d4299bd6c"
                 }
             ],
             "severity": "error",
@@ -3546,6 +3255,14 @@
         {
             "description": "Missing connection between items",
             "items": [
+                {
+                    "description": "F.Cu 上 J13 的焊盘 B24 [PB14]",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 100.0
+                    },
+                    "uuid": "44923e48-9781-4fa2-9622-e891ed25ff59"
+                },
                 {
                     "description": "F.Cu 上 U1 的焊盘 53 [PB14]",
                     "pos": {
@@ -3553,14 +3270,6 @@
                         "y": 82.162578
                     },
                     "uuid": "06ac6f19-32b7-4a74-822e-8e761c8da9fc"
-                },
-                {
-                    "description": "F.Cu 上 J13 的焊盘 B29 [PB14]",
-                    "pos": {
-                        "x": 110.0,
-                        "y": 100.0
-                    },
-                    "uuid": "c421d4a9-d477-4052-aa6f-665c8e724e06"
                 }
             ],
             "severity": "error",
@@ -3569,6 +3278,14 @@
         {
             "description": "Missing connection between items",
             "items": [
+                {
+                    "description": "F.Cu 上 J13 的焊盘 B25 [PB15]",
+                    "pos": {
+                        "x": 106.0,
+                        "y": 100.0
+                    },
+                    "uuid": "a634e068-8639-4833-ba78-6e223258c814"
+                },
                 {
                     "description": "F.Cu 上 U1 的焊盘 54 [PB15]",
                     "pos": {
@@ -3576,14 +3293,6 @@
                         "y": 81.809025
                     },
                     "uuid": "dcd1daf3-3fb9-486e-8e71-363ef6f2d160"
-                },
-                {
-                    "description": "F.Cu 上 J13 的焊盘 B30 [PB15]",
-                    "pos": {
-                        "x": 111.0,
-                        "y": 100.0
-                    },
-                    "uuid": "4912ab7c-1947-4ff3-b2ce-b4d7dfa15efb"
                 }
             ],
             "severity": "error",
@@ -3593,20 +3302,20 @@
             "description": "Missing connection between items",
             "items": [
                 {
+                    "description": "F.Cu 上 J13 的焊盘 B26 [PD8]",
+                    "pos": {
+                        "x": 107.0,
+                        "y": 100.0
+                    },
+                    "uuid": "fc96827f-5636-42c2-b04c-437def6a80fe"
+                },
+                {
                     "description": "F.Cu 上 U1 的焊盘 55 [PD8]",
                     "pos": {
                         "x": 107.398617,
                         "y": 81.455472
                     },
                     "uuid": "8ead4b5b-3be3-4b65-8e97-3a865ba0374a"
-                },
-                {
-                    "description": "F.Cu 上 J13 的焊盘 B31 [PD8]",
-                    "pos": {
-                        "x": 112.0,
-                        "y": 100.0
-                    },
-                    "uuid": "2e7517d3-0845-4484-9aa7-0d3284a14f78"
                 }
             ],
             "severity": "error",
@@ -3624,12 +3333,12 @@
                     "uuid": "07932480-b3c5-4c96-9983-24e548013a0a"
                 },
                 {
-                    "description": "F.Cu 上 J13 的焊盘 B32 [PD9]",
+                    "description": "F.Cu 上 J13 的焊盘 B27 [PD9]",
                     "pos": {
-                        "x": 113.0,
+                        "x": 108.0,
                         "y": 100.0
                     },
-                    "uuid": "36667090-22de-4420-ae9b-9c5e620c2850"
+                    "uuid": "6e159d0f-284b-49fc-82a7-8248405d359a"
                 }
             ],
             "severity": "error",
@@ -3647,12 +3356,12 @@
                     "uuid": "489b8490-fcf4-4cce-b72d-e07c8ce08b8f"
                 },
                 {
-                    "description": "F.Cu 上 J13 的焊盘 B33 [PD10]",
+                    "description": "F.Cu 上 J13 的焊盘 B28 [PD10]",
                     "pos": {
-                        "x": 114.0,
+                        "x": 109.0,
                         "y": 100.0
                     },
-                    "uuid": "c8394511-7915-4e29-a671-d307e3d90b4e"
+                    "uuid": "4e7de12f-5470-46da-8130-d26d4299bd6c"
                 }
             ],
             "severity": "error",
@@ -3670,12 +3379,12 @@
                     "uuid": "092dcf23-03a3-45cb-a778-1b91dbf72e76"
                 },
                 {
-                    "description": "F.Cu 上 J13 的焊盘 B34 [PD11]",
+                    "description": "F.Cu 上 J13 的焊盘 B29 [PD11]",
                     "pos": {
-                        "x": 115.0,
+                        "x": 110.0,
                         "y": 100.0
                     },
-                    "uuid": "b6732680-1a89-4e81-845e-8f976594c5c5"
+                    "uuid": "c421d4a9-d477-4052-aa6f-665c8e724e06"
                 }
             ],
             "severity": "error",
@@ -3693,12 +3402,12 @@
                     "uuid": "b0e1a4c5-2b93-47ea-b5b1-27f3b5bcc04a"
                 },
                 {
-                    "description": "F.Cu 上 J13 的焊盘 B35 [PD12]",
+                    "description": "F.Cu 上 J13 的焊盘 B30 [PD12]",
                     "pos": {
-                        "x": 116.0,
+                        "x": 111.0,
                         "y": 100.0
                     },
-                    "uuid": "de72f9d4-339f-4dca-bc4c-06721c183f67"
+                    "uuid": "4912ab7c-1947-4ff3-b2ce-b4d7dfa15efb"
                 }
             ],
             "severity": "error",
@@ -3716,12 +3425,12 @@
                     "uuid": "b27c708c-851c-48c7-a85b-5f18b8821c97"
                 },
                 {
-                    "description": "F.Cu 上 J13 的焊盘 B36 [PD13]",
+                    "description": "F.Cu 上 J13 的焊盘 B31 [PD13]",
                     "pos": {
-                        "x": 117.0,
+                        "x": 112.0,
                         "y": 100.0
                     },
-                    "uuid": "1df7ffb4-7ae9-4de4-8948-9495c3d000b5"
+                    "uuid": "2e7517d3-0845-4484-9aa7-0d3284a14f78"
                 }
             ],
             "severity": "error",
@@ -3739,12 +3448,12 @@
                     "uuid": "f426d05e-c658-43bd-adb2-f54820225ecc"
                 },
                 {
-                    "description": "F.Cu 上 J13 的焊盘 B37 [PD14]",
+                    "description": "F.Cu 上 J13 的焊盘 B32 [PD14]",
                     "pos": {
-                        "x": 118.0,
+                        "x": 113.0,
                         "y": 100.0
                     },
-                    "uuid": "4583d563-34a1-4d9f-8105-53188f846bf7"
+                    "uuid": "36667090-22de-4420-ae9b-9c5e620c2850"
                 }
             ],
             "severity": "error",
@@ -3754,204 +3463,20 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 U1 的焊盘 62 [PD15]",
-                    "pos": {
-                        "x": 109.873491,
-                        "y": 78.980598
-                    },
-                    "uuid": "19978e1d-d383-473f-927a-beaf0507d170"
-                },
-                {
-                    "description": "F.Cu 上 J13 的焊盘 B39 [PD15]",
-                    "pos": {
-                        "x": 120.0,
-                        "y": 100.0
-                    },
-                    "uuid": "784de0df-c232-4737-8987-4955b5a6cd5f"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 U1 的焊盘 63 [PC6]",
-                    "pos": {
-                        "x": 110.227045,
-                        "y": 78.627045
-                    },
-                    "uuid": "a612b165-717f-4c66-a1e2-2ae0f60b62ac"
-                },
-                {
-                    "description": "F.Cu 上 J13 的焊盘 B40 [PC6]",
-                    "pos": {
-                        "x": 121.0,
-                        "y": 100.0
-                    },
-                    "uuid": "b082d222-2896-43ef-8b64-4753d08a1170"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 U1 的焊盘 64 [PC7]",
-                    "pos": {
-                        "x": 110.580598,
-                        "y": 78.273491
-                    },
-                    "uuid": "eb0e8a5c-4951-41b1-a162-7b6b7705a7a3"
-                },
-                {
-                    "description": "F.Cu 上 J13 的焊盘 B41 [PC7]",
-                    "pos": {
-                        "x": 122.0,
-                        "y": 100.0
-                    },
-                    "uuid": "3c60fa95-3f3a-4c79-a583-faed6c7f5835"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 U1 的焊盘 65 [PC8]",
-                    "pos": {
-                        "x": 110.934151,
-                        "y": 77.919938
-                    },
-                    "uuid": "f6ea4f72-00a8-46ad-96a6-0a00842ebea8"
-                },
-                {
-                    "description": "F.Cu 上 J13 的焊盘 B42 [PC8]",
+                    "description": "F.Cu 上 J13 的焊盘 B42 [PA12]",
                     "pos": {
                         "x": 123.0,
                         "y": 100.0
                     },
                     "uuid": "c5e94e48-d13a-4029-a2fd-3395e01a067f"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 U1 的焊盘 66 [PC9]",
-                    "pos": {
-                        "x": 111.287705,
-                        "y": 77.566384
-                    },
-                    "uuid": "5b1a773e-f33e-43a3-a4df-9fa19b5723a5"
                 },
                 {
-                    "description": "F.Cu 上 J13 的焊盘 B43 [PC9]",
+                    "description": "走线 [PA12] (F.Cu), 长度: 0.3681 mm",
                     "pos": {
-                        "x": 124.0,
-                        "y": 100.0
+                        "x": 122.175,
+                        "y": 84.55
                     },
-                    "uuid": "5e1467c9-5aac-4087-981f-33d81ee319c2"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 U1 的焊盘 67 [PA8]",
-                    "pos": {
-                        "x": 111.641258,
-                        "y": 77.212831
-                    },
-                    "uuid": "de9439c8-be56-428a-8a5a-cce801a2c3b9"
-                },
-                {
-                    "description": "F.Cu 上 J13 的焊盘 B44 [PA8]",
-                    "pos": {
-                        "x": 125.0,
-                        "y": 100.0
-                    },
-                    "uuid": "a2abd899-eb06-4654-96a7-7b593dfaaeb7"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 U1 的焊盘 69 [PA10]",
-                    "pos": {
-                        "x": 112.348365,
-                        "y": 76.505724
-                    },
-                    "uuid": "ac9473cf-6795-42d5-81da-d635dbe7c415"
-                },
-                {
-                    "description": "F.Cu 上 J13 的焊盘 B46 [PA10]",
-                    "pos": {
-                        "x": 127.0,
-                        "y": 100.0
-                    },
-                    "uuid": "9e709b27-8b50-4636-9437-902143d49a6f"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 R4 的焊盘 2 [PA12]",
-                    "pos": {
-                        "x": 121.825,
-                        "y": 83.3
-                    },
-                    "uuid": "53c2e0a4-43ce-4f9f-b19d-364d890fb286"
-                },
-                {
-                    "description": "F.Cu 上 U1 的焊盘 71 [PA12]",
-                    "pos": {
-                        "x": 113.055472,
-                        "y": 75.798617
-                    },
-                    "uuid": "554545a6-0df5-4e70-8d28-8c15b8055f7e"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "B.Cu 上 J13 的焊盘 A45 [PA12]",
-                    "pos": {
-                        "x": 126.0,
-                        "y": 100.0
-                    },
-                    "uuid": "f33d6cdb-f5ef-4942-a841-6dcc3eed8d16"
-                },
-                {
-                    "description": "F.Cu 上 R4 的焊盘 2 [PA12]",
-                    "pos": {
-                        "x": 121.825,
-                        "y": 83.3
-                    },
-                    "uuid": "53c2e0a4-43ce-4f9f-b19d-364d890fb286"
+                    "uuid": "6d8a32bf-3248-4798-b05d-55270864b80d"
                 }
             ],
             "severity": "error",
@@ -3984,12 +3509,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A46 [PA13]",
+                    "description": "F.Cu 上 J13 的焊盘 B43 [PA13]",
                     "pos": {
-                        "x": 127.0,
+                        "x": 124.0,
                         "y": 100.0
                     },
-                    "uuid": "c1b400a9-c1e9-4719-9112-895f35069e54"
+                    "uuid": "5e1467c9-5aac-4087-981f-33d81ee319c2"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 72 [PA13]",
@@ -4007,20 +3532,20 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J13 的焊盘 B19 [PH3]",
-                    "pos": {
-                        "x": 100.0,
-                        "y": 100.0
-                    },
-                    "uuid": "d9ace15e-6443-4458-a180-847eb498e57b"
-                },
-                {
                     "description": "F.Cu 上 U1 的焊盘 73 [PH3]",
                     "pos": {
                         "x": 113.762578,
                         "y": 75.091511
                     },
                     "uuid": "28e82308-d122-4ef7-877a-d8cdbc98f22e"
+                },
+                {
+                    "description": "F.Cu 上 J13 的焊盘 B44 [PH3]",
+                    "pos": {
+                        "x": 125.0,
+                        "y": 100.0
+                    },
+                    "uuid": "a2abd899-eb06-4654-96a7-7b593dfaaeb7"
                 }
             ],
             "severity": "error",
@@ -4053,12 +3578,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A43 [PA14]",
+                    "description": "B.Cu 上 J13 的焊盘 A46 [PA14]",
                     "pos": {
-                        "x": 124.0,
+                        "x": 127.0,
                         "y": 100.0
                     },
-                    "uuid": "f81e1cb5-56a1-43ba-91c4-4894d582e18d"
+                    "uuid": "c1b400a9-c1e9-4719-9112-895f35069e54"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 76 [PA14]",
@@ -4084,12 +3609,12 @@
                     "uuid": "109aee66-52e6-498a-801f-e98b3957ebc7"
                 },
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A42 [PA15]",
+                    "description": "B.Cu 上 J13 的焊盘 A45 [PA15]",
                     "pos": {
-                        "x": 123.0,
+                        "x": 126.0,
                         "y": 100.0
                     },
-                    "uuid": "2c566e7e-2ad9-4f73-ac4a-9ed7ba932f19"
+                    "uuid": "f33d6cdb-f5ef-4942-a841-6dcc3eed8d16"
                 }
             ],
             "severity": "error",
@@ -4107,12 +3632,12 @@
                     "uuid": "b80b85de-3b5f-496b-9394-b74a23177c4e"
                 },
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A41 [PC10]",
+                    "description": "B.Cu 上 J13 的焊盘 A44 [PC10]",
                     "pos": {
-                        "x": 122.0,
+                        "x": 125.0,
                         "y": 100.0
                     },
-                    "uuid": "fe97875f-6f5e-4d3a-8112-bb7da7f2e3f4"
+                    "uuid": "77f83838-fe08-477c-b04e-2634ae286cf3"
                 }
             ],
             "severity": "error",
@@ -4130,12 +3655,12 @@
                     "uuid": "eac1ddda-be1b-4d3d-9c4b-22b159452604"
                 },
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A40 [PC11]",
+                    "description": "B.Cu 上 J13 的焊盘 A43 [PC11]",
                     "pos": {
-                        "x": 121.0,
+                        "x": 124.0,
                         "y": 100.0
                     },
-                    "uuid": "24bf6142-b820-47d2-8550-91538d7976f0"
+                    "uuid": "f81e1cb5-56a1-43ba-91c4-4894d582e18d"
                 }
             ],
             "severity": "error",
@@ -4153,12 +3678,12 @@
                     "uuid": "4efa771d-819e-4bb5-9dc3-31019e782276"
                 },
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A39 [PC12]",
+                    "description": "B.Cu 上 J13 的焊盘 A42 [PC12]",
                     "pos": {
-                        "x": 120.0,
+                        "x": 123.0,
                         "y": 100.0
                     },
-                    "uuid": "9757417f-59de-4d61-99d9-a56fe649ae06"
+                    "uuid": "2c566e7e-2ad9-4f73-ac4a-9ed7ba932f19"
                 }
             ],
             "severity": "error",
@@ -4176,12 +3701,12 @@
                     "uuid": "daed71fa-6dfd-4af0-a570-15fecdcd9450"
                 },
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A37 [PD0]",
+                    "description": "B.Cu 上 J13 的焊盘 A41 [PD0]",
                     "pos": {
-                        "x": 118.0,
+                        "x": 122.0,
                         "y": 100.0
                     },
-                    "uuid": "b904e096-3185-4f12-ad5c-7bb1cbfac909"
+                    "uuid": "fe97875f-6f5e-4d3a-8112-bb7da7f2e3f4"
                 }
             ],
             "severity": "error",
@@ -4199,12 +3724,12 @@
                     "uuid": "7b53a9ce-d530-41ac-b249-66e66cd34de2"
                 },
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A36 [PD1]",
+                    "description": "B.Cu 上 J13 的焊盘 A40 [PD1]",
                     "pos": {
-                        "x": 117.0,
+                        "x": 121.0,
                         "y": 100.0
                     },
-                    "uuid": "332d92ce-3dc7-41af-ae67-2b7b1d500cb1"
+                    "uuid": "24bf6142-b820-47d2-8550-91538d7976f0"
                 }
             ],
             "severity": "error",
@@ -4216,8 +3741,8 @@
                 {
                     "description": "F.Cu 上 SW5 的焊盘 1 [PD2]",
                     "pos": {
-                        "x": 77.5,
-                        "y": 81.45
+                        "x": 77.25,
+                        "y": 81.2
                     },
                     "uuid": "b53899e8-6395-4f3a-8039-97255d1bc8b8"
                 },
@@ -4247,8 +3772,8 @@
                 {
                     "description": "F.Cu 上 SW5 的焊盘 1 [PD2]",
                     "pos": {
-                        "x": 77.5,
-                        "y": 81.45
+                        "x": 77.25,
+                        "y": 81.2
                     },
                     "uuid": "b53899e8-6395-4f3a-8039-97255d1bc8b8"
                 }
@@ -4260,12 +3785,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A35 [PD2]",
+                    "description": "B.Cu 上 J13 的焊盘 A39 [PD2]",
                     "pos": {
-                        "x": 116.0,
+                        "x": 120.0,
                         "y": 100.0
                     },
-                    "uuid": "e4a7b7e1-b59c-40f2-87f4-760105fd89f6"
+                    "uuid": "9757417f-59de-4d61-99d9-a56fe649ae06"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 83 [PD2]",
@@ -4291,12 +3816,12 @@
                     "uuid": "8faed696-d776-4605-8370-a226693c4f76"
                 },
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A34 [PD3]",
+                    "description": "B.Cu 上 J13 的焊盘 A38 [PD3]",
                     "pos": {
-                        "x": 115.0,
+                        "x": 119.0,
                         "y": 100.0
                     },
-                    "uuid": "0ba8ecf7-85e8-4ef4-bb2c-675b44fddf22"
+                    "uuid": "59873d47-e29b-4aad-a3bd-37d371b76ec0"
                 }
             ],
             "severity": "error",
@@ -4314,12 +3839,12 @@
                     "uuid": "308b4d87-bb8b-4899-9c91-cd97b92aef3d"
                 },
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A33 [PD4]",
+                    "description": "B.Cu 上 J13 的焊盘 A37 [PD4]",
                     "pos": {
-                        "x": 114.0,
+                        "x": 118.0,
                         "y": 100.0
                     },
-                    "uuid": "1241e27a-9d76-44f2-8d7f-140c140514ae"
+                    "uuid": "b904e096-3185-4f12-ad5c-7bb1cbfac909"
                 }
             ],
             "severity": "error",
@@ -4337,12 +3862,12 @@
                     "uuid": "e64e83ff-22ac-435e-9248-ae0a9a2a87c1"
                 },
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A32 [PD5]",
+                    "description": "B.Cu 上 J13 的焊盘 A36 [PD5]",
                     "pos": {
-                        "x": 113.0,
+                        "x": 117.0,
                         "y": 100.0
                     },
-                    "uuid": "9bdf0250-b1f6-429f-b909-06dccd807601"
+                    "uuid": "332d92ce-3dc7-41af-ae67-2b7b1d500cb1"
                 }
             ],
             "severity": "error",
@@ -4360,12 +3885,12 @@
                     "uuid": "72c9cca4-fdd7-4993-86a0-c8414e1db293"
                 },
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A31 [PD6]",
+                    "description": "B.Cu 上 J13 的焊盘 A35 [PD6]",
                     "pos": {
-                        "x": 112.0,
+                        "x": 116.0,
                         "y": 100.0
                     },
-                    "uuid": "d68794a3-9d36-44ef-aa7e-b96d9f36b343"
+                    "uuid": "e4a7b7e1-b59c-40f2-87f4-760105fd89f6"
                 }
             ],
             "severity": "error",
@@ -4383,12 +3908,12 @@
                     "uuid": "e6d9bc37-2d57-4df1-b39c-275a8c8c37f3"
                 },
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A30 [PD7]",
+                    "description": "B.Cu 上 J13 的焊盘 A34 [PD7]",
                     "pos": {
-                        "x": 111.0,
+                        "x": 115.0,
                         "y": 100.0
                     },
-                    "uuid": "5a00dbdb-8cf4-4ebc-ad56-f59afa6ba99f"
+                    "uuid": "0ba8ecf7-85e8-4ef4-bb2c-675b44fddf22"
                 }
             ],
             "severity": "error",
@@ -4406,7 +3931,99 @@
                     "uuid": "6fbf0d51-26f5-40bc-bcf1-1a1396e684e9"
                 },
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A29 [PB3]",
+                    "description": "B.Cu 上 J13 的焊盘 A33 [PB3]",
+                    "pos": {
+                        "x": 114.0,
+                        "y": 100.0
+                    },
+                    "uuid": "1241e27a-9d76-44f2-8d7f-140c140514ae"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 90 [PB4]",
+                    "pos": {
+                        "x": 109.519938,
+                        "y": 67.065849
+                    },
+                    "uuid": "f5092044-289e-4c3b-9a16-8347e75f8331"
+                },
+                {
+                    "description": "B.Cu 上 J13 的焊盘 A32 [PB4]",
+                    "pos": {
+                        "x": 113.0,
+                        "y": 100.0
+                    },
+                    "uuid": "9bdf0250-b1f6-429f-b909-06dccd807601"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 91 [PB5]",
+                    "pos": {
+                        "x": 109.166384,
+                        "y": 66.712295
+                    },
+                    "uuid": "6bb176d3-134d-4962-b995-4df437575c1e"
+                },
+                {
+                    "description": "B.Cu 上 J13 的焊盘 A31 [PB5]",
+                    "pos": {
+                        "x": 112.0,
+                        "y": 100.0
+                    },
+                    "uuid": "d68794a3-9d36-44ef-aa7e-b96d9f36b343"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 92 [PB6]",
+                    "pos": {
+                        "x": 108.812831,
+                        "y": 66.358742
+                    },
+                    "uuid": "017190a9-8e07-4d53-b22c-765ab10fb474"
+                },
+                {
+                    "description": "B.Cu 上 J13 的焊盘 A30 [PB6]",
+                    "pos": {
+                        "x": 111.0,
+                        "y": 100.0
+                    },
+                    "uuid": "5a00dbdb-8cf4-4ebc-ad56-f59afa6ba99f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 U1 的焊盘 93 [PB7]",
+                    "pos": {
+                        "x": 108.459278,
+                        "y": 66.005189
+                    },
+                    "uuid": "56370d7d-716e-4f42-a111-3f6f61c0d9f5"
+                },
+                {
+                    "description": "B.Cu 上 J13 的焊盘 A29 [PB7]",
                     "pos": {
                         "x": 110.0,
                         "y": 100.0
@@ -4421,112 +4038,20 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A28 [PB4]",
-                    "pos": {
-                        "x": 109.0,
-                        "y": 100.0
-                    },
-                    "uuid": "aaecafb9-633d-4b24-a5a1-d8aae6af3af5"
-                },
-                {
-                    "description": "F.Cu 上 U1 的焊盘 90 [PB4]",
-                    "pos": {
-                        "x": 109.519938,
-                        "y": 67.065849
-                    },
-                    "uuid": "f5092044-289e-4c3b-9a16-8347e75f8331"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "B.Cu 上 J13 的焊盘 A26 [PB5]",
-                    "pos": {
-                        "x": 107.0,
-                        "y": 100.0
-                    },
-                    "uuid": "d8dc9738-9ce2-41fb-9ed2-96a1901ac132"
-                },
-                {
-                    "description": "F.Cu 上 U1 的焊盘 91 [PB5]",
-                    "pos": {
-                        "x": 109.166384,
-                        "y": 66.712295
-                    },
-                    "uuid": "6bb176d3-134d-4962-b995-4df437575c1e"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "B.Cu 上 J13 的焊盘 A25 [PB6]",
-                    "pos": {
-                        "x": 106.0,
-                        "y": 100.0
-                    },
-                    "uuid": "62044d33-c8cc-4019-968c-0a2a253878ee"
-                },
-                {
-                    "description": "F.Cu 上 U1 的焊盘 92 [PB6]",
-                    "pos": {
-                        "x": 108.812831,
-                        "y": 66.358742
-                    },
-                    "uuid": "017190a9-8e07-4d53-b22c-765ab10fb474"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "B.Cu 上 J13 的焊盘 A24 [PB7]",
-                    "pos": {
-                        "x": 105.0,
-                        "y": 100.0
-                    },
-                    "uuid": "833ece8f-fd74-4ce5-9bf3-f025f9f8e8ac"
-                },
-                {
-                    "description": "F.Cu 上 U1 的焊盘 93 [PB7]",
-                    "pos": {
-                        "x": 108.459278,
-                        "y": 66.005189
-                    },
-                    "uuid": "56370d7d-716e-4f42-a111-3f6f61c0d9f5"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "B.Cu 上 J13 的焊盘 A23 [PB8]",
-                    "pos": {
-                        "x": 104.0,
-                        "y": 100.0
-                    },
-                    "uuid": "fa2a4be0-13b4-491d-806e-1d9ce84dcd9b"
-                },
-                {
                     "description": "F.Cu 上 U1 的焊盘 95 [PB8]",
                     "pos": {
                         "x": 107.752171,
                         "y": 65.298082
                     },
                     "uuid": "c42c252a-bbc3-4169-b654-a3955cc7d5ed"
+                },
+                {
+                    "description": "B.Cu 上 J13 的焊盘 A27 [PB8]",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 100.0
+                    },
+                    "uuid": "298fa998-c729-4cae-86e5-130be692d316"
                 }
             ],
             "severity": "error",
@@ -4536,12 +4061,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A22 [PB9]",
+                    "description": "B.Cu 上 J13 的焊盘 A26 [PB9]",
                     "pos": {
-                        "x": 103.0,
+                        "x": 107.0,
                         "y": 100.0
                     },
-                    "uuid": "1724bae0-580d-4456-b843-4a5e8dd342fa"
+                    "uuid": "d8dc9738-9ce2-41fb-9ed2-96a1901ac132"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 96 [PB9]",
@@ -4559,12 +4084,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A21 [PE0]",
+                    "description": "B.Cu 上 J13 的焊盘 A25 [PE0]",
                     "pos": {
-                        "x": 102.0,
+                        "x": 106.0,
                         "y": 100.0
                     },
-                    "uuid": "dbf87583-0e5d-4e80-a686-1de5da6d56bf"
+                    "uuid": "62044d33-c8cc-4019-968c-0a2a253878ee"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 97 [PE0]",
@@ -4582,12 +4107,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A20 [PE1]",
+                    "description": "B.Cu 上 J13 的焊盘 A24 [PE1]",
                     "pos": {
-                        "x": 101.0,
+                        "x": 105.0,
                         "y": 100.0
                     },
-                    "uuid": "ff10aca7-3138-4abf-a3d1-891ce3a569fb"
+                    "uuid": "833ece8f-fd74-4ce5-9bf3-f025f9f8e8ac"
                 },
                 {
                     "description": "F.Cu 上 U1 的焊盘 98 [PE1]",
@@ -4605,265 +4130,35 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 R52 的焊盘 1 [USB_VBUS]",
+                    "description": "B.Cu 上 J13 的焊盘 A14 [PH0_EDGE]",
                     "pos": {
-                        "x": 123.675,
-                        "y": 87.0
-                    },
-                    "uuid": "4599ebba-6b00-4999-8ca5-9005dd841eaf"
-                },
-                {
-                    "description": "JP1 的PTH 焊盘 1 [USB_VBUS]",
-                    "pos": {
-                        "x": 124.225,
-                        "y": 92.5
-                    },
-                    "uuid": "41a93cfa-ada0-4e95-ad20-2bfdcfe3e332"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 R52 的焊盘 1 [USB_VBUS]",
-                    "pos": {
-                        "x": 123.675,
-                        "y": 87.0
-                    },
-                    "uuid": "4599ebba-6b00-4999-8ca5-9005dd841eaf"
-                },
-                {
-                    "description": "F.Cu 上 U3 的焊盘 5 [USB_VBUS]",
-                    "pos": {
-                        "x": 126.787499,
-                        "y": 80.8625
-                    },
-                    "uuid": "08548f33-f504-4541-a9e1-54588ddb98f4"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 C6 的焊盘 1 [USB_VBUS]",
-                    "pos": {
-                        "x": 125.925,
-                        "y": 78.0
-                    },
-                    "uuid": "b311f598-aa3e-4a99-9b9b-1b9906ac353f"
-                },
-                {
-                    "description": "F.Cu 上 U3 的焊盘 5 [USB_VBUS]",
-                    "pos": {
-                        "x": 126.787499,
-                        "y": 80.8625
-                    },
-                    "uuid": "08548f33-f504-4541-a9e1-54588ddb98f4"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 U3 的焊盘 5 [USB_VBUS]",
-                    "pos": {
-                        "x": 126.787499,
-                        "y": 80.8625
-                    },
-                    "uuid": "08548f33-f504-4541-a9e1-54588ddb98f4"
-                },
-                {
-                    "description": "F.Cu 上 J2 的焊盘 B4 [USB_VBUS]",
-                    "pos": {
-                        "x": 133.109999,
-                        "y": 83.1
-                    },
-                    "uuid": "2b8e5045-c741-4002-a520-65c8a957bff3"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 J2 的焊盘 A4 [USB_VBUS]",
-                    "pos": {
-                        "x": 133.109999,
-                        "y": 87.9
-                    },
-                    "uuid": "23630c9b-c061-4eb3-9392-62d1e887ab61"
-                },
-                {
-                    "description": "F.Cu 上 J2 的焊盘 B4 [USB_VBUS]",
-                    "pos": {
-                        "x": 133.109999,
-                        "y": 83.1
-                    },
-                    "uuid": "2b8e5045-c741-4002-a520-65c8a957bff3"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 R1 的焊盘 1 [Net-(J2-CC1)]",
-                    "pos": {
-                        "x": 130.199999,
-                        "y": 87.825
-                    },
-                    "uuid": "574db051-7e93-4c24-bbde-54cf8db9bfbe"
-                },
-                {
-                    "description": "F.Cu 上 J2 的焊盘 A5 [Net-(J2-CC1)]",
-                    "pos": {
-                        "x": 133.109999,
-                        "y": 86.75
-                    },
-                    "uuid": "69bfb5a2-8e01-413d-80c4-73e2995c7409"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 J2 的焊盘 B6 [Net-(J2-D+-PadA6)]",
-                    "pos": {
-                        "x": 133.109999,
-                        "y": 84.75
-                    },
-                    "uuid": "bbaf1031-9753-42b9-ae68-1fd84157824c"
-                },
-                {
-                    "description": "F.Cu 上 U3 的焊盘 3 [Net-(J2-D+-PadA6)]",
-                    "pos": {
-                        "x": 127.737499,
-                        "y": 83.1375
-                    },
-                    "uuid": "168d5103-8be6-44c9-88d5-151869a1c7dd"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 J2 的焊盘 A6 [Net-(J2-D+-PadA6)]",
-                    "pos": {
-                        "x": 133.109999,
-                        "y": 85.75
-                    },
-                    "uuid": "88784ec6-5c0d-4e16-8edb-bbd22c251fb9"
-                },
-                {
-                    "description": "F.Cu 上 J2 的焊盘 B6 [Net-(J2-D+-PadA6)]",
-                    "pos": {
-                        "x": 133.109999,
-                        "y": 84.75
-                    },
-                    "uuid": "bbaf1031-9753-42b9-ae68-1fd84157824c"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 J2 的焊盘 A7 [Net-(J2-D--PadA7)]",
-                    "pos": {
-                        "x": 133.109999,
-                        "y": 85.25
-                    },
-                    "uuid": "7e599b62-f3dc-4793-9c51-b2b30d1b49d2"
-                },
-                {
-                    "description": "F.Cu 上 U3 的焊盘 1 [Net-(J2-D--PadA7)]",
-                    "pos": {
-                        "x": 125.837499,
-                        "y": 83.1375
-                    },
-                    "uuid": "c4cf82bb-8d0f-4aab-b315-6bfddc6d68a9"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 J2 的焊盘 B7 [Net-(J2-D--PadA7)]",
-                    "pos": {
-                        "x": 133.109999,
-                        "y": 86.25
-                    },
-                    "uuid": "328cb48a-ac7d-4efa-83d8-e7c94bf8b307"
-                },
-                {
-                    "description": "F.Cu 上 J2 的焊盘 A7 [Net-(J2-D--PadA7)]",
-                    "pos": {
-                        "x": 133.109999,
-                        "y": 85.25
-                    },
-                    "uuid": "7e599b62-f3dc-4793-9c51-b2b30d1b49d2"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 R4 的焊盘 1 [Net-(R4-Pad1)]",
-                    "pos": {
-                        "x": 120.175,
-                        "y": 83.3
-                    },
-                    "uuid": "e6234f94-d3ed-4809-a9cd-65bd8d955b9d"
-                },
-                {
-                    "description": "F.Cu 上 U3 的焊盘 4 [Net-(R4-Pad1)]",
-                    "pos": {
-                        "x": 127.737499,
-                        "y": 80.8625
-                    },
-                    "uuid": "0613d035-a38f-42ed-9032-f862d6a2813e"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "B.Cu 上 J13 的焊盘 A11 [PC15_EDGE]",
-                    "pos": {
-                        "x": 90.0,
+                        "x": 95.0,
                         "y": 100.0
                     },
-                    "uuid": "cea3a598-e16f-4bc8-9390-70d1e9def37b"
+                    "uuid": "9e591da8-f67e-4a11-a1e6-2d3f883cd272"
+                },
+                {
+                    "description": "F.Cu 上 R45 的焊盘 2 [PH0_EDGE]",
+                    "pos": {
+                        "x": 98.8,
+                        "y": 59.775
+                    },
+                    "uuid": "b7099226-ca04-46a8-b911-0ef8ebeec54b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "B.Cu 上 J13 的焊盘 A15 [PC15_EDGE]",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 100.0
+                    },
+                    "uuid": "0e2396cd-9b28-4c69-a9f6-87d36ad8098f"
                 },
                 {
                     "description": "F.Cu 上 R48 的焊盘 2 [PC15_EDGE]",
@@ -4881,12 +4176,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "B.Cu 上 J13 的焊盘 A12 [PC14_EDGE]",
+                    "description": "B.Cu 上 J13 的焊盘 A16 [PC14_EDGE]",
                     "pos": {
-                        "x": 93.0,
+                        "x": 97.0,
                         "y": 100.0
                     },
-                    "uuid": "6c815c5e-cd49-48ae-a312-5f79dd4ea543"
+                    "uuid": "9e418c74-fdd7-4741-bc12-a0fedaaff0e8"
                 },
                 {
                     "description": "F.Cu 上 R47 的焊盘 2 [PC14_EDGE]",
@@ -4904,66 +4199,20 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 R45 的焊盘 2 [PH0_EDGE]",
-                    "pos": {
-                        "x": 98.8,
-                        "y": 59.775
-                    },
-                    "uuid": "b7099226-ca04-46a8-b911-0ef8ebeec54b"
-                },
-                {
-                    "description": "B.Cu 上 J13 的焊盘 A38 [PH0_EDGE]",
-                    "pos": {
-                        "x": 119.0,
-                        "y": 100.0
-                    },
-                    "uuid": "59873d47-e29b-4aad-a3bd-37d371b76ec0"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
                     "description": "F.Cu 上 D4 的焊盘 2 [Net-(D4-A)]",
                     "pos": {
-                        "x": 125.8,
-                        "y": 54.192501
+                        "x": 107.75,
+                        "y": 53.417501
                     },
                     "uuid": "0ea42a19-a2a8-4dbe-813c-2e33fb3a0681"
                 },
                 {
                     "description": "F.Cu 上 R51 的焊盘 2 [Net-(D4-A)]",
                     "pos": {
-                        "x": 125.8,
-                        "y": 57.375
+                        "x": 107.75,
+                        "y": 56.6
                     },
                     "uuid": "abe46f8b-6a1e-4f02-a352-f3d6be4bde6f"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "JP1 的PTH 焊盘 2 [Net-(D2-A)]",
-                    "pos": {
-                        "x": 126.765,
-                        "y": 92.5
-                    },
-                    "uuid": "d4b92b7c-6eb4-46cd-9a1a-e629ddd769c0"
-                },
-                {
-                    "description": "F.Cu 上 D2 的焊盘 2 [Net-(D2-A)]",
-                    "pos": {
-                        "x": 136.022499,
-                        "y": 77.0
-                    },
-                    "uuid": "823fdc61-22cd-4a49-892a-8003e7b02569"
                 }
             ],
             "severity": "error",

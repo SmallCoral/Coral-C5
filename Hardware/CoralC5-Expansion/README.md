@@ -2,7 +2,7 @@
 
 用 KiCad 10 打开 CoralC5-Expansion.kicad_pro。这是 Coral-C5 的单槽扩展板，顶部 J14 接核心板，左右 J9、J8 各一组 2×24 排针，下方放 RJ45 和 microSD，右侧放 ESP32-C3-MINI-1U。100×86mm 板框为本项目暂定尺寸。
 
-板上包括 LAN8720A 百兆网口及 50MHz 时钟、SPI3 microSD、带 MHF III 外置天线座的 Wi-Fi／Bluetooth LE 模块、5V 入口和独立 AP63203 降压。J1 输入稳压 5V、2A，U6 的 +3V3_EXP 给本板外设供电；金手指和排针上的 +3V3 来自 Core，外接负载预算合计 100mA，两路输出不并联。
+板上包括 LAN8720A 百兆网口及 50MHz 时钟、SPI3 microSD、带 MHF III 外置天线座的 Wi-Fi／Bluetooth LE 模块、5V 入口和独立 AP63203 降压。J1 输入稳压 5V、2A，U6 的 +3V3_EXP 给本板外设供电；金手指和排针上的 +3V3 来自 Core，外接负载预算合计 100mA，两路输出不并联。J14 已同步 C5-EDGE-2 自定义针序，须与同版 Core 配对；J8、J9 的排针信号保持不变，针脚表中的金手指触点号已更新。
 
 J12 是四线 SWD，JST XH 2.50mm，顺序固定为 1 脚 3V3／VTref、2 脚 SWDIO、3 脚 SWCLK、4 脚 GND。TP5 为 NRST，TP6 为 VREF_MCU。SW3、SW4 是 ESP 复位和下载按键，已改为两脚 3×6×2.5 贴片款，参考 SD-1107 图纸，本体实际 6.1×3.6mm、高 2.5mm。
 

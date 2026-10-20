@@ -230,7 +230,7 @@
 				(pin passive line
 					(at -27.94 55.88 0)
 					(length 5.08)
-					(name "A2_/_NRST"
+					(name "A2_/_PA2"
 						(effects
 							(font
 								(size 1 1)
@@ -248,7 +248,7 @@
 				(pin passive line
 					(at -27.94 50.8 0)
 					(length 5.08)
-					(name "A3_/_VBAT"
+					(name "A3_/_PA1"
 						(effects
 							(font
 								(size 1 1)
@@ -266,7 +266,7 @@
 				(pin passive line
 					(at -27.94 45.72 0)
 					(length 5.08)
-					(name "A4_/_PA2"
+					(name "A4_/_PA0"
 						(effects
 							(font
 								(size 1 1)
@@ -284,7 +284,7 @@
 				(pin passive line
 					(at -27.94 40.64 0)
 					(length 5.08)
-					(name "A5_/_PA1"
+					(name "A5_/_PH5"
 						(effects
 							(font
 								(size 1 1)
@@ -302,7 +302,7 @@
 				(pin passive line
 					(at -27.94 35.56 0)
 					(length 5.08)
-					(name "A6_/_PA0"
+					(name "A6_/_VREF_MCU"
 						(effects
 							(font
 								(size 1 1)
@@ -320,7 +320,7 @@
 				(pin passive line
 					(at -27.94 30.48 0)
 					(length 5.08)
-					(name "A7_/_PC3"
+					(name "A7_/_PH4"
 						(effects
 							(font
 								(size 1 1)
@@ -338,7 +338,7 @@
 				(pin passive line
 					(at -27.94 25.4 0)
 					(length 5.08)
-					(name "A8_/_PC2"
+					(name "A8_/_PC3"
 						(effects
 							(font
 								(size 1 1)
@@ -356,7 +356,7 @@
 				(pin passive line
 					(at -27.94 20.32 0)
 					(length 5.08)
-					(name "A9_/_PC1"
+					(name "A9_/_PC2"
 						(effects
 							(font
 								(size 1 1)
@@ -374,7 +374,7 @@
 				(pin passive line
 					(at -27.94 15.24 0)
 					(length 5.08)
-					(name "A10_/_PC0"
+					(name "A10_/_PC1"
 						(effects
 							(font
 								(size 1 1)
@@ -392,7 +392,7 @@
 				(pin passive line
 					(at -27.94 10.16 0)
 					(length 5.08)
-					(name "A11_/_PC15"
+					(name "A11_/_PC0"
 						(effects
 							(font
 								(size 1 1)
@@ -410,7 +410,7 @@
 				(pin passive line
 					(at -27.94 5.08 0)
 					(length 5.08)
-					(name "A12_/_PC14"
+					(name "A12_/_NRST"
 						(effects
 							(font
 								(size 1 1)
@@ -428,7 +428,7 @@
 				(pin passive line
 					(at -27.94 0 0)
 					(length 5.08)
-					(name "A13_/_PC13"
+					(name "A13_/_PH1_EDGE"
 						(effects
 							(font
 								(size 1 1)
@@ -446,7 +446,7 @@
 				(pin passive line
 					(at -27.94 -5.08 0)
 					(length 5.08)
-					(name "A14_/_PE6"
+					(name "A14_/_PH0_EDGE"
 						(effects
 							(font
 								(size 1 1)
@@ -464,7 +464,7 @@
 				(pin passive line
 					(at -27.94 -10.16 0)
 					(length 5.08)
-					(name "A15_/_PE5"
+					(name "A15_/_PC15_EDGE"
 						(effects
 							(font
 								(size 1 1)
@@ -482,7 +482,7 @@
 				(pin passive line
 					(at -27.94 -15.24 0)
 					(length 5.08)
-					(name "A16_/_PE4"
+					(name "A16_/_PC14_EDGE"
 						(effects
 							(font
 								(size 1 1)
@@ -500,7 +500,7 @@
 				(pin passive line
 					(at -27.94 -20.32 0)
 					(length 5.08)
-					(name "A17_/_PE3"
+					(name "A17_/_PC13"
 						(effects
 							(font
 								(size 1 1)
@@ -518,7 +518,7 @@
 				(pin passive line
 					(at -27.94 -25.4 0)
 					(length 5.08)
-					(name "A18_/_PE2"
+					(name "A18_/_PH15"
 						(effects
 							(font
 								(size 1 1)
@@ -536,7 +536,7 @@
 				(pin passive line
 					(at -27.94 -30.48 0)
 					(length 5.08)
-					(name "A19_/_PH15"
+					(name "A19_/_PE6"
 						(effects
 							(font
 								(size 1 1)
@@ -554,7 +554,7 @@
 				(pin passive line
 					(at -27.94 -35.56 0)
 					(length 5.08)
-					(name "A20_/_PE1"
+					(name "A20_/_PE5"
 						(effects
 							(font
 								(size 1 1)
@@ -572,7 +572,7 @@
 				(pin passive line
 					(at -27.94 -40.64 0)
 					(length 5.08)
-					(name "A21_/_PE0"
+					(name "A21_/_PE4"
 						(effects
 							(font
 								(size 1 1)
@@ -590,7 +590,7 @@
 				(pin passive line
 					(at -27.94 -45.72 0)
 					(length 5.08)
-					(name "A22_/_PB9"
+					(name "A22_/_PE3"
 						(effects
 							(font
 								(size 1 1)
@@ -608,7 +608,7 @@
 				(pin passive line
 					(at -27.94 -50.8 0)
 					(length 5.08)
-					(name "A23_/_PB8"
+					(name "A23_/_PE2"
 						(effects
 							(font
 								(size 1 1)
@@ -626,7 +626,7 @@
 				(pin passive line
 					(at -27.94 -55.88 0)
 					(length 5.08)
-					(name "A24_/_PB7"
+					(name "A24_/_PE1"
 						(effects
 							(font
 								(size 1 1)
@@ -644,7 +644,7 @@
 				(pin passive line
 					(at -27.94 -60.96 0)
 					(length 5.08)
-					(name "A25_/_PB6"
+					(name "A25_/_PE0"
 						(effects
 							(font
 								(size 1 1)
@@ -680,7 +680,7 @@
 				(pin passive line
 					(at 27.94 55.88 180)
 					(length 5.08)
-					(name "B2_/_PH2"
+					(name "B2_/_PA3"
 						(effects
 							(font
 								(size 1 1)
@@ -698,7 +698,7 @@
 				(pin passive line
 					(at 27.94 50.8 180)
 					(length 5.08)
-					(name "B3_/_VA"
+					(name "B3_/_PA4"
 						(effects
 							(font
 								(size 1 1)
@@ -716,7 +716,7 @@
 				(pin passive line
 					(at 27.94 45.72 180)
 					(length 5.08)
-					(name "B4_/_PA3"
+					(name "B4_/_PA5"
 						(effects
 							(font
 								(size 1 1)
@@ -734,7 +734,7 @@
 				(pin passive line
 					(at 27.94 40.64 180)
 					(length 5.08)
-					(name "B5_/_PA4"
+					(name "B5_/_PA6"
 						(effects
 							(font
 								(size 1 1)
@@ -752,7 +752,7 @@
 				(pin passive line
 					(at 27.94 35.56 180)
 					(length 5.08)
-					(name "B6_/_PA5"
+					(name "B6_/_PA7"
 						(effects
 							(font
 								(size 1 1)
@@ -770,7 +770,7 @@
 				(pin passive line
 					(at 27.94 30.48 180)
 					(length 5.08)
-					(name "B7_/_PA6"
+					(name "B7_/_PC4"
 						(effects
 							(font
 								(size 1 1)
@@ -788,7 +788,7 @@
 				(pin passive line
 					(at 27.94 25.4 180)
 					(length 5.08)
-					(name "B8_/_PA7"
+					(name "B8_/_PC5"
 						(effects
 							(font
 								(size 1 1)
@@ -806,7 +806,7 @@
 				(pin passive line
 					(at 27.94 20.32 180)
 					(length 5.08)
-					(name "B9_/_PC4"
+					(name "B9_/_PB0"
 						(effects
 							(font
 								(size 1 1)
@@ -824,7 +824,7 @@
 				(pin passive line
 					(at 27.94 15.24 180)
 					(length 5.08)
-					(name "B10_/_PC5"
+					(name "B10_/_PB1"
 						(effects
 							(font
 								(size 1 1)
@@ -842,7 +842,7 @@
 				(pin passive line
 					(at 27.94 10.16 180)
 					(length 5.08)
-					(name "B11_/_PB0"
+					(name "B11_/_PB2"
 						(effects
 							(font
 								(size 1 1)
@@ -860,7 +860,7 @@
 				(pin passive line
 					(at 27.94 5.08 180)
 					(length 5.08)
-					(name "B12_/_PB1"
+					(name "B12_/_PE7"
 						(effects
 							(font
 								(size 1 1)
@@ -878,7 +878,7 @@
 				(pin passive line
 					(at 27.94 0 180)
 					(length 5.08)
-					(name "B13_/_PB2"
+					(name "B13_/_PE8"
 						(effects
 							(font
 								(size 1 1)
@@ -896,7 +896,7 @@
 				(pin passive line
 					(at 27.94 -5.08 180)
 					(length 5.08)
-					(name "B14_/_PE7"
+					(name "B14_/_PE9"
 						(effects
 							(font
 								(size 1 1)
@@ -914,7 +914,7 @@
 				(pin passive line
 					(at 27.94 -10.16 180)
 					(length 5.08)
-					(name "B15_/_PE8"
+					(name "B15_/_PE10"
 						(effects
 							(font
 								(size 1 1)
@@ -932,7 +932,7 @@
 				(pin passive line
 					(at 27.94 -15.24 180)
 					(length 5.08)
-					(name "B16_/_PE9"
+					(name "B16_/_PE11"
 						(effects
 							(font
 								(size 1 1)
@@ -950,7 +950,7 @@
 				(pin passive line
 					(at 27.94 -20.32 180)
 					(length 5.08)
-					(name "B17_/_PE10"
+					(name "B17_/_PE12"
 						(effects
 							(font
 								(size 1 1)
@@ -968,7 +968,7 @@
 				(pin passive line
 					(at 27.94 -25.4 180)
 					(length 5.08)
-					(name "B18_/_PE11"
+					(name "B18_/_PE13"
 						(effects
 							(font
 								(size 1 1)
@@ -986,7 +986,7 @@
 				(pin passive line
 					(at 27.94 -30.48 180)
 					(length 5.08)
-					(name "B19_/_PH3"
+					(name "B19_/_PE14"
 						(effects
 							(font
 								(size 1 1)
@@ -1004,7 +1004,7 @@
 				(pin passive line
 					(at 27.94 -35.56 180)
 					(length 5.08)
-					(name "B20_/_PE12"
+					(name "B20_/_PE15"
 						(effects
 							(font
 								(size 1 1)
@@ -1022,7 +1022,7 @@
 				(pin passive line
 					(at 27.94 -40.64 180)
 					(length 5.08)
-					(name "B21_/_PE13"
+					(name "B21_/_PB10"
 						(effects
 							(font
 								(size 1 1)
@@ -1040,7 +1040,7 @@
 				(pin passive line
 					(at 27.94 -45.72 180)
 					(length 5.08)
-					(name "B22_/_PE14"
+					(name "B22_/_PB12"
 						(effects
 							(font
 								(size 1 1)
@@ -1058,7 +1058,7 @@
 				(pin passive line
 					(at 27.94 -50.8 180)
 					(length 5.08)
-					(name "B23_/_PE15"
+					(name "B23_/_PB13"
 						(effects
 							(font
 								(size 1 1)
@@ -1076,7 +1076,7 @@
 				(pin passive line
 					(at 27.94 -55.88 180)
 					(length 5.08)
-					(name "B24_/_PB10"
+					(name "B24_/_PB14"
 						(effects
 							(font
 								(size 1 1)
@@ -1094,7 +1094,7 @@
 				(pin passive line
 					(at 27.94 -60.96 180)
 					(length 5.08)
-					(name "B25_/_PB11"
+					(name "B25_/_PB15"
 						(effects
 							(font
 								(size 1 1)
@@ -1125,7 +1125,7 @@
 				(pin passive line
 					(at -27.94 58.42 0)
 					(length 5.08)
-					(name "A26_/_PB5"
+					(name "A26_/_PB9"
 						(effects
 							(font
 								(size 1 1)
@@ -1143,7 +1143,7 @@
 				(pin passive line
 					(at -27.94 53.34 0)
 					(length 5.08)
-					(name "A27_/_PH4"
+					(name "A27_/_PB8"
 						(effects
 							(font
 								(size 1 1)
@@ -1161,7 +1161,7 @@
 				(pin passive line
 					(at -27.94 48.26 0)
 					(length 5.08)
-					(name "A28_/_PB4"
+					(name "A28_/_PH2"
 						(effects
 							(font
 								(size 1 1)
@@ -1179,7 +1179,7 @@
 				(pin passive line
 					(at -27.94 43.18 0)
 					(length 5.08)
-					(name "A29_/_PB3"
+					(name "A29_/_PB7"
 						(effects
 							(font
 								(size 1 1)
@@ -1197,7 +1197,7 @@
 				(pin passive line
 					(at -27.94 38.1 0)
 					(length 5.08)
-					(name "A30_/_PD7"
+					(name "A30_/_PB6"
 						(effects
 							(font
 								(size 1 1)
@@ -1215,7 +1215,7 @@
 				(pin passive line
 					(at -27.94 33.02 0)
 					(length 5.08)
-					(name "A31_/_PD6"
+					(name "A31_/_PB5"
 						(effects
 							(font
 								(size 1 1)
@@ -1233,7 +1233,7 @@
 				(pin passive line
 					(at -27.94 27.94 0)
 					(length 5.08)
-					(name "A32_/_PD5"
+					(name "A32_/_PB4"
 						(effects
 							(font
 								(size 1 1)
@@ -1251,7 +1251,7 @@
 				(pin passive line
 					(at -27.94 22.86 0)
 					(length 5.08)
-					(name "A33_/_PD4"
+					(name "A33_/_PB3"
 						(effects
 							(font
 								(size 1 1)
@@ -1269,7 +1269,7 @@
 				(pin passive line
 					(at -27.94 17.78 0)
 					(length 5.08)
-					(name "A34_/_PD3"
+					(name "A34_/_PD7"
 						(effects
 							(font
 								(size 1 1)
@@ -1287,7 +1287,7 @@
 				(pin passive line
 					(at -27.94 12.7 0)
 					(length 5.08)
-					(name "A35_/_PD2"
+					(name "A35_/_PD6"
 						(effects
 							(font
 								(size 1 1)
@@ -1305,7 +1305,7 @@
 				(pin passive line
 					(at -27.94 7.62 0)
 					(length 5.08)
-					(name "A36_/_PD1"
+					(name "A36_/_PD5"
 						(effects
 							(font
 								(size 1 1)
@@ -1323,7 +1323,7 @@
 				(pin passive line
 					(at -27.94 2.54 0)
 					(length 5.08)
-					(name "A37_/_PD0"
+					(name "A37_/_PD4"
 						(effects
 							(font
 								(size 1 1)
@@ -1341,7 +1341,7 @@
 				(pin passive line
 					(at -27.94 -2.54 0)
 					(length 5.08)
-					(name "A38_/_PH0"
+					(name "A38_/_PD3"
 						(effects
 							(font
 								(size 1 1)
@@ -1359,7 +1359,7 @@
 				(pin passive line
 					(at -27.94 -7.62 0)
 					(length 5.08)
-					(name "A39_/_PC12"
+					(name "A39_/_PD2"
 						(effects
 							(font
 								(size 1 1)
@@ -1377,7 +1377,7 @@
 				(pin passive line
 					(at -27.94 -12.7 0)
 					(length 5.08)
-					(name "A40_/_PC11"
+					(name "A40_/_PD1"
 						(effects
 							(font
 								(size 1 1)
@@ -1395,7 +1395,7 @@
 				(pin passive line
 					(at -27.94 -17.78 0)
 					(length 5.08)
-					(name "A41_/_PC10"
+					(name "A41_/_PD0"
 						(effects
 							(font
 								(size 1 1)
@@ -1413,7 +1413,7 @@
 				(pin passive line
 					(at -27.94 -22.86 0)
 					(length 5.08)
-					(name "A42_/_PA15"
+					(name "A42_/_PC12"
 						(effects
 							(font
 								(size 1 1)
@@ -1431,7 +1431,7 @@
 				(pin passive line
 					(at -27.94 -27.94 0)
 					(length 5.08)
-					(name "A43_/_PA14"
+					(name "A43_/_PC11"
 						(effects
 							(font
 								(size 1 1)
@@ -1449,7 +1449,7 @@
 				(pin passive line
 					(at -27.94 -33.02 0)
 					(length 5.08)
-					(name "A44_/_PA11"
+					(name "A44_/_PC10"
 						(effects
 							(font
 								(size 1 1)
@@ -1467,7 +1467,7 @@
 				(pin passive line
 					(at -27.94 -38.1 0)
 					(length 5.08)
-					(name "A45_/_PA12"
+					(name "A45_/_PA15"
 						(effects
 							(font
 								(size 1 1)
@@ -1485,7 +1485,7 @@
 				(pin passive line
 					(at -27.94 -43.18 0)
 					(length 5.08)
-					(name "A46_/_PA13"
+					(name "A46_/_PA14"
 						(effects
 							(font
 								(size 1 1)
@@ -1503,7 +1503,7 @@
 				(pin passive line
 					(at -27.94 -48.26 0)
 					(length 5.08)
-					(name "A47_/_3V3"
+					(name "A47_/_+3V3"
 						(effects
 							(font
 								(size 1 1)
@@ -1521,7 +1521,7 @@
 				(pin passive line
 					(at -27.94 -53.34 0)
 					(length 5.08)
-					(name "A48_/_5V"
+					(name "A48_/_+5V_SYS"
 						(effects
 							(font
 								(size 1 1)
@@ -1557,7 +1557,7 @@
 				(pin passive line
 					(at 27.94 58.42 180)
 					(length 5.08)
-					(name "B26_/_PB12"
+					(name "B26_/_PD8"
 						(effects
 							(font
 								(size 1 1)
@@ -1575,7 +1575,7 @@
 				(pin passive line
 					(at 27.94 53.34 180)
 					(length 5.08)
-					(name "B27_/_PH5"
+					(name "B27_/_PD9"
 						(effects
 							(font
 								(size 1 1)
@@ -1593,7 +1593,7 @@
 				(pin passive line
 					(at 27.94 48.26 180)
 					(length 5.08)
-					(name "B28_/_PB13"
+					(name "B28_/_PD10"
 						(effects
 							(font
 								(size 1 1)
@@ -1611,7 +1611,7 @@
 				(pin passive line
 					(at 27.94 43.18 180)
 					(length 5.08)
-					(name "B29_/_PB14"
+					(name "B29_/_PD11"
 						(effects
 							(font
 								(size 1 1)
@@ -1629,7 +1629,7 @@
 				(pin passive line
 					(at 27.94 38.1 180)
 					(length 5.08)
-					(name "B30_/_PB15"
+					(name "B30_/_PD12"
 						(effects
 							(font
 								(size 1 1)
@@ -1647,7 +1647,7 @@
 				(pin passive line
 					(at 27.94 33.02 180)
 					(length 5.08)
-					(name "B31_/_PD8"
+					(name "B31_/_PD13"
 						(effects
 							(font
 								(size 1 1)
@@ -1665,7 +1665,7 @@
 				(pin passive line
 					(at 27.94 27.94 180)
 					(length 5.08)
-					(name "B32_/_PD9"
+					(name "B32_/_PD14"
 						(effects
 							(font
 								(size 1 1)
@@ -1683,7 +1683,7 @@
 				(pin passive line
 					(at 27.94 22.86 180)
 					(length 5.08)
-					(name "B33_/_PD10"
+					(name "B33_/_PD15"
 						(effects
 							(font
 								(size 1 1)
@@ -1701,7 +1701,7 @@
 				(pin passive line
 					(at 27.94 17.78 180)
 					(length 5.08)
-					(name "B34_/_PD11"
+					(name "B34_/_PC6"
 						(effects
 							(font
 								(size 1 1)
@@ -1719,7 +1719,7 @@
 				(pin passive line
 					(at 27.94 12.7 180)
 					(length 5.08)
-					(name "B35_/_PD12"
+					(name "B35_/_PC7"
 						(effects
 							(font
 								(size 1 1)
@@ -1737,7 +1737,7 @@
 				(pin passive line
 					(at 27.94 7.62 180)
 					(length 5.08)
-					(name "B36_/_PD13"
+					(name "B36_/_PC8"
 						(effects
 							(font
 								(size 1 1)
@@ -1755,7 +1755,7 @@
 				(pin passive line
 					(at 27.94 2.54 180)
 					(length 5.08)
-					(name "B37_/_PD14"
+					(name "B37_/_PC9"
 						(effects
 							(font
 								(size 1 1)
@@ -1773,7 +1773,7 @@
 				(pin passive line
 					(at 27.94 -2.54 180)
 					(length 5.08)
-					(name "B38_/_PH1"
+					(name "B38_/_PA8"
 						(effects
 							(font
 								(size 1 1)
@@ -1791,7 +1791,7 @@
 				(pin passive line
 					(at 27.94 -7.62 180)
 					(length 5.08)
-					(name "B39_/_PD15"
+					(name "B39_/_PA9"
 						(effects
 							(font
 								(size 1 1)
@@ -1809,7 +1809,7 @@
 				(pin passive line
 					(at 27.94 -12.7 180)
 					(length 5.08)
-					(name "B40_/_PC6"
+					(name "B40_/_PA10"
 						(effects
 							(font
 								(size 1 1)
@@ -1827,7 +1827,7 @@
 				(pin passive line
 					(at 27.94 -17.78 180)
 					(length 5.08)
-					(name "B41_/_PC7"
+					(name "B41_/_PA11"
 						(effects
 							(font
 								(size 1 1)
@@ -1845,7 +1845,7 @@
 				(pin passive line
 					(at 27.94 -22.86 180)
 					(length 5.08)
-					(name "B42_/_PC8"
+					(name "B42_/_PA12"
 						(effects
 							(font
 								(size 1 1)
@@ -1863,7 +1863,7 @@
 				(pin passive line
 					(at 27.94 -27.94 180)
 					(length 5.08)
-					(name "B43_/_PC9"
+					(name "B43_/_PA13"
 						(effects
 							(font
 								(size 1 1)
@@ -1881,7 +1881,7 @@
 				(pin passive line
 					(at 27.94 -33.02 180)
 					(length 5.08)
-					(name "B44_/_PA8"
+					(name "B44_/_PH3"
 						(effects
 							(font
 								(size 1 1)
@@ -1899,7 +1899,7 @@
 				(pin passive line
 					(at 27.94 -38.1 180)
 					(length 5.08)
-					(name "B45_/_PA9"
+					(name "B45_/_NC"
 						(effects
 							(font
 								(size 1 1)
@@ -1917,7 +1917,7 @@
 				(pin passive line
 					(at 27.94 -43.18 180)
 					(length 5.08)
-					(name "B46_/_PA10"
+					(name "B46_/_NC"
 						(effects
 							(font
 								(size 1 1)
@@ -1935,7 +1935,7 @@
 				(pin passive line
 					(at 27.94 -48.26 180)
 					(length 5.08)
-					(name "B47_/_3V3"
+					(name "B47_/_+3V3"
 						(effects
 							(font
 								(size 1 1)
@@ -1953,7 +1953,7 @@
 				(pin passive line
 					(at 27.94 -53.34 180)
 					(length 5.08)
-					(name "B48_/_5V"
+					(name "B48_/_+5V_SYS"
 						(effects
 							(font
 								(size 1 1)
@@ -2517,7 +2517,7 @@
 		)
 		(uuid "4f9724f9-ee9c-5be7-90ed-25b88a78cbe4")
 	)
-	(text "沿用 Streamline 公共针位；自定义触点引出 PH 端口；严禁插入电脑插槽"
+	(text "Coral-C5 自定义针序；A 背面接 MCU 上半，B 正面接 MCU 下半；严禁插入电脑插槽"
 		(exclude_from_sim no)
 		(at 15 12.7 0)
 		(effects
@@ -2528,13 +2528,71 @@
 		)
 		(uuid "966deb6b-757b-55e7-b077-125c3da9f538")
 	)
-	(no_connect
-		(at 71.12 53.34)
-		(uuid "8edf5e2b-1311-595e-a843-23cfe0791153")
+	(wire
+		(pts
+			(xy 71.12 53.34)
+			(xy 66.04 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88c734b7-cd1f-4f53-a6bc-9fe75bda42e8")
 	)
-	(no_connect
-		(at 127 165.1)
-		(uuid "ecde783e-c97d-533c-9c68-3d25e95c091d")
+	(global_label "PA1"
+		(shape bidirectional)
+		(at 66.04 53.34 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "8657fd33-1774-4985-a291-83eaa1c1c674")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 66.04 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 127 165.1)
+			(xy 132.08 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6c89749-c87e-4f90-b9de-2e85b2c05a58")
+	)
+	(global_label "PB15"
+		(shape bidirectional)
+		(at 132.08 165.1 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "0af06a94-636a-4819-bfae-c2cd22e240bd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 132.08 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(wire
 		(pts
@@ -2548,13 +2606,14 @@
 	)
 	(wire
 		(pts
-			(xy 325.12 106.68) (xy 339.09 106.68)
+			(xy 325.12 106.68)
+			(xy 330.2 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0316c3ec-ad63-5a4d-81c0-52b51c8a060f")
+		(uuid "af47723f-ccac-45c8-a749-795c65b48de5")
 	)
 	(wire
 		(pts
@@ -2698,16 +2757,6 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 99.06) (xy 44.45 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3610183a-651b-5133-90bf-3e59919f00d4")
-	)
-	(wire
-		(pts
 			(xy 325.12 96.52) (xy 330.2 96.52)
 		)
 		(stroke
@@ -2778,13 +2827,14 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 106.68) (xy 255.27 106.68)
+			(xy 269.24 106.68)
+			(xy 264.16 106.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "438e7282-c5f8-5d54-baa2-3d1062f0a0b2")
+		(uuid "cc5e3e54-40b8-4755-bc3f-0d03e6b64923")
 	)
 	(wire
 		(pts
@@ -2808,13 +2858,14 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 93.98) (xy 57.15 93.98)
+			(xy 71.12 93.98)
+			(xy 66.04 93.98)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "49758961-7a01-5748-84b5-fbdd50d5147e")
+		(uuid "dd727df5-4157-4352-ad91-5e32bbe3aa84")
 	)
 	(wire
 		(pts
@@ -2826,15 +2877,9 @@
 		)
 		(uuid "4e843da9-5f75-5520-97ef-7c8eb629a446")
 	)
-	(wire
-		(pts
-			(xy 325.12 147.32) (xy 330.2 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "540d70c8-82be-5c57-afd3-2f1da932abce")
+	(no_connect
+		(at 325.12 147.32)
+		(uuid "4d5f8443-b8ea-4055-ab92-78e4798b2cd2")
 	)
 	(wire
 		(pts
@@ -2875,16 +2920,6 @@
 			(type default)
 		)
 		(uuid "5ad0f279-c7a4-5e1a-8ca4-43c606e3459d")
-	)
-	(wire
-		(pts
-			(xy 346.71 106.68) (xy 351.79 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5cd1fedf-f1f9-5169-bb39-07b618ed7e58")
 	)
 	(wire
 		(pts
@@ -3008,16 +3043,6 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 106.68) (xy 242.57 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b049127-b1c7-53bc-b85c-f3788f230622")
-	)
-	(wire
-		(pts
 			(xy 269.24 162.56) (xy 264.16 162.56)
 		)
 		(stroke
@@ -3135,16 +3160,6 @@
 			(type default)
 		)
 		(uuid "9bafde4f-ea80-5a24-a019-40276d93627e")
-	)
-	(wire
-		(pts
-			(xy 49.53 93.98) (xy 44.45 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9bc2a71c-5f56-5731-9234-e9a16b5a57b5")
 	)
 	(wire
 		(pts
@@ -3486,15 +3501,9 @@
 		)
 		(uuid "d809f329-92bf-54c3-a645-97a3c9594f74")
 	)
-	(wire
-		(pts
-			(xy 325.12 142.24) (xy 330.2 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d8539d6d-b7ff-5d47-9fc4-d0b0797da4ee")
+	(no_connect
+		(at 325.12 142.24)
+		(uuid "c0c29947-7f36-459e-b52a-0f2cca3ac5de")
 	)
 	(wire
 		(pts
@@ -3648,13 +3657,14 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 99.06) (xy 57.15 99.06)
+			(xy 71.12 99.06)
+			(xy 66.04 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f7810d56-7c3a-56bd-9ae7-33aa7e9d980f")
+		(uuid "fce899a4-70dc-4679-a7bb-10e4c2aaeca0")
 	)
 	(wire
 		(pts
@@ -3706,7 +3716,7 @@
 		)
 		(uuid "fd02befc-9856-5616-ac9f-42fcbdb275de")
 	)
-	(global_label "PE15"
+	(global_label "PB13"
 		(shape bidirectional)
 		(at 132.08 154.94 0)
 		(effects
@@ -3728,7 +3738,7 @@
 			)
 		)
 	)
-	(global_label "PC6"
+	(global_label "PA10"
 		(shape bidirectional)
 		(at 330.2 116.84 0)
 		(effects
@@ -3772,7 +3782,7 @@
 			)
 		)
 	)
-	(global_label "PC8"
+	(global_label "PA12"
 		(shape bidirectional)
 		(at 330.2 127 0)
 		(effects
@@ -3794,7 +3804,7 @@
 			)
 		)
 	)
-	(global_label "PD15"
+	(global_label "PA9"
 		(shape bidirectional)
 		(at 330.2 111.76 0)
 		(effects
@@ -3816,7 +3826,7 @@
 			)
 		)
 	)
-	(global_label "PB5"
+	(global_label "PB9"
 		(shape bidirectional)
 		(at 264.16 45.72 180)
 		(effects
@@ -3838,7 +3848,7 @@
 			)
 		)
 	)
-	(global_label "PA14"
+	(global_label "PC11"
 		(shape bidirectional)
 		(at 264.16 132.08 180)
 		(effects
@@ -3860,7 +3870,7 @@
 			)
 		)
 	)
-	(global_label "PB10"
+	(global_label "PB14"
 		(shape bidirectional)
 		(at 132.08 160.02 0)
 		(effects
@@ -3882,7 +3892,7 @@
 			)
 		)
 	)
-	(global_label "PB8"
+	(global_label "PE2"
 		(shape bidirectional)
 		(at 66.04 154.94 180)
 		(effects
@@ -3926,7 +3936,7 @@
 			)
 		)
 	)
-	(global_label "PA8"
+	(global_label "PH3"
 		(shape bidirectional)
 		(at 330.2 137.16 0)
 		(effects
@@ -3948,29 +3958,7 @@
 			)
 		)
 	)
-	(global_label "PH1"
-		(shape bidirectional)
-		(at 351.79 106.68 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "1c138827-b213-5960-a70e-d26f6d2c9886")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 351.79 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PC3"
+	(global_label "PH4"
 		(shape bidirectional)
 		(at 66.04 73.66 180)
 		(effects
@@ -3992,7 +3980,7 @@
 			)
 		)
 	)
-	(global_label "PA12"
+	(global_label "PA15"
 		(shape bidirectional)
 		(at 264.16 142.24 180)
 		(effects
@@ -4036,7 +4024,7 @@
 			)
 		)
 	)
-	(global_label "PA11"
+	(global_label "PC10"
 		(shape bidirectional)
 		(at 264.16 137.16 180)
 		(effects
@@ -4058,7 +4046,7 @@
 			)
 		)
 	)
-	(global_label "PE12"
+	(global_label "PE15"
 		(shape bidirectional)
 		(at 132.08 139.7 0)
 		(effects
@@ -4080,7 +4068,7 @@
 			)
 		)
 	)
-	(global_label "PC2"
+	(global_label "PC3"
 		(shape bidirectional)
 		(at 66.04 78.74 180)
 		(effects
@@ -4102,7 +4090,7 @@
 			)
 		)
 	)
-	(global_label "PE7"
+	(global_label "PE9"
 		(shape bidirectional)
 		(at 132.08 109.22 0)
 		(effects
@@ -4124,7 +4112,7 @@
 			)
 		)
 	)
-	(global_label "PE14"
+	(global_label "PB12"
 		(shape bidirectional)
 		(at 132.08 149.86 0)
 		(effects
@@ -4146,7 +4134,7 @@
 			)
 		)
 	)
-	(global_label "NRST"
+	(global_label "PA2"
 		(shape bidirectional)
 		(at 66.04 48.26 180)
 		(effects
@@ -4168,7 +4156,7 @@
 			)
 		)
 	)
-	(global_label "PE11"
+	(global_label "PE13"
 		(shape bidirectional)
 		(at 132.08 129.54 0)
 		(effects
@@ -4190,7 +4178,7 @@
 			)
 		)
 	)
-	(global_label "PC9"
+	(global_label "PA13"
 		(shape bidirectional)
 		(at 330.2 132.08 0)
 		(effects
@@ -4212,9 +4200,9 @@
 			)
 		)
 	)
-	(global_label "PC14_EDGE"
+	(global_label "NRST"
 		(shape bidirectional)
-		(at 71.12 99.06 180)
+		(at 66.04 99.06 180)
 		(effects
 			(font
 				(size 1 1)
@@ -4223,7 +4211,7 @@
 		)
 		(uuid "46c4c4d6-e51d-5ff1-b164-8bd53ef1a27a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 71.12 99.06 0)
+			(at 66.04 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4234,7 +4222,7 @@
 			)
 		)
 	)
-	(global_label "PE9"
+	(global_label "PE11"
 		(shape bidirectional)
 		(at 132.08 119.38 0)
 		(effects
@@ -4256,7 +4244,7 @@
 			)
 		)
 	)
-	(global_label "PB15"
+	(global_label "PD12"
 		(shape bidirectional)
 		(at 330.2 66.04 0)
 		(effects
@@ -4278,7 +4266,7 @@
 			)
 		)
 	)
-	(global_label "PD13"
+	(global_label "PC8"
 		(shape bidirectional)
 		(at 330.2 96.52 0)
 		(effects
@@ -4300,7 +4288,7 @@
 			)
 		)
 	)
-	(global_label "PE3"
+	(global_label "PC13"
 		(shape bidirectional)
 		(at 66.04 124.46 180)
 		(effects
@@ -4322,7 +4310,7 @@
 			)
 		)
 	)
-	(global_label "PD4"
+	(global_label "PB3"
 		(shape bidirectional)
 		(at 264.16 81.28 180)
 		(effects
@@ -4344,7 +4332,7 @@
 			)
 		)
 	)
-	(global_label "PE10"
+	(global_label "PE12"
 		(shape bidirectional)
 		(at 132.08 124.46 0)
 		(effects
@@ -4366,7 +4354,7 @@
 			)
 		)
 	)
-	(global_label "PD12"
+	(global_label "PC7"
 		(shape bidirectional)
 		(at 330.2 91.44 0)
 		(effects
@@ -4432,7 +4420,7 @@
 			)
 		)
 	)
-	(global_label "PE5"
+	(global_label "PC15_EDGE"
 		(shape bidirectional)
 		(at 66.04 114.3 180)
 		(effects
@@ -4454,9 +4442,9 @@
 			)
 		)
 	)
-	(global_label "PH1_EDGE"
+	(global_label "PA8"
 		(shape bidirectional)
-		(at 325.12 106.68 0)
+		(at 330.2 106.68 0)
 		(effects
 			(font
 				(size 1 1)
@@ -4465,7 +4453,7 @@
 		)
 		(uuid "58210e20-8443-5fde-9485-dee5794c675d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 325.12 106.68 0)
+			(at 330.2 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4476,7 +4464,7 @@
 			)
 		)
 	)
-	(global_label "PB9"
+	(global_label "PE3"
 		(shape bidirectional)
 		(at 66.04 149.86 180)
 		(effects
@@ -4520,7 +4508,7 @@
 			)
 		)
 	)
-	(global_label "PD9"
+	(global_label "PD14"
 		(shape bidirectional)
 		(at 330.2 76.2 0)
 		(effects
@@ -4542,7 +4530,7 @@
 			)
 		)
 	)
-	(global_label "PE13"
+	(global_label "PB10"
 		(shape bidirectional)
 		(at 132.08 144.78 0)
 		(effects
@@ -4586,7 +4574,7 @@
 			)
 		)
 	)
-	(global_label "VREF_MCU"
+	(global_label "PA4"
 		(shape bidirectional)
 		(at 132.08 53.34 0)
 		(effects
@@ -4608,7 +4596,7 @@
 			)
 		)
 	)
-	(global_label "PB14"
+	(global_label "PD11"
 		(shape bidirectional)
 		(at 330.2 60.96 0)
 		(effects
@@ -4652,7 +4640,7 @@
 			)
 		)
 	)
-	(global_label "PA1"
+	(global_label "PH5"
 		(shape bidirectional)
 		(at 66.04 63.5 180)
 		(effects
@@ -4674,7 +4662,7 @@
 			)
 		)
 	)
-	(global_label "PC4"
+	(global_label "PB0"
 		(shape bidirectional)
 		(at 132.08 83.82 0)
 		(effects
@@ -4696,7 +4684,7 @@
 			)
 		)
 	)
-	(global_label "PC0"
+	(global_label "PC1"
 		(shape bidirectional)
 		(at 66.04 88.9 180)
 		(effects
@@ -4740,7 +4728,7 @@
 			)
 		)
 	)
-	(global_label "PA7"
+	(global_label "PC5"
 		(shape bidirectional)
 		(at 132.08 78.74 0)
 		(effects
@@ -4762,7 +4750,7 @@
 			)
 		)
 	)
-	(global_label "PB7"
+	(global_label "PE1"
 		(shape bidirectional)
 		(at 66.04 160.02 180)
 		(effects
@@ -4806,7 +4794,7 @@
 			)
 		)
 	)
-	(global_label "PA13"
+	(global_label "PA14"
 		(shape bidirectional)
 		(at 264.16 147.32 180)
 		(effects
@@ -4828,7 +4816,7 @@
 			)
 		)
 	)
-	(global_label "PH5"
+	(global_label "PD9"
 		(shape bidirectional)
 		(at 330.2 50.8 0)
 		(effects
@@ -4850,9 +4838,9 @@
 			)
 		)
 	)
-	(global_label "PC15_EDGE"
+	(global_label "PC0"
 		(shape bidirectional)
-		(at 71.12 93.98 180)
+		(at 66.04 93.98 180)
 		(effects
 			(font
 				(size 1 1)
@@ -4861,7 +4849,7 @@
 		)
 		(uuid "7231a4de-2564-5488-9e2b-5af5b70c9773")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 71.12 93.98 0)
+			(at 66.04 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4894,7 +4882,7 @@
 			)
 		)
 	)
-	(global_label "PC11"
+	(global_label "PD1"
 		(shape bidirectional)
 		(at 264.16 116.84 180)
 		(effects
@@ -4916,7 +4904,7 @@
 			)
 		)
 	)
-	(global_label "PE4"
+	(global_label "PC14_EDGE"
 		(shape bidirectional)
 		(at 66.04 119.38 180)
 		(effects
@@ -4938,7 +4926,7 @@
 			)
 		)
 	)
-	(global_label "PA2"
+	(global_label "PA0"
 		(shape bidirectional)
 		(at 66.04 58.42 180)
 		(effects
@@ -4950,28 +4938,6 @@
 		(uuid "7d07ada8-a10d-52bf-916a-92a9dc979b6a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 66.04 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PA9"
-		(shape bidirectional)
-		(at 330.2 142.24 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "7d934bfe-778a-5a57-af8e-8590387e663a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 330.2 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5004,7 +4970,7 @@
 			)
 		)
 	)
-	(global_label "PD2"
+	(global_label "PD6"
 		(shape bidirectional)
 		(at 264.16 91.44 180)
 		(effects
@@ -5048,7 +5014,7 @@
 			)
 		)
 	)
-	(global_label "PB6"
+	(global_label "PE0"
 		(shape bidirectional)
 		(at 66.04 165.1 180)
 		(effects
@@ -5070,7 +5036,7 @@
 			)
 		)
 	)
-	(global_label "PC12"
+	(global_label "PD2"
 		(shape bidirectional)
 		(at 264.16 111.76 180)
 		(effects
@@ -5092,7 +5058,7 @@
 			)
 		)
 	)
-	(global_label "PA6"
+	(global_label "PC4"
 		(shape bidirectional)
 		(at 132.08 73.66 0)
 		(effects
@@ -5114,7 +5080,7 @@
 			)
 		)
 	)
-	(global_label "PE1"
+	(global_label "PE5"
 		(shape bidirectional)
 		(at 66.04 139.7 180)
 		(effects
@@ -5158,7 +5124,7 @@
 			)
 		)
 	)
-	(global_label "PA15"
+	(global_label "PC12"
 		(shape bidirectional)
 		(at 264.16 127 180)
 		(effects
@@ -5180,7 +5146,7 @@
 			)
 		)
 	)
-	(global_label "PB3"
+	(global_label "PB7"
 		(shape bidirectional)
 		(at 264.16 60.96 180)
 		(effects
@@ -5202,29 +5168,7 @@
 			)
 		)
 	)
-	(global_label "PA10"
-		(shape bidirectional)
-		(at 330.2 147.32 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "91d4dc0f-51f2-5b04-a109-3e25d13282cc")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 330.2 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PE2"
+	(global_label "PH15"
 		(shape bidirectional)
 		(at 66.04 129.54 180)
 		(effects
@@ -5246,7 +5190,7 @@
 			)
 		)
 	)
-	(global_label "PC13"
+	(global_label "PH1_EDGE"
 		(shape bidirectional)
 		(at 66.04 104.14 180)
 		(effects
@@ -5290,7 +5234,7 @@
 			)
 		)
 	)
-	(global_label "PE0"
+	(global_label "PE4"
 		(shape bidirectional)
 		(at 66.04 144.78 180)
 		(effects
@@ -5312,7 +5256,7 @@
 			)
 		)
 	)
-	(global_label "PH4"
+	(global_label "PB8"
 		(shape bidirectional)
 		(at 264.16 50.8 180)
 		(effects
@@ -5334,7 +5278,7 @@
 			)
 		)
 	)
-	(global_label "PD5"
+	(global_label "PB4"
 		(shape bidirectional)
 		(at 264.16 76.2 180)
 		(effects
@@ -5356,7 +5300,7 @@
 			)
 		)
 	)
-	(global_label "PD14"
+	(global_label "PC9"
 		(shape bidirectional)
 		(at 330.2 101.6 0)
 		(effects
@@ -5400,7 +5344,7 @@
 			)
 		)
 	)
-	(global_label "PD8"
+	(global_label "PD13"
 		(shape bidirectional)
 		(at 330.2 71.12 0)
 		(effects
@@ -5422,7 +5366,7 @@
 			)
 		)
 	)
-	(global_label "PD0"
+	(global_label "PD4"
 		(shape bidirectional)
 		(at 264.16 101.6 180)
 		(effects
@@ -5444,7 +5388,7 @@
 			)
 		)
 	)
-	(global_label "PA0"
+	(global_label "VREF_MCU"
 		(shape bidirectional)
 		(at 66.04 68.58 180)
 		(effects
@@ -5466,29 +5410,7 @@
 			)
 		)
 	)
-	(global_label "PC15"
-		(shape bidirectional)
-		(at 44.45 93.98 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "b33cb696-77e7-56f5-a013-921787909c9a")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 44.45 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PE6"
+	(global_label "PH0_EDGE"
 		(shape bidirectional)
 		(at 66.04 109.22 180)
 		(effects
@@ -5510,7 +5432,7 @@
 			)
 		)
 	)
-	(global_label "PH15"
+	(global_label "PE6"
 		(shape bidirectional)
 		(at 66.04 134.62 180)
 		(effects
@@ -5576,7 +5498,7 @@
 			)
 		)
 	)
-	(global_label "PB1"
+	(global_label "PE7"
 		(shape bidirectional)
 		(at 132.08 99.06 0)
 		(effects
@@ -5598,7 +5520,7 @@
 			)
 		)
 	)
-	(global_label "PC1"
+	(global_label "PC2"
 		(shape bidirectional)
 		(at 66.04 83.82 180)
 		(effects
@@ -5620,7 +5542,7 @@
 			)
 		)
 	)
-	(global_label "PB4"
+	(global_label "PH2"
 		(shape bidirectional)
 		(at 264.16 55.88 180)
 		(effects
@@ -5642,7 +5564,7 @@
 			)
 		)
 	)
-	(global_label "PD7"
+	(global_label "PB6"
 		(shape bidirectional)
 		(at 264.16 66.04 180)
 		(effects
@@ -5664,7 +5586,7 @@
 			)
 		)
 	)
-	(global_label "PC5"
+	(global_label "PB1"
 		(shape bidirectional)
 		(at 132.08 88.9 0)
 		(effects
@@ -5686,7 +5608,7 @@
 			)
 		)
 	)
-	(global_label "PB0"
+	(global_label "PB2"
 		(shape bidirectional)
 		(at 132.08 93.98 0)
 		(effects
@@ -5708,7 +5630,7 @@
 			)
 		)
 	)
-	(global_label "PD6"
+	(global_label "PB5"
 		(shape bidirectional)
 		(at 264.16 71.12 180)
 		(effects
@@ -5730,7 +5652,7 @@
 			)
 		)
 	)
-	(global_label "PH3"
+	(global_label "PE14"
 		(shape bidirectional)
 		(at 132.08 134.62 0)
 		(effects
@@ -5752,7 +5674,7 @@
 			)
 		)
 	)
-	(global_label "PD11"
+	(global_label "PC6"
 		(shape bidirectional)
 		(at 330.2 86.36 0)
 		(effects
@@ -5818,7 +5740,7 @@
 			)
 		)
 	)
-	(global_label "PD10"
+	(global_label "PD15"
 		(shape bidirectional)
 		(at 330.2 81.28 0)
 		(effects
@@ -5840,7 +5762,7 @@
 			)
 		)
 	)
-	(global_label "PB2"
+	(global_label "PE8"
 		(shape bidirectional)
 		(at 132.08 104.14 0)
 		(effects
@@ -5862,7 +5784,7 @@
 			)
 		)
 	)
-	(global_label "PA3"
+	(global_label "PA5"
 		(shape bidirectional)
 		(at 132.08 58.42 0)
 		(effects
@@ -5906,7 +5828,7 @@
 			)
 		)
 	)
-	(global_label "PB12"
+	(global_label "PD8"
 		(shape bidirectional)
 		(at 330.2 45.72 0)
 		(effects
@@ -5928,7 +5850,7 @@
 			)
 		)
 	)
-	(global_label "PA5"
+	(global_label "PA7"
 		(shape bidirectional)
 		(at 132.08 68.58 0)
 		(effects
@@ -5972,7 +5894,7 @@
 			)
 		)
 	)
-	(global_label "PH2"
+	(global_label "PA3"
 		(shape bidirectional)
 		(at 132.08 48.26 0)
 		(effects
@@ -5994,7 +5916,7 @@
 			)
 		)
 	)
-	(global_label "PA4"
+	(global_label "PA6"
 		(shape bidirectional)
 		(at 132.08 63.5 0)
 		(effects
@@ -6016,7 +5938,7 @@
 			)
 		)
 	)
-	(global_label "PE8"
+	(global_label "PE10"
 		(shape bidirectional)
 		(at 132.08 114.3 0)
 		(effects
@@ -6038,29 +5960,7 @@
 			)
 		)
 	)
-	(global_label "PH0"
-		(shape bidirectional)
-		(at 242.57 106.68 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "e6f0ae38-b1cf-5259-8fc7-b34ad6b7eedd")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 242.57 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PB13"
+	(global_label "PD10"
 		(shape bidirectional)
 		(at 330.2 55.88 0)
 		(effects
@@ -6104,31 +6004,9 @@
 			)
 		)
 	)
-	(global_label "PC14"
+	(global_label "PD3"
 		(shape bidirectional)
-		(at 44.45 99.06 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "f21749a6-6f67-5763-b2d3-ef9e37796628")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 44.45 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PH0_EDGE"
-		(shape bidirectional)
-		(at 269.24 106.68 180)
+		(at 264.16 106.68 180)
 		(effects
 			(font
 				(size 1 1)
@@ -6137,7 +6015,7 @@
 		)
 		(uuid "f34dced2-013f-5023-aa47-067eb9dc6e77")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 269.24 106.68 0)
+			(at 264.16 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6148,7 +6026,7 @@
 			)
 		)
 	)
-	(global_label "PD1"
+	(global_label "PD5"
 		(shape bidirectional)
 		(at 264.16 96.52 180)
 		(effects
@@ -6170,7 +6048,7 @@
 			)
 		)
 	)
-	(global_label "PC10"
+	(global_label "PD0"
 		(shape bidirectional)
 		(at 264.16 121.92 180)
 		(effects
@@ -6192,7 +6070,7 @@
 			)
 		)
 	)
-	(global_label "PC7"
+	(global_label "PA11"
 		(shape bidirectional)
 		(at 330.2 121.92 0)
 		(effects
@@ -6214,7 +6092,7 @@
 			)
 		)
 	)
-	(global_label "PD3"
+	(global_label "PD7"
 		(shape bidirectional)
 		(at 264.16 86.36 180)
 		(effects
@@ -6271,7 +6149,7 @@
 	)
 	(symbol
 		(lib_id "DevBoard:Device__R")
-		(at 53.34 99.06 90)
+		(at 251.46 248.92 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6281,7 +6159,7 @@
 		(dnp yes)
 		(uuid "1af66c60-b6a8-5d68-b9d8-afa0e9f248e7")
 		(property "Reference" "R47"
-			(at 53.34 94.044 90)
+			(at 251.46 243.904 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6291,7 +6169,7 @@
 			)
 		)
 		(property "Value" "0 / DNP"
-			(at 53.34 96.344 90)
+			(at 251.46 246.204 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6301,7 +6179,7 @@
 			)
 		)
 		(property "Footprint" "DevBoard:Resistor_SMD__R_0603_1608Metric"
-			(at 0 0 0)
+			(at 198.12 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6312,7 +6190,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 198.12 149.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6323,7 +6201,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 53.34 99.06 0)
+			(at 251.46 248.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6347,9 +6225,75 @@
 			)
 		)
 	)
+	(wire
+		(pts
+			(xy 247.65 248.92)
+			(xy 231.14 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc92ccd4-6022-47fb-a057-bd9b184a3e51")
+	)
+	(global_label "PC14"
+		(shape bidirectional)
+		(at 231.14 248.92 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "d35a18f4-fe06-421d-adf6-f1b671f818d9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 255.27 248.92)
+			(xy 271.78 248.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "164a3d11-6cf1-498d-85ef-8b2eeb6a0a52")
+	)
+	(global_label "PC14_EDGE"
+		(shape bidirectional)
+		(at 271.78 248.92 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "40c40910-ceef-43a5-b0b9-2b34076f23f1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 271.78 248.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(symbol
 		(lib_id "DevBoard:Device__R")
-		(at 342.9 106.68 90)
+		(at 251.46 238.76 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6359,7 +6303,7 @@
 		(dnp yes)
 		(uuid "3a9b40b1-2db2-5dca-9af5-712ab07546cd")
 		(property "Reference" "R46"
-			(at 342.9 101.664 90)
+			(at 251.46 233.744 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6369,7 +6313,7 @@
 			)
 		)
 		(property "Value" "0 / DNP"
-			(at 342.9 103.964 90)
+			(at 251.46 236.044 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6379,7 +6323,7 @@
 			)
 		)
 		(property "Footprint" "DevBoard:Resistor_SMD__R_0603_1608Metric"
-			(at 0 0 0)
+			(at -91.44 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6390,7 +6334,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at -91.44 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6401,7 +6345,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 342.9 106.68 0)
+			(at 251.46 238.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6421,6 +6365,72 @@
 				(path "/85c41429-7e40-520e-a425-d86b78022329/d26173da-a26d-50f4-8596-ef1da0dd0c82"
 					(reference "R46")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 247.65 238.76)
+			(xy 231.14 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c6fab99-3788-4c97-9795-38e66599a958")
+	)
+	(global_label "PH1_EDGE"
+		(shape bidirectional)
+		(at 231.14 238.76 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "cd8331c7-d8d8-465d-9f52-070919f5d3c6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 255.27 238.76)
+			(xy 271.78 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1de9420a-0cfe-42ad-9974-ac82e4f7167b")
+	)
+	(global_label "PH1"
+		(shape bidirectional)
+		(at 271.78 238.76 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "9c45d81d-e8cb-4c51-b171-7994ad4db11d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 271.78 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -7104,7 +7114,7 @@
 	)
 	(symbol
 		(lib_id "DevBoard:Device__R")
-		(at 251.46 106.68 90)
+		(at 251.46 228.6 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7114,7 +7124,7 @@
 		(dnp yes)
 		(uuid "a291be81-28c2-5393-a841-94a02fcd8755")
 		(property "Reference" "R45"
-			(at 251.46 101.664 90)
+			(at 251.46 223.584 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7124,7 +7134,7 @@
 			)
 		)
 		(property "Value" "0 / DNP"
-			(at 251.46 103.964 90)
+			(at 251.46 225.884 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7134,7 +7144,7 @@
 			)
 		)
 		(property "Footprint" "DevBoard:Resistor_SMD__R_0603_1608Metric"
-			(at 0 0 0)
+			(at 0 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7145,7 +7155,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7156,7 +7166,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 251.46 106.68 0)
+			(at 251.46 228.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7176,6 +7186,72 @@
 				(path "/85c41429-7e40-520e-a425-d86b78022329/d26173da-a26d-50f4-8596-ef1da0dd0c82"
 					(reference "R45")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 247.65 228.6)
+			(xy 231.14 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "776e5f93-0435-4b9c-8c3f-b9a98343c72c")
+	)
+	(global_label "PH0"
+		(shape bidirectional)
+		(at 231.14 228.6 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "b2d68d22-6faa-48cd-bada-bf5ab4f45203")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 255.27 228.6)
+			(xy 271.78 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f380bbec-3ad7-4894-b053-424b406a61bc")
+	)
+	(global_label "PH0_EDGE"
+		(shape bidirectional)
+		(at 271.78 228.6 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "d7da51ab-a00e-4891-88bd-59d549057c53")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 271.78 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -7858,7 +7934,7 @@
 	)
 	(symbol
 		(lib_id "DevBoard:Device__R")
-		(at 53.34 93.98 90)
+		(at 251.46 259.08 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7868,7 +7944,7 @@
 		(dnp yes)
 		(uuid "d0229417-a93a-5a6d-ada1-f393cbf7dab7")
 		(property "Reference" "R48"
-			(at 53.34 88.964 90)
+			(at 251.46 254.064 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7878,7 +7954,7 @@
 			)
 		)
 		(property "Value" "0 / DNP"
-			(at 53.34 91.264 90)
+			(at 251.46 256.364 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7888,7 +7964,7 @@
 			)
 		)
 		(property "Footprint" "DevBoard:Resistor_SMD__R_0603_1608Metric"
-			(at 0 0 0)
+			(at 198.12 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7899,7 +7975,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 198.12 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7910,7 +7986,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 53.34 93.98 0)
+			(at 251.46 259.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7930,6 +8006,72 @@
 				(path "/85c41429-7e40-520e-a425-d86b78022329/d26173da-a26d-50f4-8596-ef1da0dd0c82"
 					(reference "R48")
 					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 247.65 259.08)
+			(xy 231.14 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f8b4fd2-fe86-4202-be9c-7a1729e4c312")
+	)
+	(global_label "PC15"
+		(shape bidirectional)
+		(at 231.14 259.08 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "f6fe6b3a-6de2-4a2e-98e8-7fef7bc51af5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 231.14 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 255.27 259.08)
+			(xy 271.78 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f5e7a4c-bc6b-4f83-b422-4a6717b169b9")
+	)
+	(global_label "PC15_EDGE"
+		(shape bidirectional)
+		(at 271.78 259.08 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "475f85bf-c2f7-4f88-8992-a23c36625bd7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 271.78 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)

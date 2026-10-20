@@ -19,6 +19,10 @@
   ],
   "schematic_pages": 7,
   "stage": "unrouted placement template",
+  "track_items": 0,
+  "zones": 0,
+  "numbered_pads_checked": 474,
+  "retired_references": {},
   "remaining_erc": [],
   "remaining_drc": [
     {
@@ -494,15 +498,6 @@
       ]
     }
   },
-  "passed_checks_shared_total": 1780,
-  "failed_checks_shared": [
-    "CoralC5-Core J2.A6 PCB net",
-    "CoralC5-Core J2.B6 PCB net",
-    "CoralC5-Core U2.1 PCB net",
-    "CoralC5-Core U3.3 PCB net",
-    "CoralC5-Core ERC clean",
-    "CoralC5-Core schematic parity clean",
-    "Core buck feedback",
-    "USB A6"
-  ]
+  "passed_checks_shared_total": 2065,
+  "failed_checks_shared": []
 }

@@ -209,7 +209,7 @@
 				(pin bidirectional line
 					(at -27.94 55.88 0)
 					(length 5.08)
-					(name "A2 / NRST"
+					(name "A2 / PA2"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -227,7 +227,7 @@
 				(pin bidirectional line
 					(at -27.94 50.8 0)
 					(length 5.08)
-					(name "A3 / VBAT"
+					(name "A3 / PA1"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -245,7 +245,7 @@
 				(pin bidirectional line
 					(at -27.94 45.72 0)
 					(length 5.08)
-					(name "A4 / PA2"
+					(name "A4 / PA0"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -263,7 +263,7 @@
 				(pin bidirectional line
 					(at -27.94 40.64 0)
 					(length 5.08)
-					(name "A5 / PA1"
+					(name "A5 / PH5"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -281,7 +281,7 @@
 				(pin bidirectional line
 					(at -27.94 35.56 0)
 					(length 5.08)
-					(name "A6 / PA0"
+					(name "A6 / VREF_MCU"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -299,7 +299,7 @@
 				(pin bidirectional line
 					(at -27.94 30.48 0)
 					(length 5.08)
-					(name "A7 / PC3"
+					(name "A7 / PH4"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -317,7 +317,7 @@
 				(pin bidirectional line
 					(at -27.94 25.4 0)
 					(length 5.08)
-					(name "A8 / PC2"
+					(name "A8 / PC3"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -335,7 +335,7 @@
 				(pin bidirectional line
 					(at -27.94 20.32 0)
 					(length 5.08)
-					(name "A9 / PC1"
+					(name "A9 / PC2"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -353,7 +353,7 @@
 				(pin bidirectional line
 					(at -27.94 15.24 0)
 					(length 5.08)
-					(name "A10 / PC0"
+					(name "A10 / PC1"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -371,7 +371,7 @@
 				(pin bidirectional line
 					(at -27.94 10.16 0)
 					(length 5.08)
-					(name "A11 / PC15"
+					(name "A11 / PC0"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -389,7 +389,7 @@
 				(pin bidirectional line
 					(at -27.94 5.08 0)
 					(length 5.08)
-					(name "A12 / PC14"
+					(name "A12 / NRST"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -407,7 +407,7 @@
 				(pin bidirectional line
 					(at -27.94 0.0 0)
 					(length 5.08)
-					(name "A13 / PC13"
+					(name "A13 / PH1_EDGE"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -425,7 +425,7 @@
 				(pin bidirectional line
 					(at -27.94 -5.08 0)
 					(length 5.08)
-					(name "A14 / PE6"
+					(name "A14 / PH0_EDGE"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -443,7 +443,7 @@
 				(pin bidirectional line
 					(at -27.94 -10.16 0)
 					(length 5.08)
-					(name "A15 / PE5"
+					(name "A15 / PC15_EDGE"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -461,7 +461,7 @@
 				(pin bidirectional line
 					(at -27.94 -15.24 0)
 					(length 5.08)
-					(name "A16 / PE4"
+					(name "A16 / PC14_EDGE"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -479,7 +479,7 @@
 				(pin bidirectional line
 					(at -27.94 -20.32 0)
 					(length 5.08)
-					(name "A17 / PE3"
+					(name "A17 / PC13"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -497,7 +497,7 @@
 				(pin bidirectional line
 					(at -27.94 -25.4 0)
 					(length 5.08)
-					(name "A18 / PE2"
+					(name "A18 / PH15"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -515,7 +515,7 @@
 				(pin bidirectional line
 					(at -27.94 -30.48 0)
 					(length 5.08)
-					(name "A19 / PH15"
+					(name "A19 / PE6"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -533,7 +533,7 @@
 				(pin bidirectional line
 					(at -27.94 -35.56 0)
 					(length 5.08)
-					(name "A20 / PE1"
+					(name "A20 / PE5"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -551,7 +551,7 @@
 				(pin bidirectional line
 					(at -27.94 -40.64 0)
 					(length 5.08)
-					(name "A21 / PE0"
+					(name "A21 / PE4"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -569,7 +569,7 @@
 				(pin bidirectional line
 					(at -27.94 -45.72 0)
 					(length 5.08)
-					(name "A22 / PB9"
+					(name "A22 / PE3"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -587,7 +587,7 @@
 				(pin bidirectional line
 					(at -27.94 -50.8 0)
 					(length 5.08)
-					(name "A23 / PB8"
+					(name "A23 / PE2"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -605,7 +605,7 @@
 				(pin bidirectional line
 					(at -27.94 -55.88 0)
 					(length 5.08)
-					(name "A24 / PB7"
+					(name "A24 / PE1"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -623,7 +623,7 @@
 				(pin bidirectional line
 					(at -27.94 -60.96 0)
 					(length 5.08)
-					(name "A25 / PB6"
+					(name "A25 / PE0"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -659,7 +659,7 @@
 				(pin bidirectional line
 					(at 27.94 55.88 180)
 					(length 5.08)
-					(name "B2 / PH2"
+					(name "B2 / PA3"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -677,7 +677,7 @@
 				(pin bidirectional line
 					(at 27.94 50.8 180)
 					(length 5.08)
-					(name "B3 / VA"
+					(name "B3 / PA4"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -695,7 +695,7 @@
 				(pin bidirectional line
 					(at 27.94 45.72 180)
 					(length 5.08)
-					(name "B4 / PA3"
+					(name "B4 / PA5"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -713,7 +713,7 @@
 				(pin bidirectional line
 					(at 27.94 40.64 180)
 					(length 5.08)
-					(name "B5 / PA4"
+					(name "B5 / PA6"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -731,7 +731,7 @@
 				(pin bidirectional line
 					(at 27.94 35.56 180)
 					(length 5.08)
-					(name "B6 / PA5"
+					(name "B6 / PA7"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -749,7 +749,7 @@
 				(pin bidirectional line
 					(at 27.94 30.48 180)
 					(length 5.08)
-					(name "B7 / PA6"
+					(name "B7 / PC4"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -767,7 +767,7 @@
 				(pin bidirectional line
 					(at 27.94 25.4 180)
 					(length 5.08)
-					(name "B8 / PA7"
+					(name "B8 / PC5"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -785,7 +785,7 @@
 				(pin bidirectional line
 					(at 27.94 20.32 180)
 					(length 5.08)
-					(name "B9 / PC4"
+					(name "B9 / PB0"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -803,7 +803,7 @@
 				(pin bidirectional line
 					(at 27.94 15.24 180)
 					(length 5.08)
-					(name "B10 / PC5"
+					(name "B10 / PB1"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -821,7 +821,7 @@
 				(pin bidirectional line
 					(at 27.94 10.16 180)
 					(length 5.08)
-					(name "B11 / PB0"
+					(name "B11 / PB2"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -839,7 +839,7 @@
 				(pin bidirectional line
 					(at 27.94 5.08 180)
 					(length 5.08)
-					(name "B12 / PB1"
+					(name "B12 / PE7"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -857,7 +857,7 @@
 				(pin bidirectional line
 					(at 27.94 0.0 180)
 					(length 5.08)
-					(name "B13 / PB2"
+					(name "B13 / PE8"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -875,7 +875,7 @@
 				(pin bidirectional line
 					(at 27.94 -5.08 180)
 					(length 5.08)
-					(name "B14 / PE7"
+					(name "B14 / PE9"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -893,7 +893,7 @@
 				(pin bidirectional line
 					(at 27.94 -10.16 180)
 					(length 5.08)
-					(name "B15 / PE8"
+					(name "B15 / PE10"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -911,7 +911,7 @@
 				(pin bidirectional line
 					(at 27.94 -15.24 180)
 					(length 5.08)
-					(name "B16 / PE9"
+					(name "B16 / PE11"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -929,7 +929,7 @@
 				(pin bidirectional line
 					(at 27.94 -20.32 180)
 					(length 5.08)
-					(name "B17 / PE10"
+					(name "B17 / PE12"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -947,7 +947,7 @@
 				(pin bidirectional line
 					(at 27.94 -25.4 180)
 					(length 5.08)
-					(name "B18 / PE11"
+					(name "B18 / PE13"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -965,7 +965,7 @@
 				(pin bidirectional line
 					(at 27.94 -30.48 180)
 					(length 5.08)
-					(name "B19 / PH3"
+					(name "B19 / PE14"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -983,7 +983,7 @@
 				(pin bidirectional line
 					(at 27.94 -35.56 180)
 					(length 5.08)
-					(name "B20 / PE12"
+					(name "B20 / PE15"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1001,7 +1001,7 @@
 				(pin bidirectional line
 					(at 27.94 -40.64 180)
 					(length 5.08)
-					(name "B21 / PE13"
+					(name "B21 / PB10"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1019,7 +1019,7 @@
 				(pin bidirectional line
 					(at 27.94 -45.72 180)
 					(length 5.08)
-					(name "B22 / PE14"
+					(name "B22 / PB12"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1037,7 +1037,7 @@
 				(pin bidirectional line
 					(at 27.94 -50.8 180)
 					(length 5.08)
-					(name "B23 / PE15"
+					(name "B23 / PB13"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1055,7 +1055,7 @@
 				(pin bidirectional line
 					(at 27.94 -55.88 180)
 					(length 5.08)
-					(name "B24 / PB10"
+					(name "B24 / PB14"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1073,7 +1073,7 @@
 				(pin bidirectional line
 					(at 27.94 -60.96 180)
 					(length 5.08)
-					(name "B25 / PB11"
+					(name "B25 / PB15"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1104,7 +1104,7 @@
 				(pin bidirectional line
 					(at -27.94 58.42 0)
 					(length 5.08)
-					(name "A26 / PB5"
+					(name "A26 / PB9"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1122,7 +1122,7 @@
 				(pin bidirectional line
 					(at -27.94 53.34 0)
 					(length 5.08)
-					(name "A27 / PH4"
+					(name "A27 / PB8"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1140,7 +1140,7 @@
 				(pin bidirectional line
 					(at -27.94 48.26 0)
 					(length 5.08)
-					(name "A28 / PB4"
+					(name "A28 / PH2"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1158,7 +1158,7 @@
 				(pin bidirectional line
 					(at -27.94 43.18 0)
 					(length 5.08)
-					(name "A29 / PB3"
+					(name "A29 / PB7"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1176,7 +1176,7 @@
 				(pin bidirectional line
 					(at -27.94 38.1 0)
 					(length 5.08)
-					(name "A30 / PD7"
+					(name "A30 / PB6"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1194,7 +1194,7 @@
 				(pin bidirectional line
 					(at -27.94 33.02 0)
 					(length 5.08)
-					(name "A31 / PD6"
+					(name "A31 / PB5"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1212,7 +1212,7 @@
 				(pin bidirectional line
 					(at -27.94 27.94 0)
 					(length 5.08)
-					(name "A32 / PD5"
+					(name "A32 / PB4"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1230,7 +1230,7 @@
 				(pin bidirectional line
 					(at -27.94 22.86 0)
 					(length 5.08)
-					(name "A33 / PD4"
+					(name "A33 / PB3"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1248,7 +1248,7 @@
 				(pin bidirectional line
 					(at -27.94 17.78 0)
 					(length 5.08)
-					(name "A34 / PD3"
+					(name "A34 / PD7"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1266,7 +1266,7 @@
 				(pin bidirectional line
 					(at -27.94 12.7 0)
 					(length 5.08)
-					(name "A35 / PD2"
+					(name "A35 / PD6"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1284,7 +1284,7 @@
 				(pin bidirectional line
 					(at -27.94 7.62 0)
 					(length 5.08)
-					(name "A36 / PD1"
+					(name "A36 / PD5"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1302,7 +1302,7 @@
 				(pin bidirectional line
 					(at -27.94 2.54 0)
 					(length 5.08)
-					(name "A37 / PD0"
+					(name "A37 / PD4"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1320,7 +1320,7 @@
 				(pin bidirectional line
 					(at -27.94 -2.54 0)
 					(length 5.08)
-					(name "A38 / PH0"
+					(name "A38 / PD3"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1338,7 +1338,7 @@
 				(pin bidirectional line
 					(at -27.94 -7.62 0)
 					(length 5.08)
-					(name "A39 / PC12"
+					(name "A39 / PD2"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1356,7 +1356,7 @@
 				(pin bidirectional line
 					(at -27.94 -12.7 0)
 					(length 5.08)
-					(name "A40 / PC11"
+					(name "A40 / PD1"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1374,7 +1374,7 @@
 				(pin bidirectional line
 					(at -27.94 -17.78 0)
 					(length 5.08)
-					(name "A41 / PC10"
+					(name "A41 / PD0"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1392,7 +1392,7 @@
 				(pin bidirectional line
 					(at -27.94 -22.86 0)
 					(length 5.08)
-					(name "A42 / PA15"
+					(name "A42 / PC12"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1410,7 +1410,7 @@
 				(pin bidirectional line
 					(at -27.94 -27.94 0)
 					(length 5.08)
-					(name "A43 / PA14"
+					(name "A43 / PC11"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1428,7 +1428,7 @@
 				(pin bidirectional line
 					(at -27.94 -33.02 0)
 					(length 5.08)
-					(name "A44 / PA11"
+					(name "A44 / PC10"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1446,7 +1446,7 @@
 				(pin bidirectional line
 					(at -27.94 -38.1 0)
 					(length 5.08)
-					(name "A45 / PA12"
+					(name "A45 / PA15"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1464,7 +1464,7 @@
 				(pin bidirectional line
 					(at -27.94 -43.18 0)
 					(length 5.08)
-					(name "A46 / PA13"
+					(name "A46 / PA14"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1482,7 +1482,7 @@
 				(pin power_in line
 					(at -27.94 -48.26 0)
 					(length 5.08)
-					(name "A47 / 3V3"
+					(name "A47 / +3V3"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1500,7 +1500,7 @@
 				(pin power_in line
 					(at -27.94 -53.34 0)
 					(length 5.08)
-					(name "A48 / 5V"
+					(name "A48 / +5V_SYS"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1536,7 +1536,7 @@
 				(pin bidirectional line
 					(at 27.94 58.42 180)
 					(length 5.08)
-					(name "B26 / PB12"
+					(name "B26 / PD8"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1554,7 +1554,7 @@
 				(pin bidirectional line
 					(at 27.94 53.34 180)
 					(length 5.08)
-					(name "B27 / PH5"
+					(name "B27 / PD9"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1572,7 +1572,7 @@
 				(pin bidirectional line
 					(at 27.94 48.26 180)
 					(length 5.08)
-					(name "B28 / PB13"
+					(name "B28 / PD10"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1590,7 +1590,7 @@
 				(pin bidirectional line
 					(at 27.94 43.18 180)
 					(length 5.08)
-					(name "B29 / PB14"
+					(name "B29 / PD11"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1608,7 +1608,7 @@
 				(pin bidirectional line
 					(at 27.94 38.1 180)
 					(length 5.08)
-					(name "B30 / PB15"
+					(name "B30 / PD12"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1626,7 +1626,7 @@
 				(pin bidirectional line
 					(at 27.94 33.02 180)
 					(length 5.08)
-					(name "B31 / PD8"
+					(name "B31 / PD13"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1644,7 +1644,7 @@
 				(pin bidirectional line
 					(at 27.94 27.94 180)
 					(length 5.08)
-					(name "B32 / PD9"
+					(name "B32 / PD14"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1662,7 +1662,7 @@
 				(pin bidirectional line
 					(at 27.94 22.86 180)
 					(length 5.08)
-					(name "B33 / PD10"
+					(name "B33 / PD15"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1680,7 +1680,7 @@
 				(pin bidirectional line
 					(at 27.94 17.78 180)
 					(length 5.08)
-					(name "B34 / PD11"
+					(name "B34 / PC6"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1698,7 +1698,7 @@
 				(pin bidirectional line
 					(at 27.94 12.7 180)
 					(length 5.08)
-					(name "B35 / PD12"
+					(name "B35 / PC7"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1716,7 +1716,7 @@
 				(pin bidirectional line
 					(at 27.94 7.62 180)
 					(length 5.08)
-					(name "B36 / PD13"
+					(name "B36 / PC8"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1734,7 +1734,7 @@
 				(pin bidirectional line
 					(at 27.94 2.54 180)
 					(length 5.08)
-					(name "B37 / PD14"
+					(name "B37 / PC9"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1752,7 +1752,7 @@
 				(pin bidirectional line
 					(at 27.94 -2.54 180)
 					(length 5.08)
-					(name "B38 / PH1"
+					(name "B38 / PA8"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1770,7 +1770,7 @@
 				(pin bidirectional line
 					(at 27.94 -7.62 180)
 					(length 5.08)
-					(name "B39 / PD15"
+					(name "B39 / PA9"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1788,7 +1788,7 @@
 				(pin bidirectional line
 					(at 27.94 -12.7 180)
 					(length 5.08)
-					(name "B40 / PC6"
+					(name "B40 / PA10"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1806,7 +1806,7 @@
 				(pin bidirectional line
 					(at 27.94 -17.78 180)
 					(length 5.08)
-					(name "B41 / PC7"
+					(name "B41 / PA11"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1824,7 +1824,7 @@
 				(pin bidirectional line
 					(at 27.94 -22.86 180)
 					(length 5.08)
-					(name "B42 / PC8"
+					(name "B42 / PA12"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1842,7 +1842,7 @@
 				(pin bidirectional line
 					(at 27.94 -27.94 180)
 					(length 5.08)
-					(name "B43 / PC9"
+					(name "B43 / PA13"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1860,7 +1860,7 @@
 				(pin bidirectional line
 					(at 27.94 -33.02 180)
 					(length 5.08)
-					(name "B44 / PA8"
+					(name "B44 / PH3"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1878,7 +1878,7 @@
 				(pin bidirectional line
 					(at 27.94 -38.1 180)
 					(length 5.08)
-					(name "B45 / PA9"
+					(name "B45 / NC"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1896,7 +1896,7 @@
 				(pin bidirectional line
 					(at 27.94 -43.18 180)
 					(length 5.08)
-					(name "B46 / PA10"
+					(name "B46 / NC"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1914,7 +1914,7 @@
 				(pin power_in line
 					(at 27.94 -48.26 180)
 					(length 5.08)
-					(name "B47 / 3V3"
+					(name "B47 / +3V3"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -1932,7 +1932,7 @@
 				(pin power_in line
 					(at 27.94 -53.34 180)
 					(length 5.08)
-					(name "B48 / 5V"
+					(name "B48 / +5V_SYS"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -2137,7 +2137,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "沿用 Streamline 公共针位；自定义触点引出 PH 端口；严禁插入电脑插槽"
+	(text "Coral-C5 自定义针序；A 背面接 MCU 上半，B 正面接 MCU 下半；严禁插入电脑插槽"
 		(at 15 12.7 0)
 		(effects
 			(font
@@ -2382,7 +2382,7 @@
 		)
 		(uuid "f361fc54-e4dc-5f2c-b55a-8c2fd6f71c51")
 	)
-	(global_label "NRST"
+	(global_label "PA2"
 		(shape bidirectional)
 		(at 66.04 48.26 180)
 		(effects
@@ -2393,9 +2393,27 @@
 		)
 		(uuid "38110299-dc68-56ba-9649-98306d2086fb")
 	)
-	(no_connect
-		(at 71.12 53.34)
-		(uuid "ddb823fc-687c-547a-81d0-99fe44f06ea7")
+	(wire
+		(pts
+			(xy 71.12 53.34)
+			(xy 66.04 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c43de12c-d793-4602-adce-707e27875955")
+	)
+	(global_label "PA1"
+		(shape bidirectional)
+		(at 66.04 53.34 180)
+		(effects
+			(font
+				(size 1.0 1.0)
+			)
+			(justify right)
+		)
+		(uuid "a277c14e-b366-4f4f-ae80-d43ac80a862d")
 	)
 	(wire
 		(pts
@@ -2408,7 +2426,7 @@
 		)
 		(uuid "3b9d6355-9555-5d1d-8aeb-260526b7e7a0")
 	)
-	(global_label "PA2"
+	(global_label "PA0"
 		(shape bidirectional)
 		(at 66.04 58.42 180)
 		(effects
@@ -2430,7 +2448,7 @@
 		)
 		(uuid "63753dd5-9881-5df9-88f0-7a629afb1b60")
 	)
-	(global_label "PA1"
+	(global_label "PH5"
 		(shape bidirectional)
 		(at 66.04 63.5 180)
 		(effects
@@ -2452,7 +2470,7 @@
 		)
 		(uuid "6d3b3123-a288-52d9-b119-e1f029defa14")
 	)
-	(global_label "PA0"
+	(global_label "VREF_MCU"
 		(shape bidirectional)
 		(at 66.04 68.58 180)
 		(effects
@@ -2474,7 +2492,7 @@
 		)
 		(uuid "13959a24-9149-5eac-8b14-4457831e8b90")
 	)
-	(global_label "PC3"
+	(global_label "PH4"
 		(shape bidirectional)
 		(at 66.04 73.66 180)
 		(effects
@@ -2496,7 +2514,7 @@
 		)
 		(uuid "f17011c3-eacf-54c9-a886-9c5bcf031572")
 	)
-	(global_label "PC2"
+	(global_label "PC3"
 		(shape bidirectional)
 		(at 66.04 78.74 180)
 		(effects
@@ -2518,7 +2536,7 @@
 		)
 		(uuid "647e9ba5-adc1-5a81-a6c2-89f6bc9a1705")
 	)
-	(global_label "PC1"
+	(global_label "PC2"
 		(shape bidirectional)
 		(at 66.04 83.82 180)
 		(effects
@@ -2540,7 +2558,7 @@
 		)
 		(uuid "874f4cba-60c1-571d-9133-8800b943a742")
 	)
-	(global_label "PC0"
+	(global_label "PC1"
 		(shape bidirectional)
 		(at 66.04 88.9 180)
 		(effects
@@ -2562,7 +2580,7 @@
 		)
 		(uuid "c12c1f9d-ec5c-502c-a113-9cfa4a358151")
 	)
-	(global_label "PC15_EDGE"
+	(global_label "PC0"
 		(shape bidirectional)
 		(at 66.04 93.98 180)
 		(effects
@@ -2584,7 +2602,7 @@
 		)
 		(uuid "2a9c5e8b-7823-59c2-86e1-097f2554883f")
 	)
-	(global_label "PC14_EDGE"
+	(global_label "NRST"
 		(shape bidirectional)
 		(at 66.04 99.06 180)
 		(effects
@@ -2606,7 +2624,7 @@
 		)
 		(uuid "95a82e9c-9be3-56d3-a77d-93ec4d13a5f3")
 	)
-	(global_label "PC13"
+	(global_label "PH1_EDGE"
 		(shape bidirectional)
 		(at 66.04 104.14 180)
 		(effects
@@ -2628,7 +2646,7 @@
 		)
 		(uuid "3c193498-eb78-537f-b5d8-1b135a7e5305")
 	)
-	(global_label "PE6"
+	(global_label "PH0_EDGE"
 		(shape bidirectional)
 		(at 66.04 109.22 180)
 		(effects
@@ -2650,7 +2668,7 @@
 		)
 		(uuid "8266df6a-2601-57cb-a662-bafaf7ced08a")
 	)
-	(global_label "PE5"
+	(global_label "PC15_EDGE"
 		(shape bidirectional)
 		(at 66.04 114.3 180)
 		(effects
@@ -2672,7 +2690,7 @@
 		)
 		(uuid "ef64c29c-d2d5-5f0f-854a-43f4fb1cfd3d")
 	)
-	(global_label "PE4"
+	(global_label "PC14_EDGE"
 		(shape bidirectional)
 		(at 66.04 119.38 180)
 		(effects
@@ -2694,7 +2712,7 @@
 		)
 		(uuid "28fb2b2f-16a8-56cf-911d-49fac40bfea2")
 	)
-	(global_label "PE3"
+	(global_label "PC13"
 		(shape bidirectional)
 		(at 66.04 124.46 180)
 		(effects
@@ -2716,7 +2734,7 @@
 		)
 		(uuid "d9ff3101-fe3f-534a-8ba5-466b93e4d6d2")
 	)
-	(global_label "PE2"
+	(global_label "PH15"
 		(shape bidirectional)
 		(at 66.04 129.54 180)
 		(effects
@@ -2738,7 +2756,7 @@
 		)
 		(uuid "b45be20c-b3f9-5dee-8476-a23800034fec")
 	)
-	(global_label "PH15"
+	(global_label "PE6"
 		(shape bidirectional)
 		(at 66.04 134.62 180)
 		(effects
@@ -2760,7 +2778,7 @@
 		)
 		(uuid "20398396-edbc-5133-a3ca-fd645c08173d")
 	)
-	(global_label "PE1"
+	(global_label "PE5"
 		(shape bidirectional)
 		(at 66.04 139.7 180)
 		(effects
@@ -2782,7 +2800,7 @@
 		)
 		(uuid "bfbc5851-ee0e-584f-a721-a16abf98bc3a")
 	)
-	(global_label "PE0"
+	(global_label "PE4"
 		(shape bidirectional)
 		(at 66.04 144.78 180)
 		(effects
@@ -2804,7 +2822,7 @@
 		)
 		(uuid "09351d1a-43f6-52d3-9f5e-cdedc1073a41")
 	)
-	(global_label "PB9"
+	(global_label "PE3"
 		(shape bidirectional)
 		(at 66.04 149.86 180)
 		(effects
@@ -2826,7 +2844,7 @@
 		)
 		(uuid "4e8852d5-3375-519b-8652-e3c713bc7431")
 	)
-	(global_label "PB8"
+	(global_label "PE2"
 		(shape bidirectional)
 		(at 66.04 154.94 180)
 		(effects
@@ -2848,7 +2866,7 @@
 		)
 		(uuid "af980edf-5e01-5667-bb78-c5292e57e2af")
 	)
-	(global_label "PB7"
+	(global_label "PE1"
 		(shape bidirectional)
 		(at 66.04 160.02 180)
 		(effects
@@ -2870,7 +2888,7 @@
 		)
 		(uuid "4dc5f79e-62d9-5527-bdc1-5f26fa180c2d")
 	)
-	(global_label "PB6"
+	(global_label "PE0"
 		(shape bidirectional)
 		(at 66.04 165.1 180)
 		(effects
@@ -2914,7 +2932,7 @@
 		)
 		(uuid "764ce965-1647-51f8-abb4-4e37fd45e1b3")
 	)
-	(global_label "PH2"
+	(global_label "PA3"
 		(shape bidirectional)
 		(at 132.08 48.26 0)
 		(effects
@@ -2936,7 +2954,7 @@
 		)
 		(uuid "deb238fd-86a9-515d-a299-64ac51acd13e")
 	)
-	(global_label "VREF_MCU"
+	(global_label "PA4"
 		(shape bidirectional)
 		(at 132.08 53.34 0)
 		(effects
@@ -2958,7 +2976,7 @@
 		)
 		(uuid "1f5ce921-9269-5a03-90e7-e9fd74460cd5")
 	)
-	(global_label "PA3"
+	(global_label "PA5"
 		(shape bidirectional)
 		(at 132.08 58.42 0)
 		(effects
@@ -2980,7 +2998,7 @@
 		)
 		(uuid "1c5a8478-d947-5fbb-bf3a-99dd1654f0b4")
 	)
-	(global_label "PA4"
+	(global_label "PA6"
 		(shape bidirectional)
 		(at 132.08 63.5 0)
 		(effects
@@ -3002,7 +3020,7 @@
 		)
 		(uuid "3a0f9f65-c5ef-5f9c-bd4d-ff44937acb7a")
 	)
-	(global_label "PA5"
+	(global_label "PA7"
 		(shape bidirectional)
 		(at 132.08 68.58 0)
 		(effects
@@ -3024,7 +3042,7 @@
 		)
 		(uuid "9b7c92f5-29a1-5e31-a755-1e357e5b81a0")
 	)
-	(global_label "PA6"
+	(global_label "PC4"
 		(shape bidirectional)
 		(at 132.08 73.66 0)
 		(effects
@@ -3046,7 +3064,7 @@
 		)
 		(uuid "a955954d-906e-5611-8cf6-02bf47e28159")
 	)
-	(global_label "PA7"
+	(global_label "PC5"
 		(shape bidirectional)
 		(at 132.08 78.74 0)
 		(effects
@@ -3068,7 +3086,7 @@
 		)
 		(uuid "f00540fd-db46-5e0e-af3d-cd087f388824")
 	)
-	(global_label "PC4"
+	(global_label "PB0"
 		(shape bidirectional)
 		(at 132.08 83.82 0)
 		(effects
@@ -3090,7 +3108,7 @@
 		)
 		(uuid "c1ef9d5e-a30c-5458-9044-6b7e811093f4")
 	)
-	(global_label "PC5"
+	(global_label "PB1"
 		(shape bidirectional)
 		(at 132.08 88.9 0)
 		(effects
@@ -3112,7 +3130,7 @@
 		)
 		(uuid "d64d2ffc-6d18-5b5d-b562-c81c121bbce0")
 	)
-	(global_label "PB0"
+	(global_label "PB2"
 		(shape bidirectional)
 		(at 132.08 93.98 0)
 		(effects
@@ -3134,7 +3152,7 @@
 		)
 		(uuid "3d4604e4-0e01-508e-88ed-f8066b5e1abf")
 	)
-	(global_label "PB1"
+	(global_label "PE7"
 		(shape bidirectional)
 		(at 132.08 99.06 0)
 		(effects
@@ -3156,7 +3174,7 @@
 		)
 		(uuid "c739537c-432d-5837-ac8a-767d204bac5c")
 	)
-	(global_label "PB2"
+	(global_label "PE8"
 		(shape bidirectional)
 		(at 132.08 104.14 0)
 		(effects
@@ -3178,7 +3196,7 @@
 		)
 		(uuid "835f5d4d-1a25-55d2-a1f1-0df9e487be0b")
 	)
-	(global_label "PE7"
+	(global_label "PE9"
 		(shape bidirectional)
 		(at 132.08 109.22 0)
 		(effects
@@ -3200,7 +3218,7 @@
 		)
 		(uuid "073877ae-7102-5490-82ff-1169eb9046f5")
 	)
-	(global_label "PE8"
+	(global_label "PE10"
 		(shape bidirectional)
 		(at 132.08 114.3 0)
 		(effects
@@ -3222,7 +3240,7 @@
 		)
 		(uuid "63d0fad4-a40b-55fd-92ee-04db30bd2632")
 	)
-	(global_label "PE9"
+	(global_label "PE11"
 		(shape bidirectional)
 		(at 132.08 119.38 0)
 		(effects
@@ -3244,7 +3262,7 @@
 		)
 		(uuid "7476e832-082e-5122-802b-c1d808af1d8f")
 	)
-	(global_label "PE10"
+	(global_label "PE12"
 		(shape bidirectional)
 		(at 132.08 124.46 0)
 		(effects
@@ -3266,7 +3284,7 @@
 		)
 		(uuid "01e6d872-9c8d-58db-89a8-31e7c17aa66b")
 	)
-	(global_label "PE11"
+	(global_label "PE13"
 		(shape bidirectional)
 		(at 132.08 129.54 0)
 		(effects
@@ -3288,7 +3306,7 @@
 		)
 		(uuid "defc74f2-0100-5b20-aa34-0ee5e021d2ed")
 	)
-	(global_label "PH3"
+	(global_label "PE14"
 		(shape bidirectional)
 		(at 132.08 134.62 0)
 		(effects
@@ -3310,7 +3328,7 @@
 		)
 		(uuid "52d73337-bbf2-54da-9a1d-1edc59710b26")
 	)
-	(global_label "PE12"
+	(global_label "PE15"
 		(shape bidirectional)
 		(at 132.08 139.7 0)
 		(effects
@@ -3332,7 +3350,7 @@
 		)
 		(uuid "09989d7f-048f-510c-bdfe-4d8efaccba6d")
 	)
-	(global_label "PE13"
+	(global_label "PB10"
 		(shape bidirectional)
 		(at 132.08 144.78 0)
 		(effects
@@ -3354,7 +3372,7 @@
 		)
 		(uuid "482747e9-c552-5d15-841b-c6d9ec5f83de")
 	)
-	(global_label "PE14"
+	(global_label "PB12"
 		(shape bidirectional)
 		(at 132.08 149.86 0)
 		(effects
@@ -3376,7 +3394,7 @@
 		)
 		(uuid "fa24c207-8d44-5c6a-a0b2-8b91a3a28223")
 	)
-	(global_label "PE15"
+	(global_label "PB13"
 		(shape bidirectional)
 		(at 132.08 154.94 0)
 		(effects
@@ -3398,7 +3416,7 @@
 		)
 		(uuid "11bc4408-d188-597b-aec3-77114d686c72")
 	)
-	(global_label "PB10"
+	(global_label "PB14"
 		(shape bidirectional)
 		(at 132.08 160.02 0)
 		(effects
@@ -3409,9 +3427,27 @@
 		)
 		(uuid "01e875bb-468e-5b80-bdbf-36150fe36adc")
 	)
-	(no_connect
-		(at 127.0 165.1)
-		(uuid "1284b0e9-a195-541c-aa45-7e6e2de04369")
+	(wire
+		(pts
+			(xy 127 165.1)
+			(xy 132.08 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2462466-536d-433f-bb57-f38b999375d9")
+	)
+	(global_label "PB15"
+		(shape bidirectional)
+		(at 132.08 165.1 0)
+		(effects
+			(font
+				(size 1.0 1.0)
+			)
+			(justify left)
+		)
+		(uuid "ad646e28-77e6-44be-9c5a-541c61bc88ca")
 	)
 	(symbol
 		(lib_id "DevBoard:CoralC5_Streamline_Socket")
@@ -3620,7 +3656,7 @@
 		)
 		(uuid "f0f2ad29-59fd-5ee9-8910-cdcc09c2eb14")
 	)
-	(global_label "PB5"
+	(global_label "PB9"
 		(shape bidirectional)
 		(at 264.16 45.72 180)
 		(effects
@@ -3642,7 +3678,7 @@
 		)
 		(uuid "24d6e61d-8a0f-5014-81e7-70eee9b7a9ba")
 	)
-	(global_label "PH4"
+	(global_label "PB8"
 		(shape bidirectional)
 		(at 264.16 50.8 180)
 		(effects
@@ -3664,7 +3700,7 @@
 		)
 		(uuid "e0fb8e1c-70a7-5e89-90cb-cf8f88af10b2")
 	)
-	(global_label "PB4"
+	(global_label "PH2"
 		(shape bidirectional)
 		(at 264.16 55.88 180)
 		(effects
@@ -3686,7 +3722,7 @@
 		)
 		(uuid "eb950587-d1f0-563c-80e6-3b213c507c56")
 	)
-	(global_label "PB3"
+	(global_label "PB7"
 		(shape bidirectional)
 		(at 264.16 60.96 180)
 		(effects
@@ -3708,7 +3744,7 @@
 		)
 		(uuid "fdeaea84-16de-5588-b6a0-5101d4288eb3")
 	)
-	(global_label "PD7"
+	(global_label "PB6"
 		(shape bidirectional)
 		(at 264.16 66.04 180)
 		(effects
@@ -3730,7 +3766,7 @@
 		)
 		(uuid "08f7202b-5012-5779-a26e-a9a0c1228931")
 	)
-	(global_label "PD6"
+	(global_label "PB5"
 		(shape bidirectional)
 		(at 264.16 71.12 180)
 		(effects
@@ -3752,7 +3788,7 @@
 		)
 		(uuid "81d4e2e0-74ce-5feb-98b2-35ae72c53d6d")
 	)
-	(global_label "PD5"
+	(global_label "PB4"
 		(shape bidirectional)
 		(at 264.16 76.2 180)
 		(effects
@@ -3774,7 +3810,7 @@
 		)
 		(uuid "89ceb39d-ca25-51ce-b929-eda4ff993dc4")
 	)
-	(global_label "PD4"
+	(global_label "PB3"
 		(shape bidirectional)
 		(at 264.16 81.28 180)
 		(effects
@@ -3796,7 +3832,7 @@
 		)
 		(uuid "2a66a2dd-5fe8-5775-9e30-158718627d73")
 	)
-	(global_label "PD3"
+	(global_label "PD7"
 		(shape bidirectional)
 		(at 264.16 86.36 180)
 		(effects
@@ -3818,7 +3854,7 @@
 		)
 		(uuid "a9d2cd33-8a3f-560c-8c3e-73780ff705e3")
 	)
-	(global_label "PD2"
+	(global_label "PD6"
 		(shape bidirectional)
 		(at 264.16 91.44 180)
 		(effects
@@ -3840,7 +3876,7 @@
 		)
 		(uuid "edf0f7ad-8606-5596-beb7-05447cba62dc")
 	)
-	(global_label "PD1"
+	(global_label "PD5"
 		(shape bidirectional)
 		(at 264.16 96.52 180)
 		(effects
@@ -3862,7 +3898,7 @@
 		)
 		(uuid "738e5072-b232-599b-b081-b6f012b96979")
 	)
-	(global_label "PD0"
+	(global_label "PD4"
 		(shape bidirectional)
 		(at 264.16 101.6 180)
 		(effects
@@ -3884,7 +3920,7 @@
 		)
 		(uuid "d886b3c2-d367-5f65-8531-d2b79e9c2d6e")
 	)
-	(global_label "PH0_EDGE"
+	(global_label "PD3"
 		(shape bidirectional)
 		(at 264.16 106.68 180)
 		(effects
@@ -3906,7 +3942,7 @@
 		)
 		(uuid "7f7e148d-c4ec-5db5-bc95-54d35a9911a1")
 	)
-	(global_label "PC12"
+	(global_label "PD2"
 		(shape bidirectional)
 		(at 264.16 111.76 180)
 		(effects
@@ -3928,7 +3964,7 @@
 		)
 		(uuid "51b35a3e-920c-5bff-b540-6c74fbf4ce5c")
 	)
-	(global_label "PC11"
+	(global_label "PD1"
 		(shape bidirectional)
 		(at 264.16 116.84 180)
 		(effects
@@ -3950,7 +3986,7 @@
 		)
 		(uuid "439dc112-bd9d-5c44-8697-e7ce00edc349")
 	)
-	(global_label "PC10"
+	(global_label "PD0"
 		(shape bidirectional)
 		(at 264.16 121.92 180)
 		(effects
@@ -3972,7 +4008,7 @@
 		)
 		(uuid "4dc8d2ac-bb65-5a65-a9e6-c873847671e1")
 	)
-	(global_label "PA15"
+	(global_label "PC12"
 		(shape bidirectional)
 		(at 264.16 127.0 180)
 		(effects
@@ -3994,7 +4030,7 @@
 		)
 		(uuid "8de0e11d-2b6a-5324-97d7-e36f35d7bb19")
 	)
-	(global_label "PA14"
+	(global_label "PC11"
 		(shape bidirectional)
 		(at 264.16 132.08 180)
 		(effects
@@ -4016,7 +4052,7 @@
 		)
 		(uuid "c5313d2d-9186-52b2-9169-c323d460f8dc")
 	)
-	(global_label "PA11"
+	(global_label "PC10"
 		(shape bidirectional)
 		(at 264.16 137.16 180)
 		(effects
@@ -4038,7 +4074,7 @@
 		)
 		(uuid "28113212-a5a4-52cc-9511-eefdfaaa9460")
 	)
-	(global_label "PA12"
+	(global_label "PA15"
 		(shape bidirectional)
 		(at 264.16 142.24 180)
 		(effects
@@ -4060,7 +4096,7 @@
 		)
 		(uuid "3bf45553-192e-5b58-b516-bf5e3cea065c")
 	)
-	(global_label "PA13"
+	(global_label "PA14"
 		(shape bidirectional)
 		(at 264.16 147.32 180)
 		(effects
@@ -4148,7 +4184,7 @@
 		)
 		(uuid "d283721f-f5ec-57c6-87b6-451cf91b5041")
 	)
-	(global_label "PB12"
+	(global_label "PD8"
 		(shape bidirectional)
 		(at 330.2 45.72 0)
 		(effects
@@ -4170,7 +4206,7 @@
 		)
 		(uuid "80019284-19dc-5247-9cb7-9bc1f2a3bd7c")
 	)
-	(global_label "PH5"
+	(global_label "PD9"
 		(shape bidirectional)
 		(at 330.2 50.8 0)
 		(effects
@@ -4192,7 +4228,7 @@
 		)
 		(uuid "ddf98f3c-b70c-5a1c-bcca-d7e4ba31cb79")
 	)
-	(global_label "PB13"
+	(global_label "PD10"
 		(shape bidirectional)
 		(at 330.2 55.88 0)
 		(effects
@@ -4214,7 +4250,7 @@
 		)
 		(uuid "f442c77b-44dd-594b-a1f0-a4c1fa2a1e24")
 	)
-	(global_label "PB14"
+	(global_label "PD11"
 		(shape bidirectional)
 		(at 330.2 60.96 0)
 		(effects
@@ -4236,7 +4272,7 @@
 		)
 		(uuid "35d2838f-6605-5ef8-a5e1-4c48566e8b04")
 	)
-	(global_label "PB15"
+	(global_label "PD12"
 		(shape bidirectional)
 		(at 330.2 66.04 0)
 		(effects
@@ -4258,7 +4294,7 @@
 		)
 		(uuid "6b0cfb00-1ef3-5889-b7bf-5b5e31e78a96")
 	)
-	(global_label "PD8"
+	(global_label "PD13"
 		(shape bidirectional)
 		(at 330.2 71.12 0)
 		(effects
@@ -4280,7 +4316,7 @@
 		)
 		(uuid "cd214a61-f528-5146-aa2f-183c1fe07489")
 	)
-	(global_label "PD9"
+	(global_label "PD14"
 		(shape bidirectional)
 		(at 330.2 76.2 0)
 		(effects
@@ -4302,7 +4338,7 @@
 		)
 		(uuid "df46b033-bbc5-5a1b-a640-5860a4495b9d")
 	)
-	(global_label "PD10"
+	(global_label "PD15"
 		(shape bidirectional)
 		(at 330.2 81.28 0)
 		(effects
@@ -4324,7 +4360,7 @@
 		)
 		(uuid "cac85289-511e-521b-b2c7-cda5e6e9447c")
 	)
-	(global_label "PD11"
+	(global_label "PC6"
 		(shape bidirectional)
 		(at 330.2 86.36 0)
 		(effects
@@ -4346,7 +4382,7 @@
 		)
 		(uuid "eca7b1c4-e54c-5739-bdb1-be5ff31a1e67")
 	)
-	(global_label "PD12"
+	(global_label "PC7"
 		(shape bidirectional)
 		(at 330.2 91.44 0)
 		(effects
@@ -4368,7 +4404,7 @@
 		)
 		(uuid "e8d5dbd3-c13e-51b5-b9ba-bab9c61950a8")
 	)
-	(global_label "PD13"
+	(global_label "PC8"
 		(shape bidirectional)
 		(at 330.2 96.52 0)
 		(effects
@@ -4390,7 +4426,7 @@
 		)
 		(uuid "2d7db667-af46-51b1-ac5a-e8618c0aeecf")
 	)
-	(global_label "PD14"
+	(global_label "PC9"
 		(shape bidirectional)
 		(at 330.2 101.6 0)
 		(effects
@@ -4412,7 +4448,7 @@
 		)
 		(uuid "9e32e7e7-f758-59ea-af1e-96355d53f858")
 	)
-	(global_label "PH1_EDGE"
+	(global_label "PA8"
 		(shape bidirectional)
 		(at 330.2 106.68 0)
 		(effects
@@ -4434,7 +4470,7 @@
 		)
 		(uuid "070bbffa-cca4-51d5-8c26-a1cdb7e8e335")
 	)
-	(global_label "PD15"
+	(global_label "PA9"
 		(shape bidirectional)
 		(at 330.2 111.76 0)
 		(effects
@@ -4456,7 +4492,7 @@
 		)
 		(uuid "f031a7ff-5bb5-5e21-90f7-f436f7bf43ba")
 	)
-	(global_label "PC6"
+	(global_label "PA10"
 		(shape bidirectional)
 		(at 330.2 116.84 0)
 		(effects
@@ -4478,7 +4514,7 @@
 		)
 		(uuid "ae326a53-d8ea-55fc-b129-7413bfd04a6c")
 	)
-	(global_label "PC7"
+	(global_label "PA11"
 		(shape bidirectional)
 		(at 330.2 121.92 0)
 		(effects
@@ -4500,7 +4536,7 @@
 		)
 		(uuid "102336ee-f1e9-525e-8dfc-e7f5639b7125")
 	)
-	(global_label "PC8"
+	(global_label "PA12"
 		(shape bidirectional)
 		(at 330.2 127.0 0)
 		(effects
@@ -4522,7 +4558,7 @@
 		)
 		(uuid "b4b1c21c-c47d-5ee0-a70d-5e168aaddd2a")
 	)
-	(global_label "PC9"
+	(global_label "PA13"
 		(shape bidirectional)
 		(at 330.2 132.08 0)
 		(effects
@@ -4544,7 +4580,7 @@
 		)
 		(uuid "0fcbeead-2bb8-5615-896f-8d5ea3aee21c")
 	)
-	(global_label "PA8"
+	(global_label "PH3"
 		(shape bidirectional)
 		(at 330.2 137.16 0)
 		(effects
@@ -4555,49 +4591,13 @@
 		)
 		(uuid "4edc6052-5e12-53a2-b93b-7c1253b3445e")
 	)
-	(wire
-		(pts
-			(xy 325.12 142.24)
-			(xy 330.2 142.24)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "64096bc7-4d6b-5c15-a19b-6f7d75b546f7")
+	(no_connect
+		(at 325.12 142.24)
+		(uuid "5fa66b95-2d51-4cc6-93c5-6d6034febe0a")
 	)
-	(global_label "PA9"
-		(shape bidirectional)
-		(at 330.2 142.24 0)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify left)
-		)
-		(uuid "ebef40a6-18e4-55ff-a41f-6626d1eec6a1")
-	)
-	(wire
-		(pts
-			(xy 325.12 147.32)
-			(xy 330.2 147.32)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6f1dc351-3fb0-5401-9e0c-0018a0d99f87")
-	)
-	(global_label "PA10"
-		(shape bidirectional)
-		(at 330.2 147.32 0)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify left)
-		)
-		(uuid "08b7add8-4ef2-5f39-9880-d7b83cb622d3")
+	(no_connect
+		(at 325.12 147.32)
+		(uuid "0e2a0371-eca4-40de-a3f7-44110f8caa7c")
 	)
 	(wire
 		(pts

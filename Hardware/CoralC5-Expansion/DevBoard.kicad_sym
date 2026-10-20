@@ -5853,7 +5853,7 @@
 			(pin bidirectional line
 				(at -27.94 55.88 0)
 				(length 5.08)
-				(name "A2 / NRST"
+				(name "A2 / PA2"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -5871,7 +5871,7 @@
 			(pin bidirectional line
 				(at -27.94 50.8 0)
 				(length 5.08)
-				(name "A3 / VBAT"
+				(name "A3 / PA1"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -5889,7 +5889,7 @@
 			(pin bidirectional line
 				(at -27.94 45.72 0)
 				(length 5.08)
-				(name "A4 / PA2"
+				(name "A4 / PA0"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -5907,7 +5907,7 @@
 			(pin bidirectional line
 				(at -27.94 40.64 0)
 				(length 5.08)
-				(name "A5 / PA1"
+				(name "A5 / PH5"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -5925,7 +5925,7 @@
 			(pin bidirectional line
 				(at -27.94 35.56 0)
 				(length 5.08)
-				(name "A6 / PA0"
+				(name "A6 / VREF_MCU"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -5943,7 +5943,7 @@
 			(pin bidirectional line
 				(at -27.94 30.48 0)
 				(length 5.08)
-				(name "A7 / PC3"
+				(name "A7 / PH4"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -5961,7 +5961,7 @@
 			(pin bidirectional line
 				(at -27.94 25.4 0)
 				(length 5.08)
-				(name "A8 / PC2"
+				(name "A8 / PC3"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -5979,7 +5979,7 @@
 			(pin bidirectional line
 				(at -27.94 20.32 0)
 				(length 5.08)
-				(name "A9 / PC1"
+				(name "A9 / PC2"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -5997,7 +5997,7 @@
 			(pin bidirectional line
 				(at -27.94 15.24 0)
 				(length 5.08)
-				(name "A10 / PC0"
+				(name "A10 / PC1"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6015,7 +6015,7 @@
 			(pin bidirectional line
 				(at -27.94 10.16 0)
 				(length 5.08)
-				(name "A11 / PC15"
+				(name "A11 / PC0"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6033,7 +6033,7 @@
 			(pin bidirectional line
 				(at -27.94 5.08 0)
 				(length 5.08)
-				(name "A12 / PC14"
+				(name "A12 / NRST"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6051,7 +6051,7 @@
 			(pin bidirectional line
 				(at -27.94 0.0 0)
 				(length 5.08)
-				(name "A13 / PC13"
+				(name "A13 / PH1_EDGE"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6069,7 +6069,7 @@
 			(pin bidirectional line
 				(at -27.94 -5.08 0)
 				(length 5.08)
-				(name "A14 / PE6"
+				(name "A14 / PH0_EDGE"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6087,7 +6087,7 @@
 			(pin bidirectional line
 				(at -27.94 -10.16 0)
 				(length 5.08)
-				(name "A15 / PE5"
+				(name "A15 / PC15_EDGE"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6105,7 +6105,7 @@
 			(pin bidirectional line
 				(at -27.94 -15.24 0)
 				(length 5.08)
-				(name "A16 / PE4"
+				(name "A16 / PC14_EDGE"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6123,7 +6123,7 @@
 			(pin bidirectional line
 				(at -27.94 -20.32 0)
 				(length 5.08)
-				(name "A17 / PE3"
+				(name "A17 / PC13"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6141,7 +6141,7 @@
 			(pin bidirectional line
 				(at -27.94 -25.4 0)
 				(length 5.08)
-				(name "A18 / PE2"
+				(name "A18 / PH15"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6159,7 +6159,7 @@
 			(pin bidirectional line
 				(at -27.94 -30.48 0)
 				(length 5.08)
-				(name "A19 / PH15"
+				(name "A19 / PE6"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6177,7 +6177,7 @@
 			(pin bidirectional line
 				(at -27.94 -35.56 0)
 				(length 5.08)
-				(name "A20 / PE1"
+				(name "A20 / PE5"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6195,7 +6195,7 @@
 			(pin bidirectional line
 				(at -27.94 -40.64 0)
 				(length 5.08)
-				(name "A21 / PE0"
+				(name "A21 / PE4"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6213,7 +6213,7 @@
 			(pin bidirectional line
 				(at -27.94 -45.72 0)
 				(length 5.08)
-				(name "A22 / PB9"
+				(name "A22 / PE3"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6231,7 +6231,7 @@
 			(pin bidirectional line
 				(at -27.94 -50.8 0)
 				(length 5.08)
-				(name "A23 / PB8"
+				(name "A23 / PE2"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6249,7 +6249,7 @@
 			(pin bidirectional line
 				(at -27.94 -55.88 0)
 				(length 5.08)
-				(name "A24 / PB7"
+				(name "A24 / PE1"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6267,7 +6267,7 @@
 			(pin bidirectional line
 				(at -27.94 -60.96 0)
 				(length 5.08)
-				(name "A25 / PB6"
+				(name "A25 / PE0"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6303,7 +6303,7 @@
 			(pin bidirectional line
 				(at 27.94 55.88 180)
 				(length 5.08)
-				(name "B2 / PH2"
+				(name "B2 / PA3"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6321,7 +6321,7 @@
 			(pin bidirectional line
 				(at 27.94 50.8 180)
 				(length 5.08)
-				(name "B3 / VA"
+				(name "B3 / PA4"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6339,7 +6339,7 @@
 			(pin bidirectional line
 				(at 27.94 45.72 180)
 				(length 5.08)
-				(name "B4 / PA3"
+				(name "B4 / PA5"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6357,7 +6357,7 @@
 			(pin bidirectional line
 				(at 27.94 40.64 180)
 				(length 5.08)
-				(name "B5 / PA4"
+				(name "B5 / PA6"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6375,7 +6375,7 @@
 			(pin bidirectional line
 				(at 27.94 35.56 180)
 				(length 5.08)
-				(name "B6 / PA5"
+				(name "B6 / PA7"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6393,7 +6393,7 @@
 			(pin bidirectional line
 				(at 27.94 30.48 180)
 				(length 5.08)
-				(name "B7 / PA6"
+				(name "B7 / PC4"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6411,7 +6411,7 @@
 			(pin bidirectional line
 				(at 27.94 25.4 180)
 				(length 5.08)
-				(name "B8 / PA7"
+				(name "B8 / PC5"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6429,7 +6429,7 @@
 			(pin bidirectional line
 				(at 27.94 20.32 180)
 				(length 5.08)
-				(name "B9 / PC4"
+				(name "B9 / PB0"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6447,7 +6447,7 @@
 			(pin bidirectional line
 				(at 27.94 15.24 180)
 				(length 5.08)
-				(name "B10 / PC5"
+				(name "B10 / PB1"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6465,7 +6465,7 @@
 			(pin bidirectional line
 				(at 27.94 10.16 180)
 				(length 5.08)
-				(name "B11 / PB0"
+				(name "B11 / PB2"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6483,7 +6483,7 @@
 			(pin bidirectional line
 				(at 27.94 5.08 180)
 				(length 5.08)
-				(name "B12 / PB1"
+				(name "B12 / PE7"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6501,7 +6501,7 @@
 			(pin bidirectional line
 				(at 27.94 0.0 180)
 				(length 5.08)
-				(name "B13 / PB2"
+				(name "B13 / PE8"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6519,7 +6519,7 @@
 			(pin bidirectional line
 				(at 27.94 -5.08 180)
 				(length 5.08)
-				(name "B14 / PE7"
+				(name "B14 / PE9"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6537,7 +6537,7 @@
 			(pin bidirectional line
 				(at 27.94 -10.16 180)
 				(length 5.08)
-				(name "B15 / PE8"
+				(name "B15 / PE10"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6555,7 +6555,7 @@
 			(pin bidirectional line
 				(at 27.94 -15.24 180)
 				(length 5.08)
-				(name "B16 / PE9"
+				(name "B16 / PE11"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6573,7 +6573,7 @@
 			(pin bidirectional line
 				(at 27.94 -20.32 180)
 				(length 5.08)
-				(name "B17 / PE10"
+				(name "B17 / PE12"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6591,7 +6591,7 @@
 			(pin bidirectional line
 				(at 27.94 -25.4 180)
 				(length 5.08)
-				(name "B18 / PE11"
+				(name "B18 / PE13"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6609,7 +6609,7 @@
 			(pin bidirectional line
 				(at 27.94 -30.48 180)
 				(length 5.08)
-				(name "B19 / PH3"
+				(name "B19 / PE14"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6627,7 +6627,7 @@
 			(pin bidirectional line
 				(at 27.94 -35.56 180)
 				(length 5.08)
-				(name "B20 / PE12"
+				(name "B20 / PE15"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6645,7 +6645,7 @@
 			(pin bidirectional line
 				(at 27.94 -40.64 180)
 				(length 5.08)
-				(name "B21 / PE13"
+				(name "B21 / PB10"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6663,7 +6663,7 @@
 			(pin bidirectional line
 				(at 27.94 -45.72 180)
 				(length 5.08)
-				(name "B22 / PE14"
+				(name "B22 / PB12"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6681,7 +6681,7 @@
 			(pin bidirectional line
 				(at 27.94 -50.8 180)
 				(length 5.08)
-				(name "B23 / PE15"
+				(name "B23 / PB13"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6699,7 +6699,7 @@
 			(pin bidirectional line
 				(at 27.94 -55.88 180)
 				(length 5.08)
-				(name "B24 / PB10"
+				(name "B24 / PB14"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6717,7 +6717,7 @@
 			(pin bidirectional line
 				(at 27.94 -60.96 180)
 				(length 5.08)
-				(name "B25 / PB11"
+				(name "B25 / PB15"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6748,7 +6748,7 @@
 			(pin bidirectional line
 				(at -27.94 58.42 0)
 				(length 5.08)
-				(name "A26 / PB5"
+				(name "A26 / PB9"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6766,7 +6766,7 @@
 			(pin bidirectional line
 				(at -27.94 53.34 0)
 				(length 5.08)
-				(name "A27 / PH4"
+				(name "A27 / PB8"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6784,7 +6784,7 @@
 			(pin bidirectional line
 				(at -27.94 48.26 0)
 				(length 5.08)
-				(name "A28 / PB4"
+				(name "A28 / PH2"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6802,7 +6802,7 @@
 			(pin bidirectional line
 				(at -27.94 43.18 0)
 				(length 5.08)
-				(name "A29 / PB3"
+				(name "A29 / PB7"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6820,7 +6820,7 @@
 			(pin bidirectional line
 				(at -27.94 38.1 0)
 				(length 5.08)
-				(name "A30 / PD7"
+				(name "A30 / PB6"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6838,7 +6838,7 @@
 			(pin bidirectional line
 				(at -27.94 33.02 0)
 				(length 5.08)
-				(name "A31 / PD6"
+				(name "A31 / PB5"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6856,7 +6856,7 @@
 			(pin bidirectional line
 				(at -27.94 27.94 0)
 				(length 5.08)
-				(name "A32 / PD5"
+				(name "A32 / PB4"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6874,7 +6874,7 @@
 			(pin bidirectional line
 				(at -27.94 22.86 0)
 				(length 5.08)
-				(name "A33 / PD4"
+				(name "A33 / PB3"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6892,7 +6892,7 @@
 			(pin bidirectional line
 				(at -27.94 17.78 0)
 				(length 5.08)
-				(name "A34 / PD3"
+				(name "A34 / PD7"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6910,7 +6910,7 @@
 			(pin bidirectional line
 				(at -27.94 12.7 0)
 				(length 5.08)
-				(name "A35 / PD2"
+				(name "A35 / PD6"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6928,7 +6928,7 @@
 			(pin bidirectional line
 				(at -27.94 7.62 0)
 				(length 5.08)
-				(name "A36 / PD1"
+				(name "A36 / PD5"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6946,7 +6946,7 @@
 			(pin bidirectional line
 				(at -27.94 2.54 0)
 				(length 5.08)
-				(name "A37 / PD0"
+				(name "A37 / PD4"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6964,7 +6964,7 @@
 			(pin bidirectional line
 				(at -27.94 -2.54 0)
 				(length 5.08)
-				(name "A38 / PH0"
+				(name "A38 / PD3"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -6982,7 +6982,7 @@
 			(pin bidirectional line
 				(at -27.94 -7.62 0)
 				(length 5.08)
-				(name "A39 / PC12"
+				(name "A39 / PD2"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7000,7 +7000,7 @@
 			(pin bidirectional line
 				(at -27.94 -12.7 0)
 				(length 5.08)
-				(name "A40 / PC11"
+				(name "A40 / PD1"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7018,7 +7018,7 @@
 			(pin bidirectional line
 				(at -27.94 -17.78 0)
 				(length 5.08)
-				(name "A41 / PC10"
+				(name "A41 / PD0"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7036,7 +7036,7 @@
 			(pin bidirectional line
 				(at -27.94 -22.86 0)
 				(length 5.08)
-				(name "A42 / PA15"
+				(name "A42 / PC12"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7054,7 +7054,7 @@
 			(pin bidirectional line
 				(at -27.94 -27.94 0)
 				(length 5.08)
-				(name "A43 / PA14"
+				(name "A43 / PC11"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7072,7 +7072,7 @@
 			(pin bidirectional line
 				(at -27.94 -33.02 0)
 				(length 5.08)
-				(name "A44 / PA11"
+				(name "A44 / PC10"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7090,7 +7090,7 @@
 			(pin bidirectional line
 				(at -27.94 -38.1 0)
 				(length 5.08)
-				(name "A45 / PA12"
+				(name "A45 / PA15"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7108,7 +7108,7 @@
 			(pin bidirectional line
 				(at -27.94 -43.18 0)
 				(length 5.08)
-				(name "A46 / PA13"
+				(name "A46 / PA14"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7126,7 +7126,7 @@
 			(pin power_in line
 				(at -27.94 -48.26 0)
 				(length 5.08)
-				(name "A47 / 3V3"
+				(name "A47 / +3V3"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7144,7 +7144,7 @@
 			(pin power_in line
 				(at -27.94 -53.34 0)
 				(length 5.08)
-				(name "A48 / 5V"
+				(name "A48 / +5V_SYS"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7180,7 +7180,7 @@
 			(pin bidirectional line
 				(at 27.94 58.42 180)
 				(length 5.08)
-				(name "B26 / PB12"
+				(name "B26 / PD8"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7198,7 +7198,7 @@
 			(pin bidirectional line
 				(at 27.94 53.34 180)
 				(length 5.08)
-				(name "B27 / PH5"
+				(name "B27 / PD9"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7216,7 +7216,7 @@
 			(pin bidirectional line
 				(at 27.94 48.26 180)
 				(length 5.08)
-				(name "B28 / PB13"
+				(name "B28 / PD10"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7234,7 +7234,7 @@
 			(pin bidirectional line
 				(at 27.94 43.18 180)
 				(length 5.08)
-				(name "B29 / PB14"
+				(name "B29 / PD11"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7252,7 +7252,7 @@
 			(pin bidirectional line
 				(at 27.94 38.1 180)
 				(length 5.08)
-				(name "B30 / PB15"
+				(name "B30 / PD12"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7270,7 +7270,7 @@
 			(pin bidirectional line
 				(at 27.94 33.02 180)
 				(length 5.08)
-				(name "B31 / PD8"
+				(name "B31 / PD13"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7288,7 +7288,7 @@
 			(pin bidirectional line
 				(at 27.94 27.94 180)
 				(length 5.08)
-				(name "B32 / PD9"
+				(name "B32 / PD14"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7306,7 +7306,7 @@
 			(pin bidirectional line
 				(at 27.94 22.86 180)
 				(length 5.08)
-				(name "B33 / PD10"
+				(name "B33 / PD15"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7324,7 +7324,7 @@
 			(pin bidirectional line
 				(at 27.94 17.78 180)
 				(length 5.08)
-				(name "B34 / PD11"
+				(name "B34 / PC6"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7342,7 +7342,7 @@
 			(pin bidirectional line
 				(at 27.94 12.7 180)
 				(length 5.08)
-				(name "B35 / PD12"
+				(name "B35 / PC7"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7360,7 +7360,7 @@
 			(pin bidirectional line
 				(at 27.94 7.62 180)
 				(length 5.08)
-				(name "B36 / PD13"
+				(name "B36 / PC8"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7378,7 +7378,7 @@
 			(pin bidirectional line
 				(at 27.94 2.54 180)
 				(length 5.08)
-				(name "B37 / PD14"
+				(name "B37 / PC9"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7396,7 +7396,7 @@
 			(pin bidirectional line
 				(at 27.94 -2.54 180)
 				(length 5.08)
-				(name "B38 / PH1"
+				(name "B38 / PA8"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7414,7 +7414,7 @@
 			(pin bidirectional line
 				(at 27.94 -7.62 180)
 				(length 5.08)
-				(name "B39 / PD15"
+				(name "B39 / PA9"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7432,7 +7432,7 @@
 			(pin bidirectional line
 				(at 27.94 -12.7 180)
 				(length 5.08)
-				(name "B40 / PC6"
+				(name "B40 / PA10"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7450,7 +7450,7 @@
 			(pin bidirectional line
 				(at 27.94 -17.78 180)
 				(length 5.08)
-				(name "B41 / PC7"
+				(name "B41 / PA11"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7468,7 +7468,7 @@
 			(pin bidirectional line
 				(at 27.94 -22.86 180)
 				(length 5.08)
-				(name "B42 / PC8"
+				(name "B42 / PA12"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7486,7 +7486,7 @@
 			(pin bidirectional line
 				(at 27.94 -27.94 180)
 				(length 5.08)
-				(name "B43 / PC9"
+				(name "B43 / PA13"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7504,7 +7504,7 @@
 			(pin bidirectional line
 				(at 27.94 -33.02 180)
 				(length 5.08)
-				(name "B44 / PA8"
+				(name "B44 / PH3"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7522,7 +7522,7 @@
 			(pin bidirectional line
 				(at 27.94 -38.1 180)
 				(length 5.08)
-				(name "B45 / PA9"
+				(name "B45 / NC"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7540,7 +7540,7 @@
 			(pin bidirectional line
 				(at 27.94 -43.18 180)
 				(length 5.08)
-				(name "B46 / PA10"
+				(name "B46 / NC"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7558,7 +7558,7 @@
 			(pin power_in line
 				(at 27.94 -48.26 180)
 				(length 5.08)
-				(name "B47 / 3V3"
+				(name "B47 / +3V3"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -7576,7 +7576,7 @@
 			(pin power_in line
 				(at 27.94 -53.34 180)
 				(length 5.08)
-				(name "B48 / 5V"
+				(name "B48 / +5V_SYS"
 					(effects
 						(font
 							(size 1.0 1.0)

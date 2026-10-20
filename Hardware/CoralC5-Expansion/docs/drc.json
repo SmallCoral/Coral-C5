@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/drc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-10-19T21:20:09",
+    "date": "2026-10-20T11:41:23",
     "ignored_checks": [
         {
             "description": "Footprint has no courtyard defined",
@@ -28,7 +28,7 @@
         "error",
         "warning"
     ],
-    "kicad_version": "10.0.6",
+    "kicad_version": "10.0.5",
     "schematic_parity": [],
     "source": "CoralC5-Expansion.kicad_pcb",
     "unconnected_items": [
@@ -849,12 +849,12 @@
                     "uuid": "9b30dfd1-d9a7-4104-b7b9-2b32e317809a"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A42 [PA15]",
+                    "description": "F.Cu 上 J14 的焊盘 A45 [PA15]",
                     "pos": {
-                        "x": 118.0,
+                        "x": 121.0,
                         "y": 55.025
                     },
-                    "uuid": "229cf57f-3edb-45f9-b14a-ee0388593f36"
+                    "uuid": "4fef4148-3e63-4e8e-a7c8-b09dc99a6d21"
                 }
             ],
             "severity": "error",
@@ -864,12 +864,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A42 [PA15]",
+                    "description": "F.Cu 上 J14 的焊盘 A45 [PA15]",
                     "pos": {
-                        "x": 118.0,
+                        "x": 121.0,
                         "y": 55.025
                     },
-                    "uuid": "229cf57f-3edb-45f9-b14a-ee0388593f36"
+                    "uuid": "4fef4148-3e63-4e8e-a7c8-b09dc99a6d21"
                 },
                 {
                     "description": "J9 的PTH 焊盘 2 [PA15]",
@@ -1033,12 +1033,12 @@
                     "uuid": "68417df8-fd27-4fd9-bb3c-e911f1760754"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A46 [PA13]",
+                    "description": "F.Cu 上 J14 的焊盘 B43 [PA13]",
                     "pos": {
-                        "x": 122.0,
-                        "y": 55.025
+                        "x": 119.0,
+                        "y": 62.225
                     },
-                    "uuid": "41903832-8d3c-44d9-8144-8239c58f87e3"
+                    "uuid": "2505b7f4-d23e-4aab-9a26-252b9ffa3210"
                 }
             ],
             "severity": "error",
@@ -1071,12 +1071,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A43 [PA14]",
+                    "description": "F.Cu 上 J14 的焊盘 A46 [PA14]",
                     "pos": {
-                        "x": 119.0,
+                        "x": 122.0,
                         "y": 55.025
                     },
-                    "uuid": "50a2aa36-4f24-4636-a579-2a3a188112b2"
+                    "uuid": "41903832-8d3c-44d9-8144-8239c58f87e3"
                 },
                 {
                     "description": "J9 的PTH 焊盘 1 [PA14]",
@@ -1102,12 +1102,12 @@
                     "uuid": "ac1ec6a4-eba7-4e23-80d9-63939f56f192"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A43 [PA14]",
+                    "description": "F.Cu 上 J14 的焊盘 A46 [PA14]",
                     "pos": {
-                        "x": 119.0,
+                        "x": 122.0,
                         "y": 55.025
                     },
-                    "uuid": "50a2aa36-4f24-4636-a579-2a3a188112b2"
+                    "uuid": "41903832-8d3c-44d9-8144-8239c58f87e3"
                 }
             ],
             "severity": "error",
@@ -3325,12 +3325,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A41 [PC10]",
+                    "description": "F.Cu 上 J14 的焊盘 A44 [PC10]",
                     "pos": {
-                        "x": 117.0,
+                        "x": 120.0,
                         "y": 55.025
                     },
-                    "uuid": "caa54752-7739-44c8-a27a-5ce3deb4b35c"
+                    "uuid": "923df3c3-4499-49a1-870f-60e4fe9f4a15"
                 },
                 {
                     "description": "J9 的PTH 焊盘 3 [PC10]",
@@ -3356,12 +3356,12 @@
                     "uuid": "11a537a1-39be-4967-8157-2556889c62c2"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A41 [PC10]",
+                    "description": "F.Cu 上 J14 的焊盘 A44 [PC10]",
                     "pos": {
-                        "x": 117.0,
+                        "x": 120.0,
                         "y": 55.025
                     },
-                    "uuid": "caa54752-7739-44c8-a27a-5ce3deb4b35c"
+                    "uuid": "923df3c3-4499-49a1-870f-60e4fe9f4a15"
                 }
             ],
             "severity": "error",
@@ -3900,12 +3900,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B32 [PD9]",
+                    "description": "F.Cu 上 J14 的焊盘 B27 [PD9]",
                     "pos": {
-                        "x": 108.0,
+                        "x": 103.0,
                         "y": 62.225
                     },
-                    "uuid": "8d354450-b7be-4fd1-91ff-d148360d87a7"
+                    "uuid": "7f2c6cf5-caa4-42ae-9059-30e9be57ef3b"
                 },
                 {
                     "description": "F.Cu 上 R36 的焊盘 1 [PD9]",
@@ -4069,12 +4069,12 @@
                     "uuid": "099893ac-fb6e-409b-8778-29d1ea86fd41"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A40 [PC11]",
+                    "description": "F.Cu 上 J14 的焊盘 A43 [PC11]",
                     "pos": {
-                        "x": 116.0,
+                        "x": 119.0,
                         "y": 55.025
                     },
-                    "uuid": "c7ec0cac-d951-4bff-bc61-ccacd4509f5b"
+                    "uuid": "50a2aa36-4f24-4636-a579-2a3a188112b2"
                 }
             ],
             "severity": "error",
@@ -4084,12 +4084,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A40 [PC11]",
+                    "description": "F.Cu 上 J14 的焊盘 A43 [PC11]",
                     "pos": {
-                        "x": 116.0,
+                        "x": 119.0,
                         "y": 55.025
                     },
-                    "uuid": "c7ec0cac-d951-4bff-bc61-ccacd4509f5b"
+                    "uuid": "50a2aa36-4f24-4636-a579-2a3a188112b2"
                 },
                 {
                     "description": "J9 的PTH 焊盘 4 [PC11]",
@@ -4138,12 +4138,12 @@
                     "uuid": "0dfa1c85-d6d3-4681-92a8-6f5382276d5d"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A5 [PA1]",
+                    "description": "F.Cu 上 J14 的焊盘 A3 [PA1]",
                     "pos": {
-                        "x": 79.0,
+                        "x": 77.0,
                         "y": 55.025
                     },
-                    "uuid": "b11930f0-d706-4afe-b00e-17c5b36cb712"
+                    "uuid": "0ab9b44e-b25f-4171-97ae-0eb80718b7dd"
                 }
             ],
             "severity": "error",
@@ -4268,20 +4268,20 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A27 [PH4]",
+                    "description": "F.Cu 上 J14 的焊盘 A7 [PH4]",
                     "pos": {
-                        "x": 103.0,
+                        "x": 81.0,
                         "y": 55.025
                     },
-                    "uuid": "a92cfbd4-76a7-4e1d-8572-6c5629b6ef91"
+                    "uuid": "206fa54b-e5e0-4681-b4ba-34105ac6d929"
                 },
                 {
-                    "description": "F.Cu 上 J7 的焊盘 10 [PH4]",
+                    "description": "J9 的PTH 焊盘 39 [PH4]",
                     "pos": {
-                        "x": 104.145,
-                        "y": 127.31
+                        "x": 59.725001,
+                        "y": 118.055001
                     },
-                    "uuid": "cbd6159b-7ed5-4994-ba09-4f8e58106981"
+                    "uuid": "0f7caebe-a9ca-44a1-9480-b3a22d82c4c4"
                 }
             ],
             "severity": "error",
@@ -4682,12 +4682,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B10 [PC5]",
+                    "description": "F.Cu 上 J14 的焊盘 B8 [PC5]",
                     "pos": {
-                        "x": 84.0,
+                        "x": 82.0,
                         "y": 62.225
                     },
-                    "uuid": "995a12f5-217c-4af5-ae17-328a64da4062"
+                    "uuid": "243baa10-a365-4d54-a7ed-111621937835"
                 },
                 {
                     "description": "F.Cu 上 R11 的焊盘 2 [PC5]",
@@ -4751,12 +4751,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B9 [PC4]",
+                    "description": "F.Cu 上 J14 的焊盘 B7 [PC4]",
                     "pos": {
-                        "x": 83.0,
+                        "x": 81.0,
                         "y": 62.225
                     },
-                    "uuid": "553849d2-99c8-4901-9779-0f9361ca57a7"
+                    "uuid": "ef1e4a80-6a01-48f6-bd2e-9fa1cb509279"
                 },
                 {
                     "description": "F.Cu 上 R10 的焊盘 2 [PC4]",
@@ -4843,12 +4843,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B8 [PA7]",
+                    "description": "F.Cu 上 J14 的焊盘 B6 [PA7]",
                     "pos": {
-                        "x": 82.0,
+                        "x": 80.0,
                         "y": 62.225
                     },
-                    "uuid": "243baa10-a365-4d54-a7ed-111621937835"
+                    "uuid": "d935ec55-c81a-4c7d-b2f3-d079fb5c20d5"
                 },
                 {
                     "description": "F.Cu 上 R12 的焊盘 2 [PA7]",
@@ -4889,12 +4889,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A4 [PA2]",
+                    "description": "F.Cu 上 J14 的焊盘 A2 [PA2]",
                     "pos": {
-                        "x": 78.0,
+                        "x": 76.0,
                         "y": 55.025
                     },
-                    "uuid": "3d15b4aa-66f5-4993-a8ea-5bb075d9408d"
+                    "uuid": "b67408fb-0e86-45c7-b07d-92dc06f0985b"
                 },
                 {
                     "description": "F.Cu 上 R14 的焊盘 2 [PA2]",
@@ -4966,12 +4966,12 @@
                     "uuid": "9ac12c41-7513-4d26-b4bc-727c02f6b599"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A9 [PC1]",
+                    "description": "F.Cu 上 J14 的焊盘 A10 [PC1]",
                     "pos": {
-                        "x": 83.0,
+                        "x": 84.0,
                         "y": 55.025
                     },
-                    "uuid": "d888e319-3665-4ca4-b72b-0c9c0df29768"
+                    "uuid": "0206ec04-b32e-45b1-9c8a-1ceb24131b15"
                 }
             ],
             "severity": "error",
@@ -5035,12 +5035,12 @@
                     "uuid": "c34f5b38-fef1-4fb7-bee7-9c42d30a0460"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A20 [PE1]",
+                    "description": "F.Cu 上 J14 的焊盘 A24 [PE1]",
                     "pos": {
-                        "x": 96.0,
+                        "x": 100.0,
                         "y": 55.025
                     },
-                    "uuid": "f6a4af5b-e9bb-402c-a906-5e354484c217"
+                    "uuid": "dbbd1915-fc9a-4f16-9c90-c2809b16475b"
                 }
             ],
             "severity": "error",
@@ -5104,12 +5104,12 @@
                     "uuid": "87a22547-9880-41b9-95f3-e0db760dccd6"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A21 [PE0]",
+                    "description": "F.Cu 上 J14 的焊盘 A25 [PE0]",
                     "pos": {
-                        "x": 97.0,
+                        "x": 101.0,
                         "y": 55.025
                     },
-                    "uuid": "34d9fe36-9889-4893-a7cd-18c1783a4e79"
+                    "uuid": "9011f79d-37e6-4396-b879-4c12457eb0ff"
                 }
             ],
             "severity": "error",
@@ -5119,12 +5119,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B28 [PB13]",
+                    "description": "F.Cu 上 J14 的焊盘 B23 [PB13]",
                     "pos": {
-                        "x": 104.0,
+                        "x": 99.0,
                         "y": 62.225
                     },
-                    "uuid": "f2489444-34e2-4dac-a1f5-6117271b20cc"
+                    "uuid": "8f605d35-1627-444b-bf8a-9a4adfc648af"
                 },
                 {
                     "description": "F.Cu 上 U4 的焊盘 16 [PB13]",
@@ -5150,12 +5150,12 @@
                     "uuid": "85df8255-72fa-4062-94b7-528c067cc1c9"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B28 [PB13]",
+                    "description": "F.Cu 上 J14 的焊盘 B23 [PB13]",
                     "pos": {
-                        "x": 104.0,
+                        "x": 99.0,
                         "y": 62.225
                     },
-                    "uuid": "f2489444-34e2-4dac-a1f5-6117271b20cc"
+                    "uuid": "8f605d35-1627-444b-bf8a-9a4adfc648af"
                 }
             ],
             "severity": "error",
@@ -5165,12 +5165,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B26 [PB12]",
+                    "description": "F.Cu 上 J14 的焊盘 B22 [PB12]",
                     "pos": {
-                        "x": 102.0,
+                        "x": 98.0,
                         "y": 62.225
                     },
-                    "uuid": "d2e0297f-9126-4a91-9e1c-0e8520a568ff"
+                    "uuid": "4b0457d0-eff4-43d3-806c-ba0a95a0b59a"
                 },
                 {
                     "description": "F.Cu 上 U4 的焊盘 17 [PB12]",
@@ -5196,12 +5196,12 @@
                     "uuid": "a05b26b0-9107-42cc-b3c9-2642cf2b7083"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B26 [PB12]",
+                    "description": "F.Cu 上 J14 的焊盘 B22 [PB12]",
                     "pos": {
-                        "x": 102.0,
+                        "x": 98.0,
                         "y": 62.225
                     },
-                    "uuid": "d2e0297f-9126-4a91-9e1c-0e8520a568ff"
+                    "uuid": "4b0457d0-eff4-43d3-806c-ba0a95a0b59a"
                 }
             ],
             "severity": "error",
@@ -5211,12 +5211,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B30 [PB15]",
+                    "description": "F.Cu 上 J14 的焊盘 B25 [PB15]",
                     "pos": {
-                        "x": 106.0,
+                        "x": 101.0,
                         "y": 62.225
                     },
-                    "uuid": "b8f69897-b618-419c-80ee-c36b159d3ce9"
+                    "uuid": "758130a8-2f4a-4835-955b-fa4d35adc4f3"
                 },
                 {
                     "description": "F.Cu 上 U4 的焊盘 18 [PB15]",
@@ -5242,12 +5242,12 @@
                     "uuid": "edd1e5ec-1c70-4136-ba75-2036a8a9b03c"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B30 [PB15]",
+                    "description": "F.Cu 上 J14 的焊盘 B25 [PB15]",
                     "pos": {
-                        "x": 106.0,
+                        "x": 101.0,
                         "y": 62.225
                     },
-                    "uuid": "b8f69897-b618-419c-80ee-c36b159d3ce9"
+                    "uuid": "758130a8-2f4a-4835-955b-fa4d35adc4f3"
                 }
             ],
             "severity": "error",
@@ -5587,12 +5587,12 @@
                     "uuid": "8913f872-b8e0-42d5-81c6-111706d7c28a"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A33 [PD4]",
+                    "description": "F.Cu 上 J14 的焊盘 A37 [PD4]",
                     "pos": {
-                        "x": 109.0,
+                        "x": 113.0,
                         "y": 55.025
                     },
-                    "uuid": "a4765cdb-82a4-4d5f-9a66-4cb16839103d"
+                    "uuid": "a3b76f62-fe8c-4e0e-ae16-1fa9d2a2a7a7"
                 }
             ],
             "severity": "error",
@@ -5602,12 +5602,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B3 [VREF_MCU]",
+                    "description": "F.Cu 上 J14 的焊盘 A6 [VREF_MCU]",
                     "pos": {
-                        "x": 77.0,
-                        "y": 62.225
+                        "x": 80.0,
+                        "y": 55.025
                     },
-                    "uuid": "22ee1e42-606b-4881-b695-d362c27b7f63"
+                    "uuid": "87986bb6-f60a-4ea6-ad25-adde237074d4"
                 },
                 {
                     "description": "F.Cu 上 TP6 的焊盘 1 [VREF_MCU]",
@@ -5625,43 +5625,20 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B31 [PD8]",
-                    "pos": {
-                        "x": 107.0,
-                        "y": 62.225
-                    },
-                    "uuid": "e2858c26-637f-4ad9-971b-cba5663e2d66"
-                },
-                {
-                    "description": "F.Cu 上 R35 的焊盘 1 [PD8]",
-                    "pos": {
-                        "x": 111.175,
-                        "y": 83.0
-                    },
-                    "uuid": "1599511b-b586-49c2-a1be-c73e041b34d9"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 R35 的焊盘 1 [PD8]",
-                    "pos": {
-                        "x": 111.175,
-                        "y": 83.0
-                    },
-                    "uuid": "1599511b-b586-49c2-a1be-c73e041b34d9"
-                },
-                {
                     "description": "J6 的PTH 焊盘 3 [PD8]",
                     "pos": {
                         "x": 103.0,
                         "y": 104.730001
                     },
                     "uuid": "39c2f0e6-2130-4f25-8108-6224c26495e4"
+                },
+                {
+                    "description": "F.Cu 上 R35 的焊盘 1 [PD8]",
+                    "pos": {
+                        "x": 111.175,
+                        "y": 83.0
+                    },
+                    "uuid": "1599511b-b586-49c2-a1be-c73e041b34d9"
                 }
             ],
             "severity": "error",
@@ -5678,6 +5655,21 @@
                     },
                     "uuid": "1599511b-b586-49c2-a1be-c73e041b34d9"
                 },
+                {
+                    "description": "F.Cu 上 J14 的焊盘 B26 [PD8]",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 62.225
+                    },
+                    "uuid": "d2e0297f-9126-4a91-9e1c-0e8520a568ff"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
                 {
                     "description": "J8 的PTH 焊盘 19 [PD8]",
                     "pos": {
@@ -5685,29 +5677,14 @@
                         "y": 92.655001
                     },
                     "uuid": "aad445fd-81b6-4255-91ed-0b8850affe5a"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 J14 的焊盘 A2 [NRST]",
-                    "pos": {
-                        "x": 76.0,
-                        "y": 55.025
-                    },
-                    "uuid": "b67408fb-0e86-45c7-b07d-92dc06f0985b"
                 },
                 {
-                    "description": "F.Cu 上 TP5 的焊盘 1 [NRST]",
+                    "description": "F.Cu 上 R35 的焊盘 1 [PD8]",
                     "pos": {
-                        "x": 98.0,
-                        "y": 85.0
+                        "x": 111.175,
+                        "y": 83.0
                     },
-                    "uuid": "891ba130-a171-4f70-9ef3-86df1792e931"
+                    "uuid": "1599511b-b586-49c2-a1be-c73e041b34d9"
                 }
             ],
             "severity": "error",
@@ -5725,12 +5702,35 @@
                     "uuid": "2ba69ea5-46eb-4cd9-967f-ce4364f9b36a"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A6 [PA0]",
+                    "description": "F.Cu 上 J14 的焊盘 A4 [PA0]",
                     "pos": {
-                        "x": 80.0,
+                        "x": 78.0,
                         "y": 55.025
                     },
-                    "uuid": "87986bb6-f60a-4ea6-ad25-adde237074d4"
+                    "uuid": "3d15b4aa-66f5-4993-a8ea-5bb075d9408d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "J9 的PTH 焊盘 40 [PH5]",
+                    "pos": {
+                        "x": 62.265001,
+                        "y": 118.055001
+                    },
+                    "uuid": "80a174c6-ba69-452b-a6da-01e8c5381c77"
+                },
+                {
+                    "description": "F.Cu 上 J14 的焊盘 A5 [PH5]",
+                    "pos": {
+                        "x": 79.0,
+                        "y": 55.025
+                    },
+                    "uuid": "b11930f0-d706-4afe-b00e-17c5b36cb712"
                 }
             ],
             "severity": "error",
@@ -5748,12 +5748,12 @@
                     "uuid": "deee2f5c-b803-4af9-af6c-de32a76bd2c2"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A7 [PC3]",
+                    "description": "F.Cu 上 J14 的焊盘 A8 [PC3]",
                     "pos": {
-                        "x": 81.0,
+                        "x": 82.0,
                         "y": 55.025
                     },
-                    "uuid": "206fa54b-e5e0-4681-b4ba-34105ac6d929"
+                    "uuid": "492d3d25-3368-4b22-894a-d3ce3e14f1cc"
                 }
             ],
             "severity": "error",
@@ -5771,12 +5771,12 @@
                     "uuid": "819913f4-e457-48cf-b5f3-3114086bff9e"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A8 [PC2]",
+                    "description": "F.Cu 上 J14 的焊盘 A9 [PC2]",
                     "pos": {
-                        "x": 82.0,
+                        "x": 83.0,
                         "y": 55.025
                     },
-                    "uuid": "492d3d25-3368-4b22-894a-d3ce3e14f1cc"
+                    "uuid": "d888e319-3665-4ca4-b72b-0c9c0df29768"
                 }
             ],
             "severity": "error",
@@ -5794,12 +5794,81 @@
                     "uuid": "1c3c43a8-dc3c-4a4f-8777-8b61da2d4803"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A10 [PC0]",
+                    "description": "F.Cu 上 J14 的焊盘 A11 [PC0]",
                     "pos": {
-                        "x": 84.0,
+                        "x": 85.0,
                         "y": 55.025
                     },
-                    "uuid": "0206ec04-b32e-45b1-9c8a-1ceb24131b15"
+                    "uuid": "977a72a2-c929-4159-b024-961491e23026"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 J14 的焊盘 A12 [NRST]",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 55.025
+                    },
+                    "uuid": "c8a5240f-d7bf-4345-8ad1-c4655840d263"
+                },
+                {
+                    "description": "F.Cu 上 TP5 的焊盘 1 [NRST]",
+                    "pos": {
+                        "x": 98.0,
+                        "y": 85.0
+                    },
+                    "uuid": "891ba130-a171-4f70-9ef3-86df1792e931"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "J9 的PTH 焊盘 34 [PH1_EDGE]",
+                    "pos": {
+                        "x": 62.265001,
+                        "y": 110.435001
+                    },
+                    "uuid": "42ff2e5b-6fd5-4f3c-b6b0-6af219b9fde2"
+                },
+                {
+                    "description": "F.Cu 上 J14 的焊盘 A13 [PH1_EDGE]",
+                    "pos": {
+                        "x": 89.0,
+                        "y": 55.025
+                    },
+                    "uuid": "be9acaa2-253c-4203-b02b-218a74971c11"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "J9 的PTH 焊盘 33 [PH0_EDGE]",
+                    "pos": {
+                        "x": 59.725001,
+                        "y": 110.435001
+                    },
+                    "uuid": "f0ae6858-7c20-4843-82df-2b572214b723"
+                },
+                {
+                    "description": "F.Cu 上 J14 的焊盘 A14 [PH0_EDGE]",
+                    "pos": {
+                        "x": 90.0,
+                        "y": 55.025
+                    },
+                    "uuid": "a63126d4-1342-45cc-ad82-d15cabbfbeef"
                 }
             ],
             "severity": "error",
@@ -5817,12 +5886,12 @@
                     "uuid": "0f49e3eb-b6fa-476e-9415-538a717789d9"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A11 [PC15_EDGE]",
+                    "description": "F.Cu 上 J14 的焊盘 A15 [PC15_EDGE]",
                     "pos": {
-                        "x": 85.0,
+                        "x": 91.0,
                         "y": 55.025
                     },
-                    "uuid": "977a72a2-c929-4159-b024-961491e23026"
+                    "uuid": "ffa4fe5a-08ce-4610-a5a8-bc4cd4bf8bf4"
                 }
             ],
             "severity": "error",
@@ -5840,12 +5909,12 @@
                     "uuid": "fb8c41e1-21c2-427b-97a6-bda8c148653f"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A12 [PC14_EDGE]",
+                    "description": "F.Cu 上 J14 的焊盘 A16 [PC14_EDGE]",
                     "pos": {
-                        "x": 88.0,
+                        "x": 92.0,
                         "y": 55.025
                     },
-                    "uuid": "c8a5240f-d7bf-4345-8ad1-c4655840d263"
+                    "uuid": "30e64cbe-f1b4-405c-9301-019c56b95eb1"
                 }
             ],
             "severity": "error",
@@ -5863,127 +5932,12 @@
                     "uuid": "e8ab2b13-70f8-4841-8112-ea43cf5bb5da"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A13 [PC13]",
-                    "pos": {
-                        "x": 89.0,
-                        "y": 55.025
-                    },
-                    "uuid": "be9acaa2-253c-4203-b02b-218a74971c11"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "J9 的PTH 焊盘 28 [PE6]",
-                    "pos": {
-                        "x": 62.265001,
-                        "y": 102.815001
-                    },
-                    "uuid": "e36b4c48-711c-4946-8996-90256a2c61a8"
-                },
-                {
-                    "description": "F.Cu 上 J14 的焊盘 A14 [PE6]",
-                    "pos": {
-                        "x": 90.0,
-                        "y": 55.025
-                    },
-                    "uuid": "a63126d4-1342-45cc-ad82-d15cabbfbeef"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "J9 的PTH 焊盘 27 [PE5]",
-                    "pos": {
-                        "x": 59.725001,
-                        "y": 102.815001
-                    },
-                    "uuid": "f609eae6-4114-40ef-ad35-903a31697102"
-                },
-                {
-                    "description": "F.Cu 上 J14 的焊盘 A15 [PE5]",
-                    "pos": {
-                        "x": 91.0,
-                        "y": 55.025
-                    },
-                    "uuid": "ffa4fe5a-08ce-4610-a5a8-bc4cd4bf8bf4"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "J9 的PTH 焊盘 26 [PE4]",
-                    "pos": {
-                        "x": 62.265001,
-                        "y": 100.275001
-                    },
-                    "uuid": "e99962c8-bd63-4561-9502-2c732214f8c9"
-                },
-                {
-                    "description": "F.Cu 上 J14 的焊盘 A16 [PE4]",
-                    "pos": {
-                        "x": 92.0,
-                        "y": 55.025
-                    },
-                    "uuid": "30e64cbe-f1b4-405c-9301-019c56b95eb1"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "J9 的PTH 焊盘 25 [PE3]",
-                    "pos": {
-                        "x": 59.725001,
-                        "y": 100.275001
-                    },
-                    "uuid": "1aeba10b-ff02-4389-99f9-ed506fad9305"
-                },
-                {
-                    "description": "F.Cu 上 J14 的焊盘 A17 [PE3]",
+                    "description": "F.Cu 上 J14 的焊盘 A17 [PC13]",
                     "pos": {
                         "x": 93.0,
                         "y": 55.025
                     },
                     "uuid": "b23127db-6042-4992-8de2-666112c7fd8b"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "J9 的PTH 焊盘 24 [PE2]",
-                    "pos": {
-                        "x": 62.265001,
-                        "y": 97.735001
-                    },
-                    "uuid": "5ce25ca1-2668-4eab-947e-ef6d14accd6a"
-                },
-                {
-                    "description": "F.Cu 上 J14 的焊盘 A18 [PE2]",
-                    "pos": {
-                        "x": 94.0,
-                        "y": 55.025
-                    },
-                    "uuid": "2a94ee99-910a-485c-9a33-9483f6326eb0"
                 }
             ],
             "severity": "error",
@@ -6001,12 +5955,127 @@
                     "uuid": "f27a2164-1d19-4d96-8155-47054d538262"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A19 [PH15]",
+                    "description": "F.Cu 上 J14 的焊盘 A18 [PH15]",
+                    "pos": {
+                        "x": 94.0,
+                        "y": 55.025
+                    },
+                    "uuid": "2a94ee99-910a-485c-9a33-9483f6326eb0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "J9 的PTH 焊盘 28 [PE6]",
+                    "pos": {
+                        "x": 62.265001,
+                        "y": 102.815001
+                    },
+                    "uuid": "e36b4c48-711c-4946-8996-90256a2c61a8"
+                },
+                {
+                    "description": "F.Cu 上 J14 的焊盘 A19 [PE6]",
                     "pos": {
                         "x": 95.0,
                         "y": 55.025
                     },
                     "uuid": "757b97f3-b752-43a7-8d32-940b2ea2a171"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "J9 的PTH 焊盘 27 [PE5]",
+                    "pos": {
+                        "x": 59.725001,
+                        "y": 102.815001
+                    },
+                    "uuid": "f609eae6-4114-40ef-ad35-903a31697102"
+                },
+                {
+                    "description": "F.Cu 上 J14 的焊盘 A20 [PE5]",
+                    "pos": {
+                        "x": 96.0,
+                        "y": 55.025
+                    },
+                    "uuid": "f6a4af5b-e9bb-402c-a906-5e354484c217"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "J9 的PTH 焊盘 26 [PE4]",
+                    "pos": {
+                        "x": 62.265001,
+                        "y": 100.275001
+                    },
+                    "uuid": "e99962c8-bd63-4561-9502-2c732214f8c9"
+                },
+                {
+                    "description": "F.Cu 上 J14 的焊盘 A21 [PE4]",
+                    "pos": {
+                        "x": 97.0,
+                        "y": 55.025
+                    },
+                    "uuid": "34d9fe36-9889-4893-a7cd-18c1783a4e79"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "J9 的PTH 焊盘 25 [PE3]",
+                    "pos": {
+                        "x": 59.725001,
+                        "y": 100.275001
+                    },
+                    "uuid": "1aeba10b-ff02-4389-99f9-ed506fad9305"
+                },
+                {
+                    "description": "F.Cu 上 J14 的焊盘 A22 [PE3]",
+                    "pos": {
+                        "x": 98.0,
+                        "y": 55.025
+                    },
+                    "uuid": "a4d63e4c-5eca-4332-aaba-65a19f5a4960"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "J9 的PTH 焊盘 24 [PE2]",
+                    "pos": {
+                        "x": 62.265001,
+                        "y": 97.735001
+                    },
+                    "uuid": "5ce25ca1-2668-4eab-947e-ef6d14accd6a"
+                },
+                {
+                    "description": "F.Cu 上 J14 的焊盘 A23 [PE2]",
+                    "pos": {
+                        "x": 99.0,
+                        "y": 55.025
+                    },
+                    "uuid": "e8ceb254-317b-4d87-870d-521d22bfb138"
                 }
             ],
             "severity": "error",
@@ -6024,12 +6093,12 @@
                     "uuid": "cc6c3f68-7a5d-429e-8d7d-a469250e0adf"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A22 [PB9]",
+                    "description": "F.Cu 上 J14 的焊盘 A26 [PB9]",
                     "pos": {
-                        "x": 98.0,
+                        "x": 102.0,
                         "y": 55.025
                     },
-                    "uuid": "a4d63e4c-5eca-4332-aaba-65a19f5a4960"
+                    "uuid": "3dafeb36-e252-40f5-816c-0e6d9fe1ad43"
                 }
             ],
             "severity": "error",
@@ -6047,12 +6116,35 @@
                     "uuid": "7d4010a7-f212-42c7-bc9d-db57d7b16cfa"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A23 [PB8]",
+                    "description": "F.Cu 上 J14 的焊盘 A27 [PB8]",
                     "pos": {
-                        "x": 99.0,
+                        "x": 103.0,
                         "y": 55.025
                     },
-                    "uuid": "e8ceb254-317b-4d87-870d-521d22bfb138"
+                    "uuid": "a92cfbd4-76a7-4e1d-8572-6c5629b6ef91"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "J9 的PTH 焊盘 19 [PH2]",
+                    "pos": {
+                        "x": 59.725001,
+                        "y": 92.655001
+                    },
+                    "uuid": "2c9b2606-e2b8-4686-b39c-ccb7266673f4"
+                },
+                {
+                    "description": "F.Cu 上 J14 的焊盘 A28 [PH2]",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 55.025
+                    },
+                    "uuid": "8325fa6a-7677-4b84-a759-ed19e010beb2"
                 }
             ],
             "severity": "error",
@@ -6070,12 +6162,12 @@
                     "uuid": "a1bc8f5a-d6fe-4cb6-bc31-3845ddfa80c8"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A24 [PB7]",
+                    "description": "F.Cu 上 J14 的焊盘 A29 [PB7]",
                     "pos": {
-                        "x": 100.0,
+                        "x": 105.0,
                         "y": 55.025
                     },
-                    "uuid": "dbbd1915-fc9a-4f16-9c90-c2809b16475b"
+                    "uuid": "b8b0bc19-dd2a-46d5-816a-e26a952d337e"
                 }
             ],
             "severity": "error",
@@ -6093,12 +6185,12 @@
                     "uuid": "684e125d-284b-4aa1-913d-04106581df43"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A25 [PB6]",
+                    "description": "F.Cu 上 J14 的焊盘 A30 [PB6]",
                     "pos": {
-                        "x": 101.0,
+                        "x": 106.0,
                         "y": 55.025
                     },
-                    "uuid": "9011f79d-37e6-4396-b879-4c12457eb0ff"
+                    "uuid": "6f8e71f5-a624-414c-86cc-8ffc454cb409"
                 }
             ],
             "severity": "error",
@@ -6116,12 +6208,12 @@
                     "uuid": "36076515-5501-44f1-97d1-5498187600b4"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A26 [PB5]",
+                    "description": "F.Cu 上 J14 的焊盘 A31 [PB5]",
                     "pos": {
-                        "x": 102.0,
+                        "x": 107.0,
                         "y": 55.025
                     },
-                    "uuid": "3dafeb36-e252-40f5-816c-0e6d9fe1ad43"
+                    "uuid": "b46e50c1-f7d7-4952-92c8-51ffc2c5e053"
                 }
             ],
             "severity": "error",
@@ -6139,12 +6231,12 @@
                     "uuid": "2470e882-414a-4414-847d-ceb1a629bf9f"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A28 [PB4]",
+                    "description": "F.Cu 上 J14 的焊盘 A32 [PB4]",
                     "pos": {
-                        "x": 104.0,
+                        "x": 108.0,
                         "y": 55.025
                     },
-                    "uuid": "8325fa6a-7677-4b84-a759-ed19e010beb2"
+                    "uuid": "a56403a6-f656-4fc6-aed0-9f3f6b5811da"
                 }
             ],
             "severity": "error",
@@ -6162,12 +6254,12 @@
                     "uuid": "e59a93a9-1229-416d-8cab-5ff636e5ea1f"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A29 [PB3]",
+                    "description": "F.Cu 上 J14 的焊盘 A33 [PB3]",
                     "pos": {
-                        "x": 105.0,
+                        "x": 109.0,
                         "y": 55.025
                     },
-                    "uuid": "b8b0bc19-dd2a-46d5-816a-e26a952d337e"
+                    "uuid": "a4765cdb-82a4-4d5f-9a66-4cb16839103d"
                 }
             ],
             "severity": "error",
@@ -6185,12 +6277,12 @@
                     "uuid": "b0028810-d676-4d0a-b0ed-a96c318a24ab"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A30 [PD7]",
+                    "description": "F.Cu 上 J14 的焊盘 A34 [PD7]",
                     "pos": {
-                        "x": 106.0,
+                        "x": 110.0,
                         "y": 55.025
                     },
-                    "uuid": "6f8e71f5-a624-414c-86cc-8ffc454cb409"
+                    "uuid": "6da4558b-0cc9-4f53-a8de-50f78f68ecec"
                 }
             ],
             "severity": "error",
@@ -6208,12 +6300,12 @@
                     "uuid": "27e05996-d964-468f-b35e-35d17efb2bd5"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A31 [PD6]",
+                    "description": "F.Cu 上 J14 的焊盘 A35 [PD6]",
                     "pos": {
-                        "x": 107.0,
+                        "x": 111.0,
                         "y": 55.025
                     },
-                    "uuid": "b46e50c1-f7d7-4952-92c8-51ffc2c5e053"
+                    "uuid": "70d53337-8192-46e7-873e-6f4e8812308c"
                 }
             ],
             "severity": "error",
@@ -6231,12 +6323,12 @@
                     "uuid": "8c773e90-45a5-41cd-8082-4d68437b1e40"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A32 [PD5]",
+                    "description": "F.Cu 上 J14 的焊盘 A36 [PD5]",
                     "pos": {
-                        "x": 108.0,
+                        "x": 112.0,
                         "y": 55.025
                     },
-                    "uuid": "a56403a6-f656-4fc6-aed0-9f3f6b5811da"
+                    "uuid": "c2b3b85a-aee8-45af-bacf-37329e289206"
                 }
             ],
             "severity": "error",
@@ -6277,12 +6369,12 @@
                     "uuid": "a74319b5-aa88-4d38-a8f6-ce5b27c39dd2"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A34 [PD3]",
+                    "description": "F.Cu 上 J14 的焊盘 A38 [PD3]",
                     "pos": {
-                        "x": 110.0,
+                        "x": 114.0,
                         "y": 55.025
                     },
-                    "uuid": "6da4558b-0cc9-4f53-a8de-50f78f68ecec"
+                    "uuid": "5c76f221-e9aa-4072-abb4-b07fff40d093"
                 }
             ],
             "severity": "error",
@@ -6300,12 +6392,12 @@
                     "uuid": "7a84bb69-062d-427d-bd4e-ba0297409cfc"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A35 [PD2]",
+                    "description": "F.Cu 上 J14 的焊盘 A39 [PD2]",
                     "pos": {
-                        "x": 111.0,
+                        "x": 115.0,
                         "y": 55.025
                     },
-                    "uuid": "70d53337-8192-46e7-873e-6f4e8812308c"
+                    "uuid": "959196f8-faae-4728-99a0-9620dd591a27"
                 }
             ],
             "severity": "error",
@@ -6323,12 +6415,12 @@
                     "uuid": "b51aa0b6-f2c5-4af3-9985-9f125af4ef36"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A36 [PD1]",
+                    "description": "F.Cu 上 J14 的焊盘 A40 [PD1]",
                     "pos": {
-                        "x": 112.0,
+                        "x": 116.0,
                         "y": 55.025
                     },
-                    "uuid": "c2b3b85a-aee8-45af-bacf-37329e289206"
+                    "uuid": "c7ec0cac-d951-4bff-bc61-ccacd4509f5b"
                 }
             ],
             "severity": "error",
@@ -6346,12 +6438,12 @@
                     "uuid": "965791b8-7349-45d5-ae17-9f0ed5b7583a"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A37 [PD0]",
+                    "description": "F.Cu 上 J14 的焊盘 A41 [PD0]",
                     "pos": {
-                        "x": 113.0,
+                        "x": 117.0,
                         "y": 55.025
                     },
-                    "uuid": "a3b76f62-fe8c-4e0e-ae16-1fa9d2a2a7a7"
+                    "uuid": "caa54752-7739-44c8-a27a-5ce3deb4b35c"
                 }
             ],
             "severity": "error",
@@ -6361,35 +6453,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "J9 的PTH 焊盘 33 [PH0_EDGE]",
+                    "description": "F.Cu 上 J14 的焊盘 A42 [PC12]",
                     "pos": {
-                        "x": 59.725001,
-                        "y": 110.435001
-                    },
-                    "uuid": "f0ae6858-7c20-4843-82df-2b572214b723"
-                },
-                {
-                    "description": "F.Cu 上 J14 的焊盘 A38 [PH0_EDGE]",
-                    "pos": {
-                        "x": 114.0,
+                        "x": 118.0,
                         "y": 55.025
                     },
-                    "uuid": "5c76f221-e9aa-4072-abb4-b07fff40d093"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 J14 的焊盘 A39 [PC12]",
-                    "pos": {
-                        "x": 115.0,
-                        "y": 55.025
-                    },
-                    "uuid": "959196f8-faae-4728-99a0-9620dd591a27"
+                    "uuid": "229cf57f-3edb-45f9-b14a-ee0388593f36"
                 },
                 {
                     "description": "J9 的PTH 焊盘 5 [PC12]",
@@ -6415,12 +6484,12 @@
                     "uuid": "e2870877-fc0f-4606-b11e-ab0daabcfed5"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A39 [PC12]",
+                    "description": "F.Cu 上 J14 的焊盘 A42 [PC12]",
                     "pos": {
-                        "x": 115.0,
+                        "x": 118.0,
                         "y": 55.025
                     },
-                    "uuid": "959196f8-faae-4728-99a0-9620dd591a27"
+                    "uuid": "229cf57f-3edb-45f9-b14a-ee0388593f36"
                 }
             ],
             "severity": "error",
@@ -6430,81 +6499,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A44 [PA11]",
-                    "pos": {
-                        "x": 120.0,
-                        "y": 55.025
-                    },
-                    "uuid": "923df3c3-4499-49a1-870f-60e4fe9f4a15"
-                },
-                {
-                    "description": "J8 的PTH 焊盘 4 [PA11]",
-                    "pos": {
-                        "x": 140.265,
-                        "y": 72.335001
-                    },
-                    "uuid": "2f71de4a-6b52-4bda-beba-0e83d54b8d5e"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 J14 的焊盘 A45 [PA12]",
-                    "pos": {
-                        "x": 121.0,
-                        "y": 55.025
-                    },
-                    "uuid": "4fef4148-3e63-4e8e-a7c8-b09dc99a6d21"
-                },
-                {
-                    "description": "J8 的PTH 焊盘 3 [PA12]",
-                    "pos": {
-                        "x": 137.725,
-                        "y": 72.335001
-                    },
-                    "uuid": "30c574c2-031c-4ecc-87bf-f59ab63ec692"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "J9 的PTH 焊盘 19 [PH2]",
-                    "pos": {
-                        "x": 59.725001,
-                        "y": 92.655001
-                    },
-                    "uuid": "2c9b2606-e2b8-4686-b39c-ccb7266673f4"
-                },
-                {
-                    "description": "F.Cu 上 J14 的焊盘 B2 [PH2]",
+                    "description": "F.Cu 上 J14 的焊盘 B2 [PA3]",
                     "pos": {
                         "x": 76.0,
                         "y": 62.225
                     },
                     "uuid": "e8143851-e3ac-4e8b-a53d-929987a84412"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 J14 的焊盘 B4 [PA3]",
-                    "pos": {
-                        "x": 78.0,
-                        "y": 62.225
-                    },
-                    "uuid": "36d93263-45ac-4ecc-9a0d-f3419f436765"
                 },
                 {
                     "description": "J8 的PTH 焊盘 43 [PA3]",
@@ -6522,12 +6522,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B5 [PA4]",
+                    "description": "F.Cu 上 J14 的焊盘 B3 [PA4]",
                     "pos": {
-                        "x": 79.0,
+                        "x": 77.0,
                         "y": 62.225
                     },
-                    "uuid": "95c05bd0-089b-41d9-962b-0f53191713a8"
+                    "uuid": "22ee1e42-606b-4881-b695-d362c27b7f63"
                 },
                 {
                     "description": "J8 的PTH 焊盘 42 [PA4]",
@@ -6545,12 +6545,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B6 [PA5]",
+                    "description": "F.Cu 上 J14 的焊盘 B4 [PA5]",
                     "pos": {
-                        "x": 80.0,
+                        "x": 78.0,
                         "y": 62.225
                     },
-                    "uuid": "d935ec55-c81a-4c7d-b2f3-d079fb5c20d5"
+                    "uuid": "36d93263-45ac-4ecc-9a0d-f3419f436765"
                 },
                 {
                     "description": "J8 的PTH 焊盘 41 [PA5]",
@@ -6568,12 +6568,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B7 [PA6]",
+                    "description": "F.Cu 上 J14 的焊盘 B5 [PA6]",
                     "pos": {
-                        "x": 81.0,
+                        "x": 79.0,
                         "y": 62.225
                     },
-                    "uuid": "ef1e4a80-6a01-48f6-bd2e-9fa1cb509279"
+                    "uuid": "95c05bd0-089b-41d9-962b-0f53191713a8"
                 },
                 {
                     "description": "J8 的PTH 焊盘 40 [PA6]",
@@ -6591,12 +6591,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B11 [PB0]",
+                    "description": "F.Cu 上 J14 的焊盘 B9 [PB0]",
                     "pos": {
-                        "x": 85.0,
+                        "x": 83.0,
                         "y": 62.225
                     },
-                    "uuid": "2d760619-1382-4390-995e-71a6f501c5ab"
+                    "uuid": "553849d2-99c8-4901-9779-0f9361ca57a7"
                 },
                 {
                     "description": "J8 的PTH 焊盘 36 [PB0]",
@@ -6614,12 +6614,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B12 [PB1]",
+                    "description": "F.Cu 上 J14 的焊盘 B10 [PB1]",
                     "pos": {
-                        "x": 88.0,
+                        "x": 84.0,
                         "y": 62.225
                     },
-                    "uuid": "4d1e27e8-55cf-451c-a94c-a82bfeed8703"
+                    "uuid": "995a12f5-217c-4af5-ae17-328a64da4062"
                 },
                 {
                     "description": "J8 的PTH 焊盘 35 [PB1]",
@@ -6637,12 +6637,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B13 [PB2]",
+                    "description": "F.Cu 上 J14 的焊盘 B11 [PB2]",
                     "pos": {
-                        "x": 89.0,
+                        "x": 85.0,
                         "y": 62.225
                     },
-                    "uuid": "3993589f-69f8-4b04-816d-064782958295"
+                    "uuid": "2d760619-1382-4390-995e-71a6f501c5ab"
                 },
                 {
                     "description": "J8 的PTH 焊盘 34 [PB2]",
@@ -6660,12 +6660,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B14 [PE7]",
+                    "description": "F.Cu 上 J14 的焊盘 B12 [PE7]",
                     "pos": {
-                        "x": 90.0,
+                        "x": 88.0,
                         "y": 62.225
                     },
-                    "uuid": "60924dd1-2735-4545-b91c-bfa5104d6d55"
+                    "uuid": "4d1e27e8-55cf-451c-a94c-a82bfeed8703"
                 },
                 {
                     "description": "J8 的PTH 焊盘 33 [PE7]",
@@ -6683,12 +6683,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B15 [PE8]",
+                    "description": "F.Cu 上 J14 的焊盘 B13 [PE8]",
                     "pos": {
-                        "x": 91.0,
+                        "x": 89.0,
                         "y": 62.225
                     },
-                    "uuid": "b1fa95d5-a7f3-492d-b2dd-7e6bfe6f9765"
+                    "uuid": "3993589f-69f8-4b04-816d-064782958295"
                 },
                 {
                     "description": "J8 的PTH 焊盘 32 [PE8]",
@@ -6706,12 +6706,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B16 [PE9]",
+                    "description": "F.Cu 上 J14 的焊盘 B14 [PE9]",
                     "pos": {
-                        "x": 92.0,
+                        "x": 90.0,
                         "y": 62.225
                     },
-                    "uuid": "217b6154-3d3a-42c9-a266-69c8ea520053"
+                    "uuid": "60924dd1-2735-4545-b91c-bfa5104d6d55"
                 },
                 {
                     "description": "J8 的PTH 焊盘 31 [PE9]",
@@ -6729,12 +6729,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B17 [PE10]",
+                    "description": "F.Cu 上 J14 的焊盘 B15 [PE10]",
                     "pos": {
-                        "x": 93.0,
+                        "x": 91.0,
                         "y": 62.225
                     },
-                    "uuid": "86945dad-8e8c-4cea-810f-e8c158355b06"
+                    "uuid": "b1fa95d5-a7f3-492d-b2dd-7e6bfe6f9765"
                 },
                 {
                     "description": "J8 的PTH 焊盘 30 [PE10]",
@@ -6752,12 +6752,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B18 [PE11]",
+                    "description": "F.Cu 上 J14 的焊盘 B16 [PE11]",
                     "pos": {
-                        "x": 94.0,
+                        "x": 92.0,
                         "y": 62.225
                     },
-                    "uuid": "7b24673c-f193-49c0-86a3-5f433321f2fc"
+                    "uuid": "217b6154-3d3a-42c9-a266-69c8ea520053"
                 },
                 {
                     "description": "J8 的PTH 焊盘 29 [PE11]",
@@ -6775,35 +6775,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B19 [PH3]",
+                    "description": "F.Cu 上 J14 的焊盘 B17 [PE12]",
                     "pos": {
-                        "x": 95.0,
+                        "x": 93.0,
                         "y": 62.225
                     },
-                    "uuid": "46e8beec-d6e6-4c47-8931-64e9b8dc68cc"
-                },
-                {
-                    "description": "J8 的PTH 焊盘 1 [PH3]",
-                    "pos": {
-                        "x": 137.725,
-                        "y": 69.795001
-                    },
-                    "uuid": "48e55dc3-6340-4d86-9973-53a541e8d249"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 J14 的焊盘 B20 [PE12]",
-                    "pos": {
-                        "x": 96.0,
-                        "y": 62.225
-                    },
-                    "uuid": "738d56b2-abc7-402e-a999-93048ed34560"
+                    "uuid": "86945dad-8e8c-4cea-810f-e8c158355b06"
                 },
                 {
                     "description": "J8 的PTH 焊盘 28 [PE12]",
@@ -6821,12 +6798,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B21 [PE13]",
+                    "description": "F.Cu 上 J14 的焊盘 B18 [PE13]",
                     "pos": {
-                        "x": 97.0,
+                        "x": 94.0,
                         "y": 62.225
                     },
-                    "uuid": "4649437a-646c-43fc-bd8c-70183619b25b"
+                    "uuid": "7b24673c-f193-49c0-86a3-5f433321f2fc"
                 },
                 {
                     "description": "J8 的PTH 焊盘 27 [PE13]",
@@ -6844,12 +6821,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B22 [PE14]",
+                    "description": "F.Cu 上 J14 的焊盘 B19 [PE14]",
                     "pos": {
-                        "x": 98.0,
+                        "x": 95.0,
                         "y": 62.225
                     },
-                    "uuid": "4b0457d0-eff4-43d3-806c-ba0a95a0b59a"
+                    "uuid": "46e8beec-d6e6-4c47-8931-64e9b8dc68cc"
                 },
                 {
                     "description": "J8 的PTH 焊盘 26 [PE14]",
@@ -6867,12 +6844,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B23 [PE15]",
+                    "description": "F.Cu 上 J14 的焊盘 B20 [PE15]",
                     "pos": {
-                        "x": 99.0,
+                        "x": 96.0,
                         "y": 62.225
                     },
-                    "uuid": "8f605d35-1627-444b-bf8a-9a4adfc648af"
+                    "uuid": "738d56b2-abc7-402e-a999-93048ed34560"
                 },
                 {
                     "description": "J8 的PTH 焊盘 25 [PE15]",
@@ -6890,12 +6867,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B24 [PB10]",
+                    "description": "F.Cu 上 J14 的焊盘 B21 [PB10]",
                     "pos": {
-                        "x": 100.0,
+                        "x": 97.0,
                         "y": 62.225
                     },
-                    "uuid": "15d618b3-2be2-49ae-9c97-efec664ea7bb"
+                    "uuid": "4649437a-646c-43fc-bd8c-70183619b25b"
                 },
                 {
                     "description": "J8 的PTH 焊盘 24 [PB10]",
@@ -6913,35 +6890,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "J9 的PTH 焊盘 40 [PH5]",
+                    "description": "F.Cu 上 J14 的焊盘 B24 [PB14]",
                     "pos": {
-                        "x": 62.265001,
-                        "y": 118.055001
-                    },
-                    "uuid": "80a174c6-ba69-452b-a6da-01e8c5381c77"
-                },
-                {
-                    "description": "F.Cu 上 J14 的焊盘 B27 [PH5]",
-                    "pos": {
-                        "x": 103.0,
+                        "x": 100.0,
                         "y": 62.225
                     },
-                    "uuid": "7f2c6cf5-caa4-42ae-9059-30e9be57ef3b"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 J14 的焊盘 B29 [PB14]",
-                    "pos": {
-                        "x": 105.0,
-                        "y": 62.225
-                    },
-                    "uuid": "72e49b8f-159d-41dd-9f27-3a449937c095"
+                    "uuid": "15d618b3-2be2-49ae-9c97-efec664ea7bb"
                 },
                 {
                     "description": "J8 的PTH 焊盘 21 [PB14]",
@@ -6959,12 +6913,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B33 [PD10]",
+                    "description": "F.Cu 上 J14 的焊盘 B28 [PD10]",
                     "pos": {
-                        "x": 109.0,
+                        "x": 104.0,
                         "y": 62.225
                     },
-                    "uuid": "7e342d96-e4a1-43f5-a0ef-7fb1e80a24ff"
+                    "uuid": "f2489444-34e2-4dac-a1f5-6117271b20cc"
                 },
                 {
                     "description": "J8 的PTH 焊盘 17 [PD10]",
@@ -6982,12 +6936,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B34 [PD11]",
+                    "description": "F.Cu 上 J14 的焊盘 B29 [PD11]",
                     "pos": {
-                        "x": 110.0,
+                        "x": 105.0,
                         "y": 62.225
                     },
-                    "uuid": "c548e938-99bf-4145-8992-ed19c6ef8f3a"
+                    "uuid": "72e49b8f-159d-41dd-9f27-3a449937c095"
                 },
                 {
                     "description": "J8 的PTH 焊盘 16 [PD11]",
@@ -7005,12 +6959,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B35 [PD12]",
+                    "description": "F.Cu 上 J14 的焊盘 B30 [PD12]",
                     "pos": {
-                        "x": 111.0,
+                        "x": 106.0,
                         "y": 62.225
                     },
-                    "uuid": "fc3ee5b8-d068-4779-8b05-fc363124841b"
+                    "uuid": "b8f69897-b618-419c-80ee-c36b159d3ce9"
                 },
                 {
                     "description": "J8 的PTH 焊盘 15 [PD12]",
@@ -7028,12 +6982,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B36 [PD13]",
+                    "description": "F.Cu 上 J14 的焊盘 B31 [PD13]",
                     "pos": {
-                        "x": 112.0,
+                        "x": 107.0,
                         "y": 62.225
                     },
-                    "uuid": "74880b14-7162-4db6-aaea-f9c0dba774b0"
+                    "uuid": "e2858c26-637f-4ad9-971b-cba5663e2d66"
                 },
                 {
                     "description": "J8 的PTH 焊盘 14 [PD13]",
@@ -7051,12 +7005,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B37 [PD14]",
+                    "description": "F.Cu 上 J14 的焊盘 B32 [PD14]",
                     "pos": {
-                        "x": 113.0,
+                        "x": 108.0,
                         "y": 62.225
                     },
-                    "uuid": "b76f41ac-682b-484e-a13f-1246c83ec92a"
+                    "uuid": "8d354450-b7be-4fd1-91ff-d148360d87a7"
                 },
                 {
                     "description": "J8 的PTH 焊盘 13 [PD14]",
@@ -7074,35 +7028,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "J9 的PTH 焊盘 34 [PH1_EDGE]",
+                    "description": "F.Cu 上 J14 的焊盘 B33 [PD15]",
                     "pos": {
-                        "x": 62.265001,
-                        "y": 110.435001
-                    },
-                    "uuid": "42ff2e5b-6fd5-4f3c-b6b0-6af219b9fde2"
-                },
-                {
-                    "description": "F.Cu 上 J14 的焊盘 B38 [PH1_EDGE]",
-                    "pos": {
-                        "x": 114.0,
+                        "x": 109.0,
                         "y": 62.225
                     },
-                    "uuid": "264175ad-6011-4777-ad46-dd5e4ea0c1c8"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "F.Cu 上 J14 的焊盘 B39 [PD15]",
-                    "pos": {
-                        "x": 115.0,
-                        "y": 62.225
-                    },
-                    "uuid": "b256c950-7b95-48d9-ac96-a7f7da369854"
+                    "uuid": "7e342d96-e4a1-43f5-a0ef-7fb1e80a24ff"
                 },
                 {
                     "description": "J8 的PTH 焊盘 12 [PD15]",
@@ -7120,12 +7051,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B40 [PC6]",
+                    "description": "F.Cu 上 J14 的焊盘 B34 [PC6]",
                     "pos": {
-                        "x": 116.0,
+                        "x": 110.0,
                         "y": 62.225
                     },
-                    "uuid": "bf0b71e6-b69f-4437-89d9-f57471d7181d"
+                    "uuid": "c548e938-99bf-4145-8992-ed19c6ef8f3a"
                 },
                 {
                     "description": "J8 的PTH 焊盘 11 [PC6]",
@@ -7143,12 +7074,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B41 [PC7]",
+                    "description": "F.Cu 上 J14 的焊盘 B35 [PC7]",
                     "pos": {
-                        "x": 117.0,
+                        "x": 111.0,
                         "y": 62.225
                     },
-                    "uuid": "8fedf274-615c-4601-9d90-9e0954ad328d"
+                    "uuid": "fc3ee5b8-d068-4779-8b05-fc363124841b"
                 },
                 {
                     "description": "J8 的PTH 焊盘 10 [PC7]",
@@ -7166,12 +7097,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B42 [PC8]",
+                    "description": "F.Cu 上 J14 的焊盘 B36 [PC8]",
                     "pos": {
-                        "x": 118.0,
+                        "x": 112.0,
                         "y": 62.225
                     },
-                    "uuid": "e39a2c7c-5cad-4bdc-aad8-b573d3ed67a9"
+                    "uuid": "74880b14-7162-4db6-aaea-f9c0dba774b0"
                 },
                 {
                     "description": "J8 的PTH 焊盘 9 [PC8]",
@@ -7189,12 +7120,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B43 [PC9]",
+                    "description": "F.Cu 上 J14 的焊盘 B37 [PC9]",
                     "pos": {
-                        "x": 119.0,
+                        "x": 113.0,
                         "y": 62.225
                     },
-                    "uuid": "2505b7f4-d23e-4aab-9a26-252b9ffa3210"
+                    "uuid": "b76f41ac-682b-484e-a13f-1246c83ec92a"
                 },
                 {
                     "description": "J8 的PTH 焊盘 8 [PC9]",
@@ -7212,12 +7143,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B44 [PA8]",
+                    "description": "F.Cu 上 J14 的焊盘 B38 [PA8]",
                     "pos": {
-                        "x": 120.0,
+                        "x": 114.0,
                         "y": 62.225
                     },
-                    "uuid": "dae2a5bd-3b5b-48bd-a1ac-3eaa8649b0ac"
+                    "uuid": "264175ad-6011-4777-ad46-dd5e4ea0c1c8"
                 },
                 {
                     "description": "J8 的PTH 焊盘 7 [PA8]",
@@ -7235,12 +7166,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B45 [PA9]",
+                    "description": "F.Cu 上 J14 的焊盘 B39 [PA9]",
                     "pos": {
-                        "x": 121.0,
+                        "x": 115.0,
                         "y": 62.225
                     },
-                    "uuid": "bc151dca-3900-4d3e-92db-efafce9b3db4"
+                    "uuid": "b256c950-7b95-48d9-ac96-a7f7da369854"
                 },
                 {
                     "description": "J8 的PTH 焊盘 6 [PA9]",
@@ -7258,12 +7189,12 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "F.Cu 上 J14 的焊盘 B46 [PA10]",
+                    "description": "F.Cu 上 J14 的焊盘 B40 [PA10]",
                     "pos": {
-                        "x": 122.0,
+                        "x": 116.0,
                         "y": 62.225
                     },
-                    "uuid": "18ab322e-86b6-4953-a92b-5c315dd9afed"
+                    "uuid": "bf0b71e6-b69f-4437-89d9-f57471d7181d"
                 },
                 {
                     "description": "J8 的PTH 焊盘 5 [PA10]",
@@ -7272,6 +7203,75 @@
                         "y": 74.875001
                     },
                     "uuid": "19ab9ff1-a151-4da9-a820-0de4c3b260e1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 J14 的焊盘 B41 [PA11]",
+                    "pos": {
+                        "x": 117.0,
+                        "y": 62.225
+                    },
+                    "uuid": "8fedf274-615c-4601-9d90-9e0954ad328d"
+                },
+                {
+                    "description": "J8 的PTH 焊盘 4 [PA11]",
+                    "pos": {
+                        "x": 140.265,
+                        "y": 72.335001
+                    },
+                    "uuid": "2f71de4a-6b52-4bda-beba-0e83d54b8d5e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 J14 的焊盘 B42 [PA12]",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 62.225
+                    },
+                    "uuid": "e39a2c7c-5cad-4bdc-aad8-b573d3ed67a9"
+                },
+                {
+                    "description": "J8 的PTH 焊盘 3 [PA12]",
+                    "pos": {
+                        "x": 137.725,
+                        "y": 72.335001
+                    },
+                    "uuid": "30c574c2-031c-4ecc-87bf-f59ab63ec692"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "F.Cu 上 J14 的焊盘 B44 [PH3]",
+                    "pos": {
+                        "x": 120.0,
+                        "y": 62.225
+                    },
+                    "uuid": "dae2a5bd-3b5b-48bd-a1ac-3eaa8649b0ac"
+                },
+                {
+                    "description": "J8 的PTH 焊盘 1 [PH3]",
+                    "pos": {
+                        "x": 137.725,
+                        "y": 69.795001
+                    },
+                    "uuid": "48e55dc3-6340-4d86-9973-53a541e8d249"
                 }
             ],
             "severity": "error",

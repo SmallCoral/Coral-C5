@@ -45,7 +45,7 @@
 		)
 		(uuid "a1734cdb-235c-5a90-b039-26d35bde8d56")
 	)
-	(text "金手指遵循公共针位；PH 扩展使用自定义触点"
+	(text "金手指自定义针序；MCU 下半接正面 B 排，上半接背面 A 排"
 		(exclude_from_sim no)
 		(at 20 241.3 0)
 		(effects

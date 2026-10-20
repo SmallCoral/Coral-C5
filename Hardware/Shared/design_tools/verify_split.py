@@ -1,7 +1,7 @@
 """Audit both native KiCad boards, their fresh netlists, and the mating contract.
 
 Run with KiCad 10's Python after ERC, netlist export, board placement and DRC.
-This is a placement-stage audit, not a fabrication release gate.
+This is a connectivity and work-in-progress audit, not a fabrication release gate.
 """
 from pathlib import Path
 from collections import Counter
@@ -25,6 +25,7 @@ for key,name in [('C','CoralC5-Core'),('E','CoralC5-Expansion')]:
     board=pcb.LoadBoard(str(folder/(name+'.kicad_pcb')))
     fps={f.GetReference():f for f in board.GetFootprints() if not f.GetAttributes()&pcb.FP_BOARD_ONLY}
     check(name+' components match PCB',set(components)==set(fps))
+    check(name+' component manifest matches schematic',set(manifest['references'])==set(components))
     for net in xml.findall('./nets/net'):
         nn=net.attrib['name']
         for pin in net.findall('node'):netpin[(key,pin.attrib['ref'],pin.attrib['pin'])]=nn
@@ -37,9 +38,9 @@ for key,name in [('C','CoralC5-Core'),('E','CoralC5-Expansion')]:
         check(name+' '+ref+' symbol-pad mapping',expected==actual)
         for p in f.Pads():
             expected_net=netpin.get((key,ref,p.GetNumber()))
-            if expected_net:
+            if p.GetNumber():
                 normalized=p.GetNetname().replace('{slash}','/')
-                check(name+' '+ref+'.'+p.GetNumber()+' PCB net',normalized==expected_net.replace('{slash}','/'))
+                check(name+' '+ref+'.'+p.GetNumber()+' PCB net',normalized==(expected_net or '').replace('{slash}','/'))
         footprint=c.findtext('footprint').split(':',1)[1]
         data=parse((folder/'DevBoard.pretty'/(footprint+'.kicad_mod')).read_text(encoding='utf-8'))
         models=[str(m[1]) for m in nodes(data,'model')]
@@ -59,10 +60,13 @@ for key,name in [('C','CoralC5-Core'),('E','CoralC5-Expansion')]:
     drc=json.loads((folder/'docs/drc.json').read_text(encoding='utf-8'))
     check(name+' schematic parity clean',not drc['schematic_parity'])
     check(name+' no placement shorts, overlaps or silk errors',all(v['type']=='hole_clearance' for v in drc['violations']))
-    check(name+' unrouted template',len(list(board.GetTracks()))==0 and len(list(board.Zones()))==0)
+    tracks=list(board.GetTracks());zones=list(board.Zones())
+    netnames={n.attrib['name'].replace('{slash}','/') for n in xml.findall('./nets/net')}
+    check(name+' routed copper uses schematic nets',all(t.GetNetname().replace('{slash}','/') in netnames for t in tracks+zones))
+    stage='partially routed; not a fabrication release' if tracks or zones else 'unrouted placement template'
     check(name+' 4 layers 1.6mm',board.GetCopperLayerCount()==4 and abs(pcb.ToMM(board.GetDesignSettings().GetBoardThickness())-1.6)<1e-6)
     erc_items=[v for s in erc['sheets'] for v in s['violations']]
-    result={'project':name,'erc_errors':sum(v['severity']=='error' for v in erc_items),'erc_warnings':sum(v['severity']=='warning' for v in erc_items),'schematic_parity_issues':len(drc['schematic_parity']),'physical_footprints':len(fps),'mounted_components':len(bom),'model_bound_components':len(bom),'bare_board_features':bare,'generic_envelope_models':generic,'schematic_pages':len(manifest['pages']),'stage':'unrouted placement template','remaining_erc':erc_items,'remaining_drc':drc['violations'],'unconnected_items':len(drc['unconnected_items']),'resources':resources}
+    result={'project':name,'erc_errors':sum(v['severity']=='error' for v in erc_items),'erc_warnings':sum(v['severity']=='warning' for v in erc_items),'schematic_parity_issues':len(drc['schematic_parity']),'physical_footprints':len(fps),'mounted_components':len(bom),'model_bound_components':len(bom),'bare_board_features':bare,'generic_envelope_models':generic,'schematic_pages':len(manifest['pages']),'stage':stage,'track_items':len(tracks),'zones':len(zones),'numbered_pads_checked':sum(bool(p.GetNumber()) for f in fps.values() for p in f.Pads()),'retired_references':manifest.get('retired_references',{}),'remaining_erc':erc_items,'remaining_drc':drc['violations'],'unconnected_items':len(drc['unconnected_items']),'resources':resources}
     projects[key]={'folder':folder,'manifest':manifest,'board':board,'fps':fps,'components':components,'result':result}
     with (folder/'docs/BOM.csv').open('w',encoding='utf-8-sig',newline='') as out:
         w=csv.writer(out);w.writerow(['Reference','Value','Footprint','DNP','3D_model']);w.writerows(bom)
@@ -73,6 +77,8 @@ def same(title,*pins):check(title,len({netpin[p] for p in pins})==1)
 def distinct(title,*pins):check(title,len({netpin[p] for p in pins})==len(pins))
 
 interface=projects['C']['manifest']['interface']
+shared_interface=json.loads((H/'Shared/interface.json').read_text(encoding='utf-8'))
+check('Shared and both board contact contracts match',shared_interface['contacts']==interface==projects['E']['manifest']['interface'])
 pinmap=projects['C']['manifest']['mcu_pinmap'];gpios={v:k for k,v in pinmap.items() if v.startswith('P')}
 check('98 mating contacts',len(interface)==98)
 check('86 GPIO coverage',len(gpios)==86 and {v['gpio'] for v in interface.values() if v['gpio']}==set(gpios))
@@ -88,10 +94,37 @@ for contact,d in interface.items():
             check(contact+' DNP clock isolation',set(pn)=={d['gpio'],d['net']})
             check(rr+' is DNP',any(p.attrib.get('name')=='dnp' for p in projects['C']['components'][rr].findall('property')))
         else:same(contact+' MCU pad',C('U1',d['mcu_pin']),C('J13',contact))
+    elif d['mcu_pin']:
+        same(contact+' MCU special signal pad',C('U1',d['mcu_pin']),C('J13',contact))
+
+# Use actual placed pad coordinates and copper-layer membership. PAD.GetLayer()
+# reports a base layer for edge-connector pads and does not identify their face.
+edge=projects['C']['fps']['J13'];mcu=projects['C']['fps']['U1']
+edgepads={p.GetNumber():p for p in edge.Pads() if p.GetNumber()}
+mcupads={p.GetNumber():p for p in mcu.Pads()}
+cy=mcu.GetPosition().y
+for contact,pad in edgepads.items():
+    front=contact.startswith('B')
+    check(contact+' correct contact copper face',pad.IsOnLayer(pcb.F_Cu if front else pcb.B_Cu) and not pad.IsOnLayer(pcb.B_Cu if front else pcb.F_Cu))
+    d=interface[contact]
+    if d['mcu_pin']:
+        check(contact+' MCU physical half matches contact face',(mcupads[d['mcu_pin']].GetPosition().y>cy)==front)
+for side,count in [('A',45),('B',43)]:
+    contacts=sorted([k for k,d in interface.items() if k.startswith(side) and d['mcu_pin']],key=lambda k:edgepads[k].GetPosition().x)
+    xs=[mcupads[interface[k]['mcu_pin']].GetPosition().x for k in contacts]
+    check(side+' physical left-to-right signal ordering',len(xs)==count and xs==sorted(xs))
+exported={d['mcu_pin'] for d in interface.values() if d['mcu_pin']}
+expected={p.GetNumber() for p in mcu.Pads() if netpin[C('U1',p.GetNumber())] not in ['GND','+3V3',netpin[C('C7',1)]]}
+check('All 88 non-power MCU signals exported exactly once',len([d for d in interface.values() if d['mcu_pin']])==88 and exported==expected)
 
 same('Core buck feedback',C('U2',1),C('L1',2),C('U1',11),E('J12',1))
 same('Expansion buck feedback',E('U6',1),E('L2',2),E('U5',3),E('J7',4))
 same('Shared protected 5V',E('D1',1),E('U6',3),C('U2',3),C('D2',1))
+if 'JP1' in projects['C']['components']:
+    same('USB jumper input',C('J2','A4'),C('JP1',1))
+    same('USB jumper feeds D2 anode',C('JP1',2),C('D2',2))
+else:
+    same('USB directly feeds D2 anode after JP1 removal',C('J2','A4'),C('D2',2))
 distinct('Both 3V3 domains, 5V and ground distinct',C('U2',1),E('U6',1),C('U2',3),C('U2',4))
 check('Four-line SWD only on Expansion','J12' not in projects['C']['fps'] and 'J12' in projects['E']['fps'])
 for pin,net in [('1','+3V3'),('2','PA13'),('3','PA14'),('4','GND')]:check('SWD '+pin,netpin[E('J12',pin)]==net)
@@ -136,11 +169,16 @@ for func,signal in functions.items():check('DS15137 '+func+' AF',af[(assign[func
 rows=list(csv.DictReader((projects['E']['folder']/'docs/header_pinout.csv').open(encoding='utf-8-sig')))
 check('Two 2x24 headers',len(rows)==96 and Counter(r['header'] for r in rows)=={'J8':48,'J9':48})
 check('Header GPIO coverage',len({r['gpio'] for r in rows if r['gpio']})==86)
-for r in rows:check(r['header']+'.'+r['pin']+' header mapping',netpin[E(r['header'],r['pin'])]==r['net'])
+for r in rows:
+    check(r['header']+'.'+r['pin']+' header mapping',netpin[E(r['header'],r['pin'])]==r['net'])
+    if r['edge_contact']:check(r['header']+'.'+r['pin']+' current edge contact',interface[r['edge_contact']]['net']==r['net'])
 check('Disjoint component references',not set(projects['C']['fps'])&set(projects['E']['fps']))
 legacy=json.loads((H/'Shared/legacy_baseline.json').read_text(encoding='utf-8'))
 oldrefs=set(legacy['component_references'])
-check('All 115 original components preserved',len(oldrefs)==115 and oldrefs<=set(projects['C']['fps'])|set(projects['E']['fps']))
+retired={ref:reason for p in projects.values() for ref,reason in p['manifest'].get('retired_references',{}).items()}
+currentrefs=set(projects['C']['fps'])|set(projects['E']['fps'])
+check('Retired original components documented and absent',set(retired)<=oldrefs and not set(retired)&currentrefs and all(retired.values()))
+check('All other original components preserved',len(oldrefs)==115 and oldrefs-set(retired)<=currentrefs)
 before=legacy['pcb_sha256']
 for k,refs in [('C',['SW1','SW2','SW5']),('E',['SW3','SW4'])]:
     for ref in refs:
@@ -152,12 +190,12 @@ edge=projects['C']['fps']['J13'];anchor=edge.GetPosition()
 for p in original.Pads():
     if not p.GetNumber():continue
     q=next(q for q in edge.Pads() if q.GetNumber()==p.GetNumber())
-    check('Mechanical '+p.GetNumber(),(q.GetPosition()-anchor)==p.GetPosition() and q.GetSize()==p.GetSize() and q.GetLayer()==p.GetLayer())
+    check('Mechanical '+p.GetNumber(),(q.GetPosition()-anchor)==p.GetPosition() and q.GetSize()==p.GetSize() and list(q.GetLayerSet().Seq())==list(p.GetLayerSet().Seq()))
 for k,d in projects.items():
     d['result']['passed_checks_shared_total']=len(checks)
     d['result']['failed_checks_shared']=failures
     (d['folder']/'docs/verification.json').write_text(json.dumps(d['result'],ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-result={'passed_checks':len(checks),'failed_checks':failures,'checks':checks,'legacy_pcb_sha256':before,'stage':'unrouted split-board placement; inspect native ERC/DRC reports before continuing'}
+result={'passed_checks':len(checks),'failed_checks':failures,'checks':checks,'legacy_pcb_sha256':before,'retired_references':retired,'stage':'split-board connectivity audit; routing incomplete; inspect native ERC/DRC reports before continuing'}
 (H/'Shared/verification.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 print(json.dumps({'passed_checks':len(checks),'failed_checks':failures,'Core':len(projects['C']['fps']),'Expansion':len(projects['E']['fps']),'remaining_hole_clearances':sum(len(v['result']['remaining_drc']) for v in projects.values())}))
 sys.exit(1 if failures else 0)

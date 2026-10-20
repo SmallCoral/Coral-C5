@@ -1,11 +1,11 @@
 {
   "project": "CoralC5-Core",
-  "erc_errors": 3,
-  "erc_warnings": 2,
-  "schematic_parity_issues": 4,
-  "physical_footprints": 55,
-  "mounted_components": 50,
-  "model_bound_components": 50,
+  "erc_errors": 0,
+  "erc_warnings": 0,
+  "schematic_parity_issues": 0,
+  "physical_footprints": 54,
+  "mounted_components": 49,
+  "model_bound_components": 49,
   "bare_board_features": [
     "J13",
     "TP1",
@@ -19,84 +19,14 @@
     "SW5"
   ],
   "schematic_pages": 4,
-  "stage": "unrouted placement template",
-  "remaining_erc": [
-    {
-      "description": "未连接的连线端点",
-      "items": [
-        {
-          "description": "水平线, 长度 0.4826 mm",
-          "pos": {
-            "x": 0.5842,
-            "y": 1.8542
-          },
-          "uuid": "71f9f74c-ca72-58b2-83f5-9912e04be5fa"
-        }
-      ],
-      "severity": "warning",
-      "type": "unconnected_wire_endpoint"
-    },
-    {
-      "description": "未连接的连线端点",
-      "items": [
-        {
-          "description": "水平线, 长度 0.5588 mm",
-          "pos": {
-            "x": 1.4986,
-            "y": 0.635
-          },
-          "uuid": "97cb10ee-b843-502e-8d94-684e2896b58c"
-        }
-      ],
-      "severity": "warning",
-      "type": "unconnected_wire_endpoint"
-    },
-    {
-      "description": "Pin not connected",
-      "items": [
-        {
-          "description": "Symbol J2 引脚 A6 [D+, Bidirectional, Line]",
-          "pos": {
-            "x": 0.5842,
-            "y": 1.8542
-          },
-          "uuid": "01aa67de-ecb9-5381-8dea-d7869c974bb6"
-        }
-      ],
-      "severity": "error",
-      "type": "pin_not_connected"
-    },
-    {
-      "description": "Pin not connected",
-      "items": [
-        {
-          "description": "Symbol U2 引脚 1 [FB, Input, Line]",
-          "pos": {
-            "x": 1.4986,
-            "y": 0.635
-          },
-          "uuid": "843d792a-9bdb-530f-afeb-f238caf29142"
-        }
-      ],
-      "severity": "error",
-      "type": "pin_not_connected"
-    },
-    {
-      "description": "Input pin not driven by any Output pins",
-      "items": [
-        {
-          "description": "Symbol U2 引脚 1 [FB, Input, Line]",
-          "pos": {
-            "x": 1.4986,
-            "y": 0.635
-          },
-          "uuid": "843d792a-9bdb-530f-afeb-f238caf29142"
-        }
-      ],
-      "severity": "error",
-      "type": "pin_not_driven"
-    }
-  ],
+  "stage": "partially routed; not a fabrication release",
+  "track_items": 86,
+  "zones": 0,
+  "numbered_pads_checked": 326,
+  "retired_references": {
+    "JP1": "USB 供电跳帽已删除，USB_VBUS 直接连接 D2 阳极，保留 D2 反灌隔离。"
+  },
+  "remaining_erc": [],
   "remaining_drc": [
     {
       "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2500 mm; 实际 0.1944 mm)",
@@ -191,7 +121,7 @@
       "type": "hole_clearance"
     }
   ],
-  "unconnected_items": 212,
+  "unconnected_items": 182,
   "resources": {
     "C1": {
       "footprint": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
@@ -239,12 +169,6 @@
       "footprint": "DevBoard:Connector_USB__USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal",
       "models": [
         "${KIPRJMOD}/Models/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step"
-      ]
-    },
-    "JP1": {
-      "footprint": "DevBoard:Connector_PinHeader_2.54mm__PinHeader_1x02_P2.54mm_Vertical",
-      "models": [
-        "${KIPRJMOD}/Models/PinHeader_1x02_P2.54mm_Vertical.step"
       ]
     },
     "L1": {
@@ -514,15 +438,6 @@
       "models": []
     }
   },
-  "passed_checks_shared_total": 1780,
-  "failed_checks_shared": [
-    "CoralC5-Core J2.A6 PCB net",
-    "CoralC5-Core J2.B6 PCB net",
-    "CoralC5-Core U2.1 PCB net",
-    "CoralC5-Core U3.3 PCB net",
-    "CoralC5-Core ERC clean",
-    "CoralC5-Core schematic parity clean",
-    "Core buck feedback",
-    "USB A6"
-  ]
+  "passed_checks_shared_total": 2065,
+  "failed_checks_shared": []
 }

@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/erc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-10-19T21:20:05",
+    "date": "2026-10-20T11:40:31",
     "ignored_checks": [
         {
             "description": "Global label only appears once in the schematic",
@@ -24,94 +24,17 @@
         "error",
         "warning"
     ],
-    "kicad_version": "10.0.6",
+    "kicad_version": "10.0.5",
     "sheets": [
         {
             "path": "/",
             "uuid_path": "/85c41429-7e40-520e-a425-d86b78022329",
-            "violations": [
-                {
-                    "description": "未连接的连线端点",
-                    "items": [
-                        {
-                            "description": "水平线, 长度 0.4826 mm",
-                            "pos": {
-                                "x": 0.5842,
-                                "y": 1.8542
-                            },
-                            "uuid": "71f9f74c-ca72-58b2-83f5-9912e04be5fa"
-                        }
-                    ],
-                    "severity": "warning",
-                    "type": "unconnected_wire_endpoint"
-                },
-                {
-                    "description": "未连接的连线端点",
-                    "items": [
-                        {
-                            "description": "水平线, 长度 0.5588 mm",
-                            "pos": {
-                                "x": 1.4986,
-                                "y": 0.635
-                            },
-                            "uuid": "97cb10ee-b843-502e-8d94-684e2896b58c"
-                        }
-                    ],
-                    "severity": "warning",
-                    "type": "unconnected_wire_endpoint"
-                }
-            ]
+            "violations": []
         },
         {
             "path": "/电源输入、三点三伏降压与原生 USB/",
             "uuid_path": "/85c41429-7e40-520e-a425-d86b78022329/864407e1-5936-5bc7-915c-23278a5808f5",
-            "violations": [
-                {
-                    "description": "Pin not connected",
-                    "items": [
-                        {
-                            "description": "Symbol J2 引脚 A6 [D+, Bidirectional, Line]",
-                            "pos": {
-                                "x": 0.5842,
-                                "y": 1.8542
-                            },
-                            "uuid": "01aa67de-ecb9-5381-8dea-d7869c974bb6"
-                        }
-                    ],
-                    "severity": "error",
-                    "type": "pin_not_connected"
-                },
-                {
-                    "description": "Pin not connected",
-                    "items": [
-                        {
-                            "description": "Symbol U2 引脚 1 [FB, Input, Line]",
-                            "pos": {
-                                "x": 1.4986,
-                                "y": 0.635
-                            },
-                            "uuid": "843d792a-9bdb-530f-afeb-f238caf29142"
-                        }
-                    ],
-                    "severity": "error",
-                    "type": "pin_not_connected"
-                },
-                {
-                    "description": "Input pin not driven by any Output pins",
-                    "items": [
-                        {
-                            "description": "Symbol U2 引脚 1 [FB, Input, Line]",
-                            "pos": {
-                                "x": 1.4986,
-                                "y": 0.635
-                            },
-                            "uuid": "843d792a-9bdb-530f-afeb-f238caf29142"
-                        }
-                    ],
-                    "severity": "error",
-                    "type": "pin_not_driven"
-                }
-            ]
+            "violations": []
         },
         {
             "path": "/主控端口、供电、复位与时钟/",
