@@ -1,5 +1,5 @@
 {
-  "passed_checks": 2065,
+  "passed_checks": 2055,
   "failed_checks": [],
   "checks": [
     "CoralC5-Core components match PCB",
@@ -175,16 +175,6 @@
     "CoralC5-Core C18.2 PCB net",
     "CoralC5-Core C18 model paths",
     "CoralC5-Core C18 model bound",
-    "CoralC5-Core C19 symbol-pad mapping",
-    "CoralC5-Core C19.1 PCB net",
-    "CoralC5-Core C19.2 PCB net",
-    "CoralC5-Core C19 model paths",
-    "CoralC5-Core C19 model bound",
-    "CoralC5-Core C20 symbol-pad mapping",
-    "CoralC5-Core C20.1 PCB net",
-    "CoralC5-Core C20.2 PCB net",
-    "CoralC5-Core C20 model paths",
-    "CoralC5-Core C20 model bound",
     "CoralC5-Core R5 symbol-pad mapping",
     "CoralC5-Core R5.1 PCB net",
     "CoralC5-Core R5.2 PCB net",
@@ -320,11 +310,6 @@
     "CoralC5-Core Y1.4 PCB net",
     "CoralC5-Core Y1 model paths",
     "CoralC5-Core Y1 model bound",
-    "CoralC5-Core Y2 symbol-pad mapping",
-    "CoralC5-Core Y2.1 PCB net",
-    "CoralC5-Core Y2.2 PCB net",
-    "CoralC5-Core Y2 model paths",
-    "CoralC5-Core Y2 model bound",
     "CoralC5-Core D3 symbol-pad mapping",
     "CoralC5-Core D3.1 PCB net",
     "CoralC5-Core D3.2 PCB net",
@@ -1726,6 +1711,11 @@
     "USB DM",
     "USB DP",
     "VCAP separate from 3V3",
+    "Y2 removed with optional LSE",
+    "C19 removed with optional LSE",
+    "C20 removed with optional LSE",
+    "PC14 GPIO link retained without LSE",
+    "PC15 GPIO link retained without LSE",
     "ETH_RXD0 signal through edge",
     "ETH_RXD1 signal through edge",
     "ETH_CRS_DV signal through edge",
@@ -2070,7 +2060,10 @@
   ],
   "legacy_pcb_sha256": "45c17dfaf1658f51f41e73628bef88dbbdd935857ced67a00bf1a0cc0ffb1bf0",
   "retired_references": {
-    "JP1": "USB 供电跳帽已删除，USB_VBUS 直接连接 D2 阳极，保留 D2 反灌隔离。"
+    "JP1": "USB 供电跳帽已删除，USB_VBUS 直接连接 D2 阳极，保留 D2 反灌隔离。",
+    "C19": "2026-10-21 按用户要求取消 32.768kHz LSE 晶体及其负载电容，原理图与 PCB 同步移除。",
+    "C20": "2026-10-21 按用户要求取消 32.768kHz LSE 晶体及其负载电容，原理图与 PCB 同步移除。",
+    "Y2": "2026-10-21 按用户要求取消 32.768kHz LSE 晶体及其负载电容，原理图与 PCB 同步移除。"
   },
   "stage": "split-board connectivity audit; routing incomplete; inspect native ERC/DRC reports before continuing"
 }

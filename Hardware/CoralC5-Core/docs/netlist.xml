@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>D:\dev\qrs\stm32\Coral-C5\Hardware\CoralC5-Core\CoralC5-Core.kicad_sch</source>
-    <date>2026-10-20T11:40:28</date>
-    <tool>Eeschema 10.0.5</tool>
+    <source>C:\Users\sc\Documents\Dev\Hardware\stm32c5a3\Hardware\CoralC5-Core\CoralC5-Core.kicad_sch</source>
+    <date>2026-10-21T22:18:12</date>
+    <tool>Eeschema 10.0.6</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
         <title>CoralC5-Core 模块总览</title>
@@ -11,7 +11,7 @@
         <rev>B1</rev>
         <date>2026-10-19</date>
         <source>CoralC5-Core.kicad_sch</source>
-        <comment number="1" value="双板开发版本；仅完成摆放，尚未布线"/>
+        <comment number="1" value=""/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
         <comment number="4" value=""/>
@@ -800,54 +800,6 @@
         </unit>
       </units>
     </comp>
-    <comp ref="C19">
-      <value>8.2pF / C0G</value>
-      <footprint>DevBoard:Capacitor_SMD__C_0603_1608Metric</footprint>
-      <fields>
-        <field name="Footprint">DevBoard:Capacitor_SMD__C_0603_1608Metric</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="DevBoard" part="Device__C" description="Unpolarized capacitor"/>
-      <property name="Sheetname" value="主控端口、供电、复位与时钟"/>
-      <property name="Sheetfile" value="03_MCU.kicad_sch"/>
-      <property name="ki_keywords" value="cap capacitor"/>
-      <property name="ki_fp_filters" value="C_*"/>
-      <sheetpath names="/主控端口、供电、复位与时钟/" tstamps="/74a8a62a-9b00-5f7f-826a-d15ca1a04db7/"/>
-      <tstamps>2268bf95-603b-5e7c-b04a-2eb99c53432d</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="C20">
-      <value>8.2pF / C0G</value>
-      <footprint>DevBoard:Capacitor_SMD__C_0603_1608Metric</footprint>
-      <fields>
-        <field name="Footprint">DevBoard:Capacitor_SMD__C_0603_1608Metric</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="DevBoard" part="Device__C" description="Unpolarized capacitor"/>
-      <property name="Sheetname" value="主控端口、供电、复位与时钟"/>
-      <property name="Sheetfile" value="03_MCU.kicad_sch"/>
-      <property name="ki_keywords" value="cap capacitor"/>
-      <property name="ki_fp_filters" value="C_*"/>
-      <sheetpath names="/主控端口、供电、复位与时钟/" tstamps="/74a8a62a-9b00-5f7f-826a-d15ca1a04db7/"/>
-      <tstamps>81540c9d-5f81-5b3f-a86a-71574dda64b7</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
     <comp ref="R5">
       <value>0 / VREF LINK</value>
       <footprint>DevBoard:Resistor_SMD__R_0603_1608Metric</footprint>
@@ -981,7 +933,7 @@
       <property name="Sheetname" value="主控端口、供电、复位与时钟"/>
       <property name="Sheetfile" value="03_MCU.kicad_sch"/>
       <sheetpath names="/主控端口、供电、复位与时钟/" tstamps="/74a8a62a-9b00-5f7f-826a-d15ca1a04db7/"/>
-      <tstamps>945f1eb9-a67c-5640-b66c-ce2a5e52ebd8 e777b077-cea1-542b-92e8-7ff77bc31687 e20a7601-9de6-532e-ace4-460f7bdb56e4 1acc4f2e-ed71-5f2d-ad18-5b3e6df5a99a 97ffcbc6-d52f-5c31-8a01-af4410262e6d 78d3b59a-e3da-5238-9d9a-3b72a27615dd 07b267be-dd7d-5377-9c3a-9bb78c8f3358</tstamps>
+      <tstamps>e777b077-cea1-542b-92e8-7ff77bc31687 945f1eb9-a67c-5640-b66c-ce2a5e52ebd8 78d3b59a-e3da-5238-9d9a-3b72a27615dd 1acc4f2e-ed71-5f2d-ad18-5b3e6df5a99a e20a7601-9de6-532e-ace4-460f7bdb56e4 97ffcbc6-d52f-5c31-8a01-af4410262e6d 07b267be-dd7d-5377-9c3a-9bb78c8f3358</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1135,30 +1087,6 @@
             <pin num="2"/>
             <pin num="4"/>
             <pin num="3"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="Y2">
-      <value>32.768kHz / CL7pF</value>
-      <footprint>DevBoard:Crystal__Crystal_SMD_3215-2Pin_3.2x1.5mm</footprint>
-      <fields>
-        <field name="Footprint">DevBoard:Crystal__Crystal_SMD_3215-2Pin_3.2x1.5mm</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="DevBoard" part="Device__Crystal" description="Two pin crystal"/>
-      <property name="Sheetname" value="主控端口、供电、复位与时钟"/>
-      <property name="Sheetfile" value="03_MCU.kicad_sch"/>
-      <property name="ki_keywords" value="quartz ceramic resonator oscillator"/>
-      <property name="ki_fp_filters" value="Crystal*"/>
-      <sheetpath names="/主控端口、供电、复位与时钟/" tstamps="/74a8a62a-9b00-5f7f-826a-d15ca1a04db7/"/>
-      <tstamps>2d0b77b0-4201-58dd-92ad-96e0bd5bcce3</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
           </pins>
         </unit>
       </units>
@@ -1804,23 +1732,6 @@
         <pin num="2" name="" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="DevBoard" part="Device__Crystal">
-      <description>Two pin crystal</description>
-      <footprints>
-        <fp>Crystal*</fp>
-      </footprints>
-      <fields>
-        <field name="Reference">Y</field>
-        <field name="Value">Crystal</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description">Two pin crystal</field>
-      </fields>
-      <pins>
-        <pin num="1" name="1" type="passive"/>
-        <pin num="2" name="2" type="passive"/>
-      </pins>
-    </libpart>
     <libpart lib="DevBoard" part="Device__Crystal_GND24">
       <description>Four pin crystal, GND on pins 2 and 4</description>
       <footprints>
@@ -2140,9 +2051,7 @@
       <node ref="C16" pin="2" pintype="passive"/>
       <node ref="C17" pin="2" pintype="passive"/>
       <node ref="C18" pin="2" pintype="passive"/>
-      <node ref="C19" pin="2" pintype="passive"/>
       <node ref="C2" pin="2" pintype="passive"/>
-      <node ref="C20" pin="2" pintype="passive"/>
       <node ref="C3" pin="2" pintype="passive"/>
       <node ref="C4" pin="2" pintype="passive"/>
       <node ref="C5" pin="2" pintype="passive"/>
@@ -2420,20 +2329,16 @@
       <node ref="U1" pin="7" pinfunction="PC13_7" pintype="bidirectional"/>
     </net>
     <net code="61" name="PC14" class="Default">
-      <node ref="C19" pin="1" pintype="passive"/>
       <node ref="R47" pin="1" pintype="passive"/>
       <node ref="U1" pin="8" pinfunction="PC14_/_OSC32_IN_8" pintype="bidirectional"/>
-      <node ref="Y2" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
     <net code="62" name="PC14_EDGE" class="Default">
       <node ref="J13" pin="A16" pinfunction="A16_/_PC14_EDGE_A16" pintype="passive"/>
       <node ref="R47" pin="2" pintype="passive"/>
     </net>
     <net code="63" name="PC15" class="Default">
-      <node ref="C20" pin="1" pintype="passive"/>
       <node ref="R48" pin="1" pintype="passive"/>
       <node ref="U1" pin="9" pinfunction="PC15_/_OSC32_OUT_9" pintype="bidirectional"/>
-      <node ref="Y2" pin="2" pinfunction="2_2" pintype="passive"/>
     </net>
     <net code="64" name="PC15_EDGE" class="Default">
       <node ref="J13" pin="A15" pinfunction="A15_/_PC15_EDGE_A15" pintype="passive"/>

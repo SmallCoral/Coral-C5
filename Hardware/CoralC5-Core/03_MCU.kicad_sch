@@ -3025,7 +3025,7 @@
 		)
 		(uuid "350a1b2f-f93e-5bcf-b45e-e7e3fe19e9f9")
 	)
-	(text "LSE 禁用最低驱动档；PC13 保持静态；晶体负载电容首板测频微调"
+	(text "已取消 LSE 晶体；PC14/PC15 保留 GPIO 引出预留；HSE 负载电容首板测频微调"
 		(exclude_from_sim no)
 		(at 15 275.59 0)
 		(effects
@@ -3047,12 +3047,7 @@
 		)
 		(uuid "fe5f1104-7507-5752-90ea-006bce461361")
 	)
-	(junction
-		(at 215.9 242.57)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "01d19b08-7f30-54a2-9258-5f43ab5ca351")
-	)
+
 	(junction
 		(at 179.07 166.37)
 		(diameter 0)
@@ -3167,12 +3162,7 @@
 		(color 0 0 0 0)
 		(uuid "abe3a01e-06df-5553-8472-cb0465ba8927")
 	)
-	(junction
-		(at 256.54 242.57)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b6edde83-40b0-52ba-8add-ea7795115abd")
-	)
+
 	(junction
 		(at 125.73 138.43)
 		(diameter 0)
@@ -3321,16 +3311,7 @@
 		)
 		(uuid "0f7d3ff1-8a4c-57d1-9cfc-85a18882dc29")
 	)
-	(wire
-		(pts
-			(xy 256.54 242.57) (xy 279.4 242.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0fefa47c-8778-5c11-81e4-ee1429fa2402")
-	)
+
 	(wire
 		(pts
 			(xy 114.3 63.5) (xy 106.68 63.5)
@@ -3403,7 +3384,7 @@
 	)
 	(wire
 		(pts
-			(xy 279.4 228.6) (xy 287.02 228.6)
+			(xy 271.78 228.6) (xy 287.02 228.6)
 		)
 		(stroke
 			(width 0)
@@ -3421,16 +3402,7 @@
 		)
 		(uuid "1bd5af0b-5742-5023-935e-25e53069e708")
 	)
-	(wire
-		(pts
-			(xy 215.9 237.49) (xy 271.78 237.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c37b95d-85c9-5438-a271-6ae6cfd2cecc")
-	)
+
 	(wire
 		(pts
 			(xy 114.3 60.96) (xy 106.68 60.96)
@@ -3901,16 +3873,7 @@
 		)
 		(uuid "558530f3-3d72-5a09-bffe-11d0826d1b8d")
 	)
-	(wire
-		(pts
-			(xy 215.9 242.57) (xy 215.9 237.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5978d9ba-0a96-5ab4-8d34-b8e5738540ac")
-	)
+
 	(wire
 		(pts
 			(xy 179.07 149.86) (xy 179.07 143.51)
@@ -3931,26 +3894,8 @@
 		)
 		(uuid "5a7fbde0-10b9-58d7-b04b-538b76e74a7d")
 	)
-	(wire
-		(pts
-			(xy 256.54 256.54) (xy 251.46 256.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b15a7ee-7b85-528c-bfcd-99e6e280fd7c")
-	)
-	(wire
-		(pts
-			(xy 256.54 242.57) (xy 256.54 248.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5b81b151-229c-540c-bbb1-8a554f9ab2ba")
-	)
+
+
 	(wire
 		(pts
 			(xy 57.15 210.82) (xy 67.31 210.82)
@@ -3981,16 +3926,7 @@
 		)
 		(uuid "5d075e0a-d010-54ef-8c96-190d11c3b4ec")
 	)
-	(wire
-		(pts
-			(xy 240.03 242.57) (xy 256.54 242.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "60c28c29-8e9b-57b7-a9f3-234fe3848db0")
-	)
+
 	(wire
 		(pts
 			(xy 77.47 133.35) (xy 69.85 133.35)
@@ -4481,26 +4417,8 @@
 		)
 		(uuid "b0262323-eaac-51d2-8297-1735ac5862af")
 	)
-	(wire
-		(pts
-			(xy 279.4 242.57) (xy 279.4 228.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2cd9cac-ef9f-5e12-b266-9098af5d05a7")
-	)
-	(wire
-		(pts
-			(xy 215.9 242.57) (xy 215.9 248.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b2eef5cc-70a1-5f38-9278-2cf9f941e54f")
-	)
+
+
 	(wire
 		(pts
 			(xy 335.28 62.23) (xy 327.66 62.23)
@@ -4541,16 +4459,7 @@
 		)
 		(uuid "b8a0cf71-f98f-5a1c-a20c-e6dc5918837a")
 	)
-	(wire
-		(pts
-			(xy 215.9 256.54) (xy 210.82 256.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8cdd905-6c72-5085-a005-806515beb811")
-	)
+
 	(wire
 		(pts
 			(xy 88.9 220.98) (xy 99.06 220.98)
@@ -4991,16 +4900,7 @@
 		)
 		(uuid "fa8df6a9-6b2e-5b79-aa9c-b788f06b1502")
 	)
-	(wire
-		(pts
-			(xy 271.78 237.49) (xy 271.78 226.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fb4643b3-e27e-526d-8c2c-1b7918c1134d")
-	)
+
 	(wire
 		(pts
 			(xy 114.3 71.12) (xy 106.68 71.12)
@@ -5051,16 +4951,7 @@
 		)
 		(uuid "fd95c243-a29e-5d99-a7b7-ea5a1fb043dc")
 	)
-	(wire
-		(pts
-			(xy 232.41 242.57) (xy 215.9 242.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fe3507b9-90bd-511e-8d40-ee275af30765")
-	)
+
 	(wire
 		(pts
 			(xy 261.62 57.15) (xy 254 57.15)
@@ -5073,16 +4964,16 @@
 	)
 	(global_label "PC15"
 		(shape bidirectional)
-		(at 256.54 242.57 0)
+		(at 271.78 228.6 180)
 		(effects
 			(font
 				(size 1 1)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "007d369e-a6c3-5a1b-930f-e9d61d048e36")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 256.54 242.57 0)
+			(at 271.78 228.6 180)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5247,28 +5138,7 @@
 			)
 		)
 	)
-	(global_label "GND"
-		(shape bidirectional)
-		(at 210.82 256.54 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "0f83c37d-72b8-5392-b3e0-22cf32121128")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 210.82 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
+
 	(global_label "PA4"
 		(shape bidirectional)
 		(at 33.02 57.15 180)
@@ -5555,28 +5425,7 @@
 			)
 		)
 	)
-	(global_label "GND"
-		(shape bidirectional)
-		(at 251.46 256.54 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "28379183-23e2-5040-8080-dc8abe289907")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 251.46 256.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
+
 	(global_label "PB14"
 		(shape bidirectional)
 		(at 106.68 81.28 180)
@@ -5799,7 +5648,7 @@
 	)
 	(global_label "PC14"
 		(shape bidirectional)
-		(at 215.9 242.57 180)
+		(at 271.78 226.06 180)
 		(effects
 			(font
 				(size 1 1)
@@ -5808,7 +5657,7 @@
 		)
 		(uuid "40e3d04f-271f-5296-a955-54ded6e55b7a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 215.9 242.57 0)
+			(at 271.78 226.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9296,86 +9145,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "DevBoard:Device__C")
-		(at 215.9 252.73 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2268bf95-603b-5e7c-b04a-2eb99c53432d")
-		(property "Reference" "C19"
-			(at 219.71 251.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "8.2pF / C0G"
-			(at 219.71 254 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "DevBoard:Capacitor_SMD__C_0603_1608Metric"
-			(at -22.86 -2.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -22.86 -2.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 215.9 252.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e1d860e4-7e11-5771-8491-a5c0726fea9d")
-		)
-		(pin "2"
-			(uuid "fd85cd9d-8a91-53d7-bbc5-42dc3c25953e")
-		)
-		(instances
-			(project "CoralC5-Core"
-				(path "/85c41429-7e40-520e-a425-d86b78022329/74a8a62a-9b00-5f7f-826a-d15ca1a04db7"
-					(reference "C19")
-					(unit 1)
-				)
-			)
-		)
-	)
+
 	(symbol
 		(lib_id "DevBoard:Device__C")
 		(at 140.97 152.4 0)
@@ -9456,86 +9226,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "DevBoard:Device__Crystal")
-		(at 236.22 242.57 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2d0b77b0-4201-58dd-92ad-96e0bd5bcce3")
-		(property "Reference" "Y2"
-			(at 236.22 231.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "32.768kHz / CL7pF"
-			(at 236.22 233.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "DevBoard:Crystal__Crystal_SMD_3215-2Pin_3.2x1.5mm"
-			(at -22.86 -2.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -22.86 -2.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 236.22 242.57 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e7478f34-3e9b-5799-b42e-1063148c3b58")
-		)
-		(pin "2"
-			(uuid "1436bc3c-a49e-5c50-baf7-09a671089804")
-		)
-		(instances
-			(project "CoralC5-Core"
-				(path "/85c41429-7e40-520e-a425-d86b78022329/74a8a62a-9b00-5f7f-826a-d15ca1a04db7"
-					(reference "Y2")
-					(unit 1)
-				)
-			)
-		)
-	)
+
 	(symbol
 		(lib_id "DevBoard:Device__C")
 		(at 212.09 123.19 0)
@@ -10146,86 +9837,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "DevBoard:Device__C")
-		(at 256.54 252.73 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "81540c9d-5f81-5b3f-a86a-71574dda64b7")
-		(property "Reference" "C20"
-			(at 260.35 251.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "8.2pF / C0G"
-			(at 260.35 254 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "DevBoard:Capacitor_SMD__C_0603_1608Metric"
-			(at -22.86 -2.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -22.86 -2.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 256.54 252.73 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f1b18989-e9bf-5a74-9a60-c8acdb2e049b")
-		)
-		(pin "2"
-			(uuid "81bef1a8-37e8-5948-b4e7-564e01f76b5c")
-		)
-		(instances
-			(project "CoralC5-Core"
-				(path "/85c41429-7e40-520e-a425-d86b78022329/74a8a62a-9b00-5f7f-826a-d15ca1a04db7"
-					(reference "C20")
-					(unit 1)
-				)
-			)
-		)
-	)
+
 	(symbol
 		(lib_id "DevBoard:Device__C")
 		(at 215.9 217.17 0)

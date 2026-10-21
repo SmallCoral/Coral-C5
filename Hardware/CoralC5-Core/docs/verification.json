@@ -3,9 +3,9 @@
   "erc_errors": 0,
   "erc_warnings": 0,
   "schematic_parity_issues": 0,
-  "physical_footprints": 54,
-  "mounted_components": 49,
-  "model_bound_components": 49,
+  "physical_footprints": 51,
+  "mounted_components": 46,
+  "model_bound_components": 46,
   "bare_board_features": [
     "J13",
     "TP1",
@@ -20,11 +20,14 @@
   ],
   "schematic_pages": 4,
   "stage": "partially routed; not a fabrication release",
-  "track_items": 86,
+  "track_items": 215,
   "zones": 0,
-  "numbered_pads_checked": 326,
+  "numbered_pads_checked": 320,
   "retired_references": {
-    "JP1": "USB 供电跳帽已删除，USB_VBUS 直接连接 D2 阳极，保留 D2 反灌隔离。"
+    "JP1": "USB 供电跳帽已删除，USB_VBUS 直接连接 D2 阳极，保留 D2 反灌隔离。",
+    "C19": "2026-10-21 按用户要求取消 32.768kHz LSE 晶体及其负载电容，原理图与 PCB 同步移除。",
+    "C20": "2026-10-21 按用户要求取消 32.768kHz LSE 晶体及其负载电容，原理图与 PCB 同步移除。",
+    "Y2": "2026-10-21 按用户要求取消 32.768kHz LSE 晶体及其负载电容，原理图与 PCB 同步移除。"
   },
   "remaining_erc": [],
   "remaining_drc": [
@@ -34,16 +37,16 @@
         {
           "description": "F.Cu 上 J2 的焊盘 A1 [GND]",
           "pos": {
-            "x": 133.109999,
-            "y": 88.7
+            "x": 119.559999,
+            "y": 70.75
           },
           "uuid": "a83d8fff-e698-441e-8fd4-b1a02699c892"
         },
         {
           "description": "J2 的 NPTH 焊盘",
           "pos": {
-            "x": 134.184999,
-            "y": 88.39
+            "x": 120.634999,
+            "y": 70.44
           },
           "uuid": "5c6b3a6e-4b3f-4399-b1c8-012c5de03046"
         }
@@ -57,16 +60,16 @@
         {
           "description": "F.Cu 上 J2 的焊盘 B12 [GND]",
           "pos": {
-            "x": 133.109999,
-            "y": 88.7
+            "x": 119.559999,
+            "y": 70.75
           },
           "uuid": "fde48006-4262-49d1-bfe3-0fb60ec51857"
         },
         {
           "description": "J2 的 NPTH 焊盘",
           "pos": {
-            "x": 134.184999,
-            "y": 88.39
+            "x": 120.634999,
+            "y": 70.44
           },
           "uuid": "5c6b3a6e-4b3f-4399-b1c8-012c5de03046"
         }
@@ -80,16 +83,16 @@
         {
           "description": "F.Cu 上 J2 的焊盘 A12 [GND]",
           "pos": {
-            "x": 133.109999,
-            "y": 82.3
+            "x": 119.559999,
+            "y": 64.35
           },
           "uuid": "0df3c0f3-746a-4e90-8a30-845258cc7a2b"
         },
         {
           "description": "J2 的 NPTH 焊盘",
           "pos": {
-            "x": 134.184999,
-            "y": 82.61
+            "x": 120.634999,
+            "y": 64.66
           },
           "uuid": "06b7a89a-2d9b-4eee-b739-4e65e8c00810"
         }
@@ -103,25 +106,70 @@
         {
           "description": "F.Cu 上 J2 的焊盘 B1 [GND]",
           "pos": {
-            "x": 133.109999,
-            "y": 82.3
+            "x": 119.559999,
+            "y": 64.35
           },
           "uuid": "df007aa5-3db8-4cca-8805-e48466a9a07c"
         },
         {
           "description": "J2 的 NPTH 焊盘",
           "pos": {
-            "x": 134.184999,
-            "y": 82.61
+            "x": 120.634999,
+            "y": 64.66
           },
           "uuid": "06b7a89a-2d9b-4eee-b739-4e65e8c00810"
         }
       ],
       "severity": "error",
       "type": "hole_clearance"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "走线 [PB14] (F.Cu), 长度: 0.1917 mm",
+          "pos": {
+            "x": 93.714466,
+            "y": 64.785534
+          },
+          "uuid": "6960253d-371a-4baf-b3ba-d1952ddf3080"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "走线 [PB15] (F.Cu), 长度: 0.0806 mm",
+          "pos": {
+            "x": 94.193019,
+            "y": 64.556981
+          },
+          "uuid": "ddd8db84-95c2-49b8-980e-b4879ad0dbac"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
+    },
+    {
+      "description": "Track has unconnected end",
+      "items": [
+        {
+          "description": "走线 [PD11] (F.Cu), 长度: 0.3787 mm",
+          "pos": {
+            "x": 96.232233,
+            "y": 63.767767
+          },
+          "uuid": "afde63f9-1ef8-4f80-97c0-f8e7854f2ed5"
+        }
+      ],
+      "severity": "warning",
+      "type": "track_dangling"
     }
   ],
-  "unconnected_items": 182,
+  "unconnected_items": 131,
   "resources": {
     "C1": {
       "footprint": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
@@ -297,18 +345,6 @@
         "${KIPRJMOD}/Models/C_0603_1608Metric.step"
       ]
     },
-    "C19": {
-      "footprint": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
-      "models": [
-        "${KIPRJMOD}/Models/C_0603_1608Metric.step"
-      ]
-    },
-    "C20": {
-      "footprint": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
-      "models": [
-        "${KIPRJMOD}/Models/C_0603_1608Metric.step"
-      ]
-    },
     "R5": {
       "footprint": "DevBoard:Resistor_SMD__R_0603_1608Metric",
       "models": [
@@ -349,12 +385,6 @@
       "footprint": "DevBoard:Crystal__Crystal_SMD_3225-4Pin_3.2x2.5mm",
       "models": [
         "${KIPRJMOD}/Models/Crystal_SMD_3225-4Pin_3.2x2.5mm.step"
-      ]
-    },
-    "Y2": {
-      "footprint": "DevBoard:Crystal__Crystal_SMD_3215-2Pin_3.2x1.5mm",
-      "models": [
-        "${KIPRJMOD}/Models/Crystal_SMD_3215-2Pin_3.2x1.5mm.step"
       ]
     },
     "D3": {
@@ -438,6 +468,6 @@
       "models": []
     }
   },
-  "passed_checks_shared_total": 2065,
+  "passed_checks_shared_total": 2055,
   "failed_checks_shared": []
 }

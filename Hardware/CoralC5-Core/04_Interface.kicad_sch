@@ -2495,7 +2495,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "晶体信号到金手指的四只零欧电阻默认不装"
+	(text "R45/R46 隔离 HSE；R47/R48 为 PC14/PC15 引出预留；四只零欧默认不装"
 		(exclude_from_sim no)
 		(at 15 276.86 0)
 		(effects

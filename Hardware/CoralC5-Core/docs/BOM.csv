@@ -28,8 +28,6 @@ C15,100nF / 16V,DevBoard:Capacitor_SMD__C_0603_1608Metric,False,${KIPRJMOD}/Mode
 C16,100nF / 16V,DevBoard:Capacitor_SMD__C_0603_1608Metric,False,${KIPRJMOD}/Models/C_0603_1608Metric.step
 C17,27pF / C0G,DevBoard:Capacitor_SMD__C_0603_1608Metric,False,${KIPRJMOD}/Models/C_0603_1608Metric.step
 C18,27pF / C0G,DevBoard:Capacitor_SMD__C_0603_1608Metric,False,${KIPRJMOD}/Models/C_0603_1608Metric.step
-C19,8.2pF / C0G,DevBoard:Capacitor_SMD__C_0603_1608Metric,False,${KIPRJMOD}/Models/C_0603_1608Metric.step
-C20,8.2pF / C0G,DevBoard:Capacitor_SMD__C_0603_1608Metric,False,${KIPRJMOD}/Models/C_0603_1608Metric.step
 R5,0 / VREF LINK,DevBoard:Resistor_SMD__R_0603_1608Metric,False,${KIPRJMOD}/Models/R_0603_1608Metric.step
 R6,10k,DevBoard:Resistor_SMD__R_0603_1608Metric,False,${KIPRJMOD}/Models/R_0603_1608Metric.step
 R7,10k / BOOT0,DevBoard:Resistor_SMD__R_0603_1608Metric,False,${KIPRJMOD}/Models/R_0603_1608Metric.step
@@ -37,7 +35,6 @@ SW1,RESET / SD-1107 / 3x6x2.5,DevBoard:SW_SD1107_2P_6x3_H2.5,False,${KIPRJMOD}/M
 SW2,BOOT0 / SD-1107 / 3x6x2.5,DevBoard:SW_SD1107_2P_6x3_H2.5,False,${KIPRJMOD}/Models/GENERIC_SD1107_H2.5.wrl
 U1,STM32C5A3VGT6,DevBoard:Package_QFP__LQFP-100_14x14mm_P0.5mm,False,${KIPRJMOD}/Models/LQFP-100_14x14mm_P0.5mm.step
 Y1,24MHz / CL18pF,DevBoard:Crystal__Crystal_SMD_3225-4Pin_3.2x2.5mm,False,${KIPRJMOD}/Models/Crystal_SMD_3225-4Pin_3.2x2.5mm.step
-Y2,32.768kHz / CL7pF,DevBoard:Crystal__Crystal_SMD_3215-2Pin_3.2x1.5mm,False,${KIPRJMOD}/Models/Crystal_SMD_3215-2Pin_3.2x1.5mm.step
 D3,YELLOW-GREEN,DevBoard:LED_0603_YellowGreen,False,${KIPRJMOD}/Models/LED_0603_YellowGreen.step
 D4,RED,DevBoard:LED_0603_Red,False,${KIPRJMOD}/Models/LED_0603_Red.step
 R45,0 / DNP,DevBoard:Resistor_SMD__R_0603_1608Metric,True,${KIPRJMOD}/Models/R_0603_1608Metric.step

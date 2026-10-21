@@ -9,7 +9,6 @@
 		(date "2026-10-19")
 		(rev "B1")
 		(company "CoralC5-Core")
-		(comment 1 "双板开发版本；仅完成摆放，尚未布线")
 	)
 	(lib_symbols)
 	(text "MCU、晶体、复位、USB、电源及状态灯保留在 Core"

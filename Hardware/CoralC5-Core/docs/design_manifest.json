@@ -34,9 +34,7 @@
     "C16",
     "C17",
     "C18",
-    "C19",
     "C2",
-    "C20",
     "C3",
     "C4",
     "C5",
@@ -76,11 +74,13 @@
     "U1",
     "U2",
     "U3",
-    "Y1",
-    "Y2"
+    "Y1"
   ],
   "retired_references": {
-    "JP1": "USB 供电跳帽已删除，USB_VBUS 直接连接 D2 阳极，保留 D2 反灌隔离。"
+    "JP1": "USB 供电跳帽已删除，USB_VBUS 直接连接 D2 阳极，保留 D2 反灌隔离。",
+    "C19": "2026-10-21 按用户要求取消 32.768kHz LSE 晶体及其负载电容，原理图与 PCB 同步移除。",
+    "C20": "2026-10-21 按用户要求取消 32.768kHz LSE 晶体及其负载电容，原理图与 PCB 同步移除。",
+    "Y2": "2026-10-21 按用户要求取消 32.768kHz LSE 晶体及其负载电容，原理图与 PCB 同步移除。"
   },
   "assignments": {
     "ETH_REFCLK": "PA1",
@@ -1601,5 +1601,10 @@
       "B49": "GND"
     },
     "electrical_compatibility": "Custom Coral-C5 Core/Expansion pair; Streamline mechanical geometry only; old electrical pinout is superseded."
+  },
+  "clock_configuration": {
+    "hse": "24MHz Y1 retained",
+    "lse": "not fitted; Y2/C19/C20 removed",
+    "pc14_pc15": "GPIO available through existing R47/R48 optional 0-ohm links; still DNP by default"
   }
 }

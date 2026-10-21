@@ -59,7 +59,9 @@ for key,name in [('C','CoralC5-Core'),('E','CoralC5-Expansion')]:
     check(name+' ERC clean',not any(s['violations'] for s in erc['sheets']))
     drc=json.loads((folder/'docs/drc.json').read_text(encoding='utf-8'))
     check(name+' schematic parity clean',not drc['schematic_parity'])
-    check(name+' no placement shorts, overlaps or silk errors',all(v['type']=='hole_clearance' for v in drc['violations']))
+    # Dangling ends are reported by native DRC while routing is incomplete.
+    # Keep them in remaining_drc without treating them as placement collisions.
+    check(name+' no placement shorts, overlaps or silk errors',all(v['type'] in ['hole_clearance','track_dangling'] for v in drc['violations']))
     tracks=list(board.GetTracks());zones=list(board.Zones())
     netnames={n.attrib['name'].replace('{slash}','/') for n in xml.findall('./nets/net')}
     check(name+' routed copper uses schematic nets',all(t.GetNetname().replace('{slash}','/') in netnames for t in tracks+zones))
@@ -141,6 +143,10 @@ for d,r,color in [('D3','R50','YELLOW-GREEN'),('D4','R51','RED')]:
 for pin,esd in [('A6',3),('B6',3),('A7',1),('B7',1)]:same('USB '+pin,C('J2',pin),C('U3',esd))
 same('USB DM',C('R3',2),C('U1',70));same('USB DP',C('R4',2),C('U1',71))
 check('VCAP separate from 3V3',netpin[C('C7',1)]!=netpin[C('U1',11)])
+for ref in ['Y2','C19','C20']:
+    check(ref+' removed with optional LSE',ref not in projects['C']['components'] and ref not in projects['C']['fps'])
+same('PC14 GPIO link retained without LSE',C('U1',8),C('R47',1))
+same('PC15 GPIO link retained without LSE',C('U1',9),C('R48',1))
 
 mapping=[('ETH_RXD0','U4',8),('ETH_RXD1','U4',7),('ETH_CRS_DV','U4',11),('ETH_MDIO','U4',12),('ETH_MDC','U4',13),('ETH_TXD0','U4',17),('ETH_TXD1','U4',18),('ETH_TXEN','U4',16),('PHY_NRST','U4',15),('PHY_INT','U4',14),('ETH_REFCLK','R27',2),('SD_SCK','R43',1),('SD_MOSI','R42',1),('SD_MISO','J7',7),('SD_CS','J7',2),('SD_DETECT','J7',10),('WIFI_TX','R35',1),('WIFI_RX','R36',1),('WIFI_EN','R30',1),('WIFI_BOOT','R34',1)]
 assign=projects['C']['manifest']['assignments']
@@ -197,5 +203,5 @@ for k,d in projects.items():
     (d['folder']/'docs/verification.json').write_text(json.dumps(d['result'],ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 result={'passed_checks':len(checks),'failed_checks':failures,'checks':checks,'legacy_pcb_sha256':before,'retired_references':retired,'stage':'split-board connectivity audit; routing incomplete; inspect native ERC/DRC reports before continuing'}
 (H/'Shared/verification.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-print(json.dumps({'passed_checks':len(checks),'failed_checks':failures,'Core':len(projects['C']['fps']),'Expansion':len(projects['E']['fps']),'remaining_hole_clearances':sum(len(v['result']['remaining_drc']) for v in projects.values())}))
+print(json.dumps({'passed_checks':len(checks),'failed_checks':failures,'Core':len(projects['C']['fps']),'Expansion':len(projects['E']['fps']),'remaining_drc_violations':sum(len(v['result']['remaining_drc']) for v in projects.values())}))
 sys.exit(1 if failures else 0)

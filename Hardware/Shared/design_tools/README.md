@@ -12,4 +12,4 @@ verify_split.py 检查两套工程的元件归属、全部编号焊盘网络（�
 & "D:\KiCad\10.0\bin\python.exe" Hardware/Shared/design_tools/verify_split.py
 ```
 
-检查脚本对应 B1 设计进行中的连通性检查，允许文档中列出的五处封装孔距问题，未连接项在报告中保留，不能作为制板放行检查。后续调整电路后，应同步修改对应功能连接条件。原单板的 115 个器件位号基线和 PCB 哈希保存在 Shared/legacy_baseline.json，归档时已经核对旧 PCB 内容。Python 示例路径应按本机 KiCad 安装位置调整。
+检查脚本对应 B1 设计进行中的连通性检查，允许文档中列出的五处封装孔距问题，未连接项和布线过程中的悬空线端在原生 DRC 报告中保留，悬空线端不计作器件摆放碰撞，不能作为制板放行检查。后续调整电路后，应同步修改对应功能连接条件。原单板的 115 个器件位号基线和 PCB 哈希保存在 Shared/legacy_baseline.json，归档时已经核对旧 PCB 内容。Python 示例路径应按本机 KiCad 安装位置调整。
