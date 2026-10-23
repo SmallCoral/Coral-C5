@@ -13,7 +13,7 @@ Coral-C5 现在分成核心板和扩展板。STM32C5A3VGT6、时钟、电源、U
 | 看电路 | [Core 原理图](Hardware/CoralC5-Core/docs/CoralC5-Core_Schematic.pdf)、[Expansion 原理图](Hardware/CoralC5-Expansion/docs/CoralC5-Expansion_Schematic.pdf) |
 | 接着写固件 | [固件说明](Firmware/README.md) |
 
-Core 沿用 Streamline 的 70.00×51.45mm 公共板形和 PCIe x8 形状的金手指，参照 H562 公开照片整理摆放。MCU 沿用 −45° 方向放在板中上部，复位按钮位于主控左上，BOOT0 与 USER 位于顶边，降压电源和 USB-C 在右侧。三个按键已补上用途丝印，左侧放了珊瑚 Logo 和 SmallCoral 署名，见 [Core 当前预览](Hardware/CoralC5-Core/docs/placement_top.png)。C5-EDGE-3 电气针序已经自定义，MCU 下半信号接正面 B 排，上半信号接背面 A 排，扩展板插槽同步配对，不能与旧电气针序混用。这里传的是 GPIO 和电源，不能插电脑 PCIe 插槽。Expansion 的 100×86mm 板框是本项目暂定尺寸，顶部放核心板插槽，左右各一组 2×24 排针，下方放 RJ45 和 microSD，右侧放外置天线无线模块。
+Core 沿用 Streamline 的 70.00×51.45mm 公共板形和 PCIe x8 形状的金手指，参照 H562 公开照片整理摆放。MCU 沿用 −45° 方向放在板中上部，复位按钮位于主控左上，BOOT0 与 USER 位于顶边，降压电源和 USB-C 在右侧。三个按键已补上用途丝印，左侧放了珊瑚 Logo 和 Designed by SmallCoral 署名，见 [Core 当前预览](Hardware/CoralC5-Core/docs/placement_top.png)。C5-EDGE-3 电气针序已经自定义，MCU 下半信号接正面 B 排，上半信号接背面 A 排，扩展板插槽同步配对，不能与旧电气针序混用。这里传的是 GPIO 和电源，不能插电脑 PCIe 插槽。Expansion 的 100×86mm 板框是本项目暂定尺寸，顶部放核心板插槽，左右各一组 2×24 排针，下方放 RJ45 和 microSD，右侧放外置天线无线模块。
 
 板上保留 LAN8720A 百兆网口、ESP32-C3-MINI-1U 的 2.4GHz Wi-Fi 和 Bluetooth LE，以及走 SPI3 的 microSD。无线天线座使用 I-PEX MHF III，选尾线时要按这个规格核对。两组排针引出 84 路 GPIO，PC14、PC15 直接连接金手指和排针。PH0、PH1 只接 Core 的 24MHz 晶振，金手指 A13、A14 及 J9 的 33、34 脚不连接。
 

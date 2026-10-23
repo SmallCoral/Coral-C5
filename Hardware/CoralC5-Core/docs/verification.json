@@ -484,7 +484,7 @@
     ]
   },
   "silkscreen_review": {
-    "date": "2026-10-23T20:48:25",
+    "date": "2026-10-23T20:51:40",
     "button_labels": {
       "SW1": "RESET",
       "SW2": "BOOT0",
@@ -505,6 +505,8 @@
     "remaining_drc_warnings": 3,
     "remaining_unconnected_items": 1,
     "preview": "placement_top.png",
-    "logo_source": "../../Shared/branding/README.md"
+    "logo_source": "../../Shared/branding/README.md",
+    "caption": "Designed by SmallCoral",
+    "caption_font_mm": 0.9
   }
 }

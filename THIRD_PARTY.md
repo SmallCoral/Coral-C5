@@ -29,4 +29,4 @@ Streamline 公共符号、板框金手指封装、母座封装及 STEP 来自 [C
 
 ## 珊瑚 Logo
 
-Core 丝印中的珊瑚图案沿用 [SmallCoral/Coral-Wave](https://github.com/SmallCoral/Coral-Wave/blob/main/Images/coral-logo.svg) 的 Logo。原始 SVG、随附的 MIT 许可和转换说明保存在 [branding](Hardware/Shared/branding/README.md)，原许可中的版权署名为 Coral Launcher contributors，2025。板上采用单色轮廓，图案下方署名 SmallCoral。
+Core 丝印中的珊瑚图案沿用 [SmallCoral/Coral-Wave](https://github.com/SmallCoral/Coral-Wave/blob/main/Images/coral-logo.svg) 的 Logo。原始 SVG、随附的 MIT 许可和转换说明保存在 [branding](Hardware/Shared/branding/README.md)，原许可中的版权署名为 Coral Launcher contributors，2025。板上采用单色轮廓，图案下方署名 Designed by SmallCoral。

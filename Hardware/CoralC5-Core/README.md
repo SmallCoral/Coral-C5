@@ -2,7 +2,7 @@
 
 用 KiCad 10 打开 CoralC5-Core.kicad_pro。本板保留 STM32C5A3VGT6 最小系统、24MHz HSE 晶体、独立 3.3V 降压、USB-C、复位与 BOOT、用户按键和两颗 LED，通过 J13 金手指插入 Expansion。
 
-正面丝印已补上 RESET、BOOT0 和 USER，用户按键下方标有 PD2。左侧空白处放了从 Coral-Wave 沿用的珊瑚 Logo，下方署名 SmallCoral。图案转换成 11mm 单色轮廓，封装和来源放在 [Logo 说明](../Shared/branding/README.md)，可在 KiCad 中整组移动。
+正面丝印已补上 RESET、BOOT0 和 USER，用户按键下方标有 PD2。左侧空白处放了从 Coral-Wave 沿用的珊瑚 Logo，下方署名 Designed by SmallCoral。图案转换成 11mm 单色轮廓，封装和来源放在 [Logo 说明](../Shared/branding/README.md)，可在 KiCad 中整组移动。
 
 核心板已改为 1.60mm 双层板，只保留 F.Cu 和 B.Cu。原先两个内层没有走线或铜皮，已按用户要求删除；顶底层已有布线、通孔和器件摆放保留。
 

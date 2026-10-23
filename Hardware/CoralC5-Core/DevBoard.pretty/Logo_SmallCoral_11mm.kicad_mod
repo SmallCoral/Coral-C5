@@ -374,5 +374,5 @@
       (xy 5.100712 2.650178)
       (xy 5.163345 2.587544)
     ) (stroke (width 0) (type solid)) (fill solid) (layer "F.SilkS") (uuid "3ffa1d93-d75f-45d1-8857-78a1808c9bd9"))
-  (fp_text user "SmallCoral" (at 0 6.65) (layer "F.SilkS") (uuid "2cab607a-0234-45c5-99b7-4d113986978b") (effects (font (size 1 1) (thickness 0.15))))
+  (fp_text user "Designed by SmallCoral" (at 0 6.65) (layer "F.SilkS") (uuid "2cab607a-0234-45c5-99b7-4d113986978b") (effects (font (size 0.9 0.9) (thickness 0.15))))
 )
