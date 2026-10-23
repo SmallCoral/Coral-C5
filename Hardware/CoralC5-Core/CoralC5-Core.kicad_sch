@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "CoralC5-Core 模块总览")
-		(date "2026-10-19")
+		(date "2026-10-23")
 		(rev "B1")
 		(company "CoralC5-Core")
 	)

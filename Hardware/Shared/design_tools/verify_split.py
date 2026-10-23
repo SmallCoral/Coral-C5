@@ -63,10 +63,12 @@ for key,name in [('C','CoralC5-Core'),('E','CoralC5-Expansion')]:
     # Keep them in remaining_drc without treating them as placement collisions.
     check(name+' no placement shorts, overlaps or silk errors',all(v['type'] in ['hole_clearance','track_dangling'] for v in drc['violations']))
     tracks=list(board.GetTracks());zones=list(board.Zones())
+    copper_zones=[z for z in zones if not z.GetIsRuleArea()]
     netnames={n.attrib['name'].replace('{slash}','/') for n in xml.findall('./nets/net')}
-    check(name+' routed copper uses schematic nets',all(t.GetNetname().replace('{slash}','/') in netnames for t in tracks+zones))
+    check(name+' routed copper uses schematic nets',all(t.GetNetname().replace('{slash}','/') in netnames for t in tracks+copper_zones))
     stage='partially routed; not a fabrication release' if tracks or zones else 'unrouted placement template'
-    check(name+' 4 layers 1.6mm',board.GetCopperLayerCount()==4 and abs(pcb.ToMM(board.GetDesignSettings().GetBoardThickness())-1.6)<1e-6)
+    expected_layers=2 if key=='C' else 4
+    check(name+' '+str(expected_layers)+' layers 1.6mm',board.GetCopperLayerCount()==expected_layers and abs(pcb.ToMM(board.GetDesignSettings().GetBoardThickness())-1.6)<1e-6)
     erc_items=[v for s in erc['sheets'] for v in s['violations']]
     result={'project':name,'erc_errors':sum(v['severity']=='error' for v in erc_items),'erc_warnings':sum(v['severity']=='warning' for v in erc_items),'schematic_parity_issues':len(drc['schematic_parity']),'physical_footprints':len(fps),'mounted_components':len(bom),'model_bound_components':len(bom),'bare_board_features':bare,'generic_envelope_models':generic,'schematic_pages':len(manifest['pages']),'stage':stage,'track_items':len(tracks),'zones':len(zones),'numbered_pads_checked':sum(bool(p.GetNumber()) for f in fps.values() for p in f.Pads()),'retired_references':manifest.get('retired_references',{}),'remaining_erc':erc_items,'remaining_drc':drc['violations'],'unconnected_items':len(drc['unconnected_items']),'resources':resources}
     projects[key]={'folder':folder,'manifest':manifest,'board':board,'fps':fps,'components':components,'result':result}
@@ -83,7 +85,8 @@ shared_interface=json.loads((H/'Shared/interface.json').read_text(encoding='utf-
 check('Shared and both board contact contracts match',shared_interface['contacts']==interface==projects['E']['manifest']['interface'])
 pinmap=projects['C']['manifest']['mcu_pinmap'];gpios={v:k for k,v in pinmap.items() if v.startswith('P')}
 check('98 mating contacts',len(interface)==98)
-check('86 GPIO coverage',len(gpios)==86 and {v['gpio'] for v in interface.values() if v['gpio']}==set(gpios))
+exported_gpios=set(gpios)-{'PH0','PH1'}
+check('84 GPIO exports; PH0/PH1 reserved for HSE',len(gpios)==86 and {v['gpio'] for v in interface.values() if v['gpio']}==exported_gpios)
 for contact,d in interface.items():
     if d['net'] is None:
         check(contact+' explicit NC',netpin.get(C('J13',contact),'unconnected').startswith('unconnected') and netpin.get(E('J14',contact),'unconnected').startswith('unconnected'))
@@ -111,13 +114,13 @@ for contact,pad in edgepads.items():
     d=interface[contact]
     if d['mcu_pin']:
         check(contact+' MCU physical half matches contact face',(mcupads[d['mcu_pin']].GetPosition().y>cy)==front)
-for side,count in [('A',45),('B',43)]:
+for side,count in [('A',43),('B',43)]:
     contacts=sorted([k for k,d in interface.items() if k.startswith(side) and d['mcu_pin']],key=lambda k:edgepads[k].GetPosition().x)
     xs=[mcupads[interface[k]['mcu_pin']].GetPosition().x for k in contacts]
     check(side+' physical left-to-right signal ordering',len(xs)==count and xs==sorted(xs))
 exported={d['mcu_pin'] for d in interface.values() if d['mcu_pin']}
-expected={p.GetNumber() for p in mcu.Pads() if netpin[C('U1',p.GetNumber())] not in ['GND','+3V3',netpin[C('C7',1)]]}
-check('All 88 non-power MCU signals exported exactly once',len([d for d in interface.values() if d['mcu_pin']])==88 and exported==expected)
+expected={p.GetNumber() for p in mcu.Pads() if netpin[C('U1',p.GetNumber())] not in ['GND','+3V3',netpin[C('C7',1)],'PH0','PH1']}
+check('All 86 non-power non-HSE MCU signals exported exactly once',len([d for d in interface.values() if d['mcu_pin']])==86 and exported==expected)
 
 same('Core buck feedback',C('U2',1),C('L1',2),C('U1',11),E('J12',1))
 same('Expansion buck feedback',E('U6',1),E('L2',2),E('U5',3),E('J7',4))
@@ -130,7 +133,11 @@ else:
 distinct('Both 3V3 domains, 5V and ground distinct',C('U2',1),E('U6',1),C('U2',3),C('U2',4))
 check('Four-line SWD only on Expansion','J12' not in projects['C']['fps'] and 'J12' in projects['E']['fps'])
 for pin,net in [('1','+3V3'),('2','PA13'),('3','PA14'),('4','GND')]:check('SWD '+pin,netpin[E('J12',pin)]==net)
-for i,net in enumerate(['+3V3','PA13','PA14','GND'],1):check('Core debug TP'+str(i),netpin[C('TP'+str(i),1)]==net)
+for i,net in enumerate(['+3V3','PA13','PA14','GND'],1):
+    ref='TP'+str(i)
+    if ref in projects['C']['manifest'].get('removed_board_features',{}):
+        check('Core removed debug '+ref,ref not in projects['C']['components'] and ref not in projects['C']['fps'])
+    else:check('Core debug '+ref,netpin.get(C(ref,1))==net)
 same('Reset RC and button',C('U1',14),C('SW1',1),C('R6',2),C('C16',1),E('TP5',1))
 same('BOOT0 is PH2 pin94',C('U1',94),C('SW2',1),C('R7',1))
 same('User key PD2',C('U1',83),C('SW5',1))
@@ -141,12 +148,23 @@ for d,r,color in [('D3','R50','YELLOW-GREEN'),('D4','R51','RED')]:
     check(d+' correct color',projects['C']['components'][d].findtext('value')==color)
     check(r+' 1k current limit',projects['C']['components'][r].findtext('value')=='1k')
 for pin,esd in [('A6',3),('B6',3),('A7',1),('B7',1)]:same('USB '+pin,C('J2',pin),C('U3',esd))
-same('USB DM',C('R3',2),C('U1',70));same('USB DP',C('R4',2),C('U1',71))
+same('USB DM ESD to zero-ohm link',C('U3',6),C('R3',1))
+same('USB DM link to MCU',C('R3',2),C('U1',70))
+same('USB DP ESD to zero-ohm link',C('U3',4),C('R4',1))
+same('USB DP link to MCU',C('R4',2),C('U1',71))
+for ref in ['R3','R4']:
+    check(ref+' USB zero-ohm link',projects['C']['components'][ref].findtext('value')=='0R' and projects['C']['fps'][ref].GetValue()=='0R')
 check('VCAP separate from 3V3',netpin[C('C7',1)]!=netpin[C('U1',11)])
 for ref in ['Y2','C19','C20']:
     check(ref+' removed with optional LSE',ref not in projects['C']['components'] and ref not in projects['C']['fps'])
-same('PC14 GPIO link retained without LSE',C('U1',8),C('R47',1))
-same('PC15 GPIO link retained without LSE',C('U1',9),C('R48',1))
+for ref in ['R45','R46','R47','R48']:
+    check(ref+' removed from schematic and PCB',ref not in projects['C']['components'] and ref not in projects['C']['fps'])
+same('PC14 directly exported without LSE or link',C('U1',8),C('J13','A16'),E('J14','A16'),E('J9',31))
+same('PC15 directly exported without LSE or link',C('U1',9),C('J13','A15'),E('J14','A15'),E('J9',32))
+same('HSE PH0 retained locally',C('U1',12),C('Y1',1),C('C17',1))
+same('HSE PH1 retained locally',C('U1',13),C('Y1',3),C('C18',1))
+for pin in ['33','34']:
+    check('J9.'+pin+' unused after HSE export removal',netpin[E('J9',pin)].startswith('unconnected'))
 
 mapping=[('ETH_RXD0','U4',8),('ETH_RXD1','U4',7),('ETH_CRS_DV','U4',11),('ETH_MDIO','U4',12),('ETH_MDC','U4',13),('ETH_TXD0','U4',17),('ETH_TXD1','U4',18),('ETH_TXEN','U4',16),('PHY_NRST','U4',15),('PHY_INT','U4',14),('ETH_REFCLK','R27',2),('SD_SCK','R43',1),('SD_MOSI','R42',1),('SD_MISO','J7',7),('SD_CS','J7',2),('SD_DETECT','J7',10),('WIFI_TX','R35',1),('WIFI_RX','R36',1),('WIFI_EN','R30',1),('WIFI_BOOT','R34',1)]
 assign=projects['C']['manifest']['assignments']
@@ -174,7 +192,7 @@ for func,signal in functions.items():check('DS15137 '+func+' AF',af[(assign[func
 
 rows=list(csv.DictReader((projects['E']['folder']/'docs/header_pinout.csv').open(encoding='utf-8-sig')))
 check('Two 2x24 headers',len(rows)==96 and Counter(r['header'] for r in rows)=={'J8':48,'J9':48})
-check('Header GPIO coverage',len({r['gpio'] for r in rows if r['gpio']})==86)
+check('Header GPIO coverage excluding HSE',len({r['gpio'] for r in rows if r['gpio']})==84 and {r['gpio'] for r in rows if r['gpio']}==exported_gpios)
 for r in rows:
     check(r['header']+'.'+r['pin']+' header mapping',netpin[E(r['header'],r['pin'])]==r['net'])
     if r['edge_contact']:check(r['header']+'.'+r['pin']+' current edge contact',interface[r['edge_contact']]['net']==r['net'])

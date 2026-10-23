@@ -326,39 +326,41 @@
     },
     "A13": {
       "standard": "PC13",
-      "gpio": "PH1",
-      "net": "PH1_EDGE",
-      "mcu_pin": "13",
+      "gpio": null,
+      "net": null,
+      "mcu_pin": "",
       "function": "",
-      "clock_link": "R46",
+      "clock_link": "",
       "custom": true,
       "source_contact": "B38",
       "copper_layer": "B.Cu",
       "mcu_half": "upper",
       "mcu_x_mm": 99.372955,
-      "mcu_y_mm": 67.772955
+      "mcu_y_mm": 67.772955,
+      "reserved_for": "PH1 HSE only"
     },
     "A14": {
       "standard": "PE6",
-      "gpio": "PH0",
-      "net": "PH0_EDGE",
-      "mcu_pin": "12",
+      "gpio": null,
+      "net": null,
+      "mcu_pin": "",
       "function": "",
-      "clock_link": "R45",
+      "clock_link": "",
       "custom": true,
       "source_contact": "A38",
       "copper_layer": "B.Cu",
       "mcu_half": "upper",
       "mcu_x_mm": 99.726509,
-      "mcu_y_mm": 67.419402
+      "mcu_y_mm": 67.419402,
+      "reserved_for": "PH0 HSE only"
     },
     "A15": {
       "standard": "PE5",
       "gpio": "PC15",
-      "net": "PC15_EDGE",
+      "net": "PC15",
       "mcu_pin": "9",
       "function": "",
-      "clock_link": "R48",
+      "clock_link": "",
       "custom": true,
       "source_contact": "A11",
       "copper_layer": "B.Cu",
@@ -369,10 +371,10 @@
     "A16": {
       "standard": "PE4",
       "gpio": "PC14",
-      "net": "PC14_EDGE",
+      "net": "PC14",
       "mcu_pin": "8",
       "function": "",
-      "clock_link": "R47",
+      "clock_link": "",
       "custom": true,
       "source_contact": "A12",
       "copper_layer": "B.Cu",
@@ -1594,8 +1596,8 @@
   },
   "upstream_revision": "27dc9a9413d3e3f1fc1cdf63371ded3b01293c0f",
   "routing_order": {
-    "revision": "C5-EDGE-2",
-    "date": "2026-10-20",
+    "revision": "C5-EDGE-3",
+    "date": "2026-10-22",
     "view": "Core front/component view, edge connector below MCU; increasing X is left to right on both faces in this same view.",
     "mcu_reference": "U1",
     "mcu_center_mm": [
@@ -1616,10 +1618,12 @@
       "copper_layer": "B.Cu",
       "mcu_half": "upper",
       "mcu_pin_range": "76-100,1-25",
-      "signal_contacts": "A2-A46",
-      "signal_count": 45
+      "signal_contacts": "A2-A46 except A13/A14",
+      "signal_count": 43
     },
     "unused_contacts": [
+      "A13",
+      "A14",
       "B45",
       "B46"
     ],

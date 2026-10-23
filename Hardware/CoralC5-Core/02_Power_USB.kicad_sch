@@ -6,10 +6,10 @@
 	(paper "A4")
 	(title_block
 		(title "电源输入、三点三伏降压与原生 USB")
-		(date "2026-10-19")
+		(date "2026-10-23")
 		(rev "B1")
 		(company "CoralC5-Core")
-		(comment 1 "双板开发版本；仅完成摆放，尚未布线")
+		(comment 1 "布线复查版本；剩余问题见 DRC 记录")
 	)
 	(lib_symbols
 		(symbol "DevBoard:Connector_Generic__Conn_01x02"
@@ -4017,84 +4017,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "DevBoard:Device__R")
-		(at 106.68 144.78 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "18a61d37-ffb2-5933-abe4-11436bb1e9d5")
-		(property "Reference" "R4"
-			(at 106.68 144.78 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "22"
-			(at 106.68 146.812 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "DevBoard:Resistor_SMD__R_0603_1608Metric"
-			(at -55.88 -38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -55.88 -38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 106.68 144.78 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2db3aa4d-0e1a-5f2f-856e-5598defde66f")
-		)
-		(pin "2"
-			(uuid "9a1a87fa-3ddd-5b3e-9ea6-890f757ca0b9")
-		)
-		(instances
-			(project "CoralC5-Core"
-				(path "/85c41429-7e40-520e-a425-d86b78022329/864407e1-5936-5bc7-915c-23278a5808f5"
-					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
+
 	(symbol
 		(lib_id "DevBoard:Device__R")
 		(at 74.93 137.16 90)
@@ -5046,84 +4969,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "DevBoard:Device__R")
-		(at 106.68 142.24 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d0ee1094-326e-5ffb-9add-f0969bd7067d")
-		(property "Reference" "R3"
-			(at 106.68 142.24 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "22"
-			(at 106.68 140.208 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "DevBoard:Resistor_SMD__R_0603_1608Metric"
-			(at -55.88 -38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -55.88 -38.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 106.68 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9575d4f3-89ea-5837-8456-abdb4fb3b7c2")
-		)
-		(pin "2"
-			(uuid "2e4877b4-1f4d-5700-9cf8-eb22d19c22ee")
-		)
-		(instances
-			(project "CoralC5-Core"
-				(path "/85c41429-7e40-520e-a425-d86b78022329/864407e1-5936-5bc7-915c-23278a5808f5"
-					(reference "R3")
-					(unit 1)
-				)
-			)
-		)
-	)
+
 	(symbol
 		(lib_id "DevBoard:Power_Protection__USBLC6-2SC6")
 		(at 96.52 142.24 0)
@@ -5332,6 +5178,163 @@
 			(project "CoralC5-Core"
 				(path "/85c41429-7e40-520e-a425-d86b78022329/864407e1-5936-5bc7-915c-23278a5808f5"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+
+	(symbol
+		(lib_id "DevBoard:Device__R")
+		(at 106.68 144.78 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "18a61d37-ffb2-5933-abe4-11436bb1e9d5")
+		(property "Reference" "R4"
+			(at 106.68 144.78 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 106.68 146.812 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "DevBoard:Resistor_SMD__R_0603_1608Metric"
+			(at -55.88 -38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -55.88 -38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 106.68 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2db3aa4d-0e1a-5f2f-856e-5598defde66f")
+		)
+		(pin "2"
+			(uuid "9a1a87fa-3ddd-5b3e-9ea6-890f757ca0b9")
+		)
+		(instances
+			(project "CoralC5-Core"
+				(path "/85c41429-7e40-520e-a425-d86b78022329/864407e1-5936-5bc7-915c-23278a5808f5"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DevBoard:Device__R")
+		(at 106.68 142.24 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d0ee1094-326e-5ffb-9add-f0969bd7067d")
+		(property "Reference" "R3"
+			(at 106.68 142.24 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0R"
+			(at 106.68 140.208 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "DevBoard:Resistor_SMD__R_0603_1608Metric"
+			(at -55.88 -38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at -55.88 -38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 106.68 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9575d4f3-89ea-5837-8456-abdb4fb3b7c2")
+		)
+		(pin "2"
+			(uuid "2e4877b4-1f4d-5700-9cf8-eb22d19c22ee")
+		)
+		(instances
+			(project "CoralC5-Core"
+				(path "/85c41429-7e40-520e-a425-d86b78022329/864407e1-5936-5bc7-915c-23278a5808f5"
+					(reference "R3")
 					(unit 1)
 				)
 			)

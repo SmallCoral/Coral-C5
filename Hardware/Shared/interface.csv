@@ -11,10 +11,10 @@ A9,PC1,PC2,PC2,17,,,True,A8,B.Cu,upper
 A10,PC0,PC1,PC1,16,ETH_MDC,,True,A9,B.Cu,upper
 A11,PC15,PC0,PC0,15,,,True,A10,B.Cu,upper
 A12,PC14,,NRST,14,,,True,A2,B.Cu,upper
-A13,PC13,PH1,PH1_EDGE,13,,R46,True,B38,B.Cu,upper
-A14,PE6,PH0,PH0_EDGE,12,,R45,True,A38,B.Cu,upper
-A15,PE5,PC15,PC15_EDGE,9,,R48,True,A11,B.Cu,upper
-A16,PE4,PC14,PC14_EDGE,8,,R47,True,A12,B.Cu,upper
+A13,PC13,,,,,,True,B38,B.Cu,upper
+A14,PE6,,,,,,True,A38,B.Cu,upper
+A15,PE5,PC15,PC15,9,,,True,A11,B.Cu,upper
+A16,PE4,PC14,PC14,8,,,True,A12,B.Cu,upper
 A17,PE3,PC13,PC13,7,,,True,A13,B.Cu,upper
 A18,PE2,PH15,PH15,6,,,True,A19,B.Cu,upper
 A19,U1,PE6,PE6,5,,,True,A14,B.Cu,upper

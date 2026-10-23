@@ -29,10 +29,10 @@ J9,27,PE5,PE5,4,A20,,,True
 J9,28,PE6,PE6,5,A19,,,True
 J9,29,PH15,PH15,6,A18,,,True
 J9,30,PC13,PC13,7,A17,,,True
-J9,31,PC14_EDGE,PC14,8,A16,,R47,False
-J9,32,PC15_EDGE,PC15,9,A15,,R48,False
-J9,33,PH0_EDGE,PH0,12,A14,,R45,False
-J9,34,PH1_EDGE,PH1,13,A13,,R46,False
+J9,31,PC14,PC14,8,A16,,,True
+J9,32,PC15,PC15,9,A15,,,True
+J9,33,unconnected-(J9-Pin_33-Pad33),,,,NC; PH0/PH1 reserved for HSE on Core,,False
+J9,34,unconnected-(J9-Pin_34-Pad34),,,,NC; PH0/PH1 reserved for HSE on Core,,False
 J9,35,PC0,PC0,15,A11,,,True
 J9,36,PC1,PC1,16,A10,ETH_MDC,,True
 J9,37,PC2,PC2,17,A9,,,True

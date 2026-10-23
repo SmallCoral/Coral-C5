@@ -407,7 +407,7 @@
 				(pin bidirectional line
 					(at -27.94 0.0 0)
 					(length 5.08)
-					(name "A13 / PH1_EDGE"
+					(name "A13 / NC"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -425,7 +425,7 @@
 				(pin bidirectional line
 					(at -27.94 -5.08 0)
 					(length 5.08)
-					(name "A14 / PH0_EDGE"
+					(name "A14 / NC"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -443,7 +443,7 @@
 				(pin bidirectional line
 					(at -27.94 -10.16 0)
 					(length 5.08)
-					(name "A15 / PC15_EDGE"
+					(name "A15 / PC15"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -461,7 +461,7 @@
 				(pin bidirectional line
 					(at -27.94 -15.24 0)
 					(length 5.08)
-					(name "A16 / PC14_EDGE"
+					(name "A16 / PC14"
 						(effects
 							(font
 								(size 1.0 1.0)
@@ -2615,50 +2615,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 104.14)
-			(xy 66.04 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "95a82e9c-9be3-56d3-a77d-93ec4d13a5f3")
-	)
-	(global_label "PH1_EDGE"
-		(shape bidirectional)
-		(at 66.04 104.14 180)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify right)
-		)
-		(uuid "1874e3cb-1266-5e08-811c-ac0d7eee461f")
-	)
-	(wire
-		(pts
-			(xy 71.12 109.22)
-			(xy 66.04 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c193498-eb78-537f-b5d8-1b135a7e5305")
-	)
-	(global_label "PH0_EDGE"
-		(shape bidirectional)
-		(at 66.04 109.22 180)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify right)
-		)
-		(uuid "5f316aa5-f41b-566d-919f-032f5d2a3f3c")
-	)
-	(wire
-		(pts
 			(xy 71.12 114.3)
 			(xy 66.04 114.3)
 		)
@@ -2668,7 +2624,7 @@
 		)
 		(uuid "8266df6a-2601-57cb-a662-bafaf7ced08a")
 	)
-	(global_label "PC15_EDGE"
+	(global_label "PC15"
 		(shape bidirectional)
 		(at 66.04 114.3 180)
 		(effects
@@ -2690,7 +2646,7 @@
 		)
 		(uuid "ef64c29c-d2d5-5f0f-854a-43f4fb1cfd3d")
 	)
-	(global_label "PC14_EDGE"
+	(global_label "PC14"
 		(shape bidirectional)
 		(at 66.04 119.38 180)
 		(effects
@@ -6119,4 +6075,6 @@
 		(uuid "b656d3d3-8d2a-5b31-a6b7-ad6466fc3d09")
 	)
 	(embedded_fonts no)
+	(no_connect (at 71.12 104.14) (uuid "a3a3585b-a5e9-4ac4-bfc6-0a8e9bf9c163"))
+	(no_connect (at 71.12 109.22) (uuid "bb2906fc-7bc7-4aad-ab89-fcb3dfc35cf9"))
 )

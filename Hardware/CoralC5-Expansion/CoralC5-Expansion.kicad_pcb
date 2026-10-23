@@ -9122,28 +9122,28 @@
 			(at -11 -3.6)
 			(size 0.7 2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "PH1_EDGE")
+			(net "unconnected-(J14A-A13_{slash}_NC-PadA13)")
 			(uuid "be9acaa2-253c-4203-b02b-218a74971c11")
 		)
 		(pad "A14" smd rect
 			(at -10 -3.6)
 			(size 0.7 2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "PH0_EDGE")
+			(net "unconnected-(J14A-A14_{slash}_NC-PadA14)")
 			(uuid "a63126d4-1342-45cc-ad82-d15cabbfbeef")
 		)
 		(pad "A15" smd rect
 			(at -9 -3.6)
 			(size 0.7 2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "PC15_EDGE")
+			(net "PC15")
 			(uuid "ffa4fe5a-08ce-4610-a5a8-bc4cd4bf8bf4")
 		)
 		(pad "A16" smd rect
 			(at -8 -3.6)
 			(size 0.7 2)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(net "PC14_EDGE")
+			(net "PC14")
 			(uuid "30e64cbe-f1b4-405c-9301-019c56b95eb1")
 		)
 		(pad "A17" smd rect
@@ -12151,7 +12151,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "PC14_EDGE")
+			(net "PC14")
 			(uuid "fb8c41e1-21c2-427b-97a6-bda8c148653f")
 		)
 		(pad "32" thru_hole circle
@@ -12160,7 +12160,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "PC15_EDGE")
+			(net "PC15")
 			(uuid "0f49e3eb-b6fa-476e-9415-538a717789d9")
 		)
 		(pad "33" thru_hole circle
@@ -12169,7 +12169,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "PH0_EDGE")
+			(net "unconnected-(J9-Pin_33-Pad33)")
 			(uuid "f0ae6858-7c20-4843-82df-2b572214b723")
 		)
 		(pad "34" thru_hole circle
@@ -12178,7 +12178,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "PH1_EDGE")
+			(net "unconnected-(J9-Pin_34-Pad34)")
 			(uuid "42ff2e5b-6fd5-4f3c-b6b0-6af219b9fde2")
 		)
 		(pad "35" thru_hole circle

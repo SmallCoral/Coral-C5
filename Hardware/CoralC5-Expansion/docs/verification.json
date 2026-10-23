@@ -49,7 +49,7 @@
       "type": "hole_clearance"
     }
   ],
-  "unconnected_items": 316,
+  "unconnected_items": 314,
   "resources": {
     "J14": {
       "footprint": "DevBoard:Streamline_Socket",
@@ -498,6 +498,38 @@
       ]
     }
   },
-  "passed_checks_shared_total": 2055,
-  "failed_checks_shared": []
+  "passed_checks_shared_total": 2019,
+  "failed_checks_shared": [],
+  "manual_review": {
+    "report": "../../Shared/full_review_2026-10-23.md",
+    "findings": [
+      {
+        "id": "EXP_J14_NPTH_CLEARANCE",
+        "board": "CoralC5-Expansion",
+        "status": "open",
+        "actual_mm": 0.05,
+        "minimum_mm": 0.25,
+        "drc_items": 1
+      },
+      {
+        "id": "EXP_LOCAL_DECOUPLING_PLACEMENT",
+        "board": "CoralC5-Expansion",
+        "status": "open",
+        "refs": [
+          "C21",
+          "C22",
+          "C24",
+          "C30",
+          "C34"
+        ],
+        "issue": "7 to16mm straight-line distances to supply pins; move local bypass capacitors before routing"
+      },
+      {
+        "id": "EXP_ROUTING_INCOMPLETE",
+        "board": "CoralC5-Expansion",
+        "status": "open",
+        "unconnected_items": 314
+      }
+    ]
+  }
 }

@@ -6,135 +6,12 @@
 	(paper "A3")
 	(title_block
 		(title "公共金手指与核心板操作")
-		(date "2026-10-19")
+		(date "2026-10-23")
 		(rev "B1")
 		(company "CoralC5-Core")
-		(comment 1 "双板开发版本；仅完成摆放，尚未布线")
+		(comment 1 "布线复查版本；剩余问题见 DRC 记录")
 	)
 	(lib_symbols
-		(symbol "DevBoard:Connector__TestPoint"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.762)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "TP"
-				(at 0 6.858 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TestPoint"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "test point"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "test point tp"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Pin* Test*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "Connector__TestPoint_0_1"
-				(circle
-					(center 0 3.302)
-					(radius 0.762)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "Connector__TestPoint_1_1"
-				(pin passive line
-					(at 0 0 90)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "DevBoard:CoralC5_Streamline_Edge"
 			(pin_names
 				(offset 1.016)
@@ -428,7 +305,7 @@
 				(pin passive line
 					(at -27.94 0 0)
 					(length 5.08)
-					(name "A13_/_PH1_EDGE"
+					(name "A13_/_NC"
 						(effects
 							(font
 								(size 1 1)
@@ -446,7 +323,7 @@
 				(pin passive line
 					(at -27.94 -5.08 0)
 					(length 5.08)
-					(name "A14_/_PH0_EDGE"
+					(name "A14_/_NC"
 						(effects
 							(font
 								(size 1 1)
@@ -464,7 +341,7 @@
 				(pin passive line
 					(at -27.94 -10.16 0)
 					(length 5.08)
-					(name "A15_/_PC15_EDGE"
+					(name "A15_/_PC15"
 						(effects
 							(font
 								(size 1 1)
@@ -482,7 +359,7 @@
 				(pin passive line
 					(at -27.94 -15.24 0)
 					(length 5.08)
-					(name "A16_/_PC14_EDGE"
+					(name "A16_/_PC14"
 						(effects
 							(font
 								(size 1 1)
@@ -2495,7 +2372,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "R45/R46 隔离 HSE；R47/R48 为 PC14/PC15 引出预留；四只零欧默认不装"
+	(text "PH0/PH1 仅接 HSE；PC14/PC15 直连金手指"
 		(exclude_from_sim no)
 		(at 15 276.86 0)
 		(effects
@@ -2506,7 +2383,7 @@
 		)
 		(uuid "0b7da5ef-e88c-5aed-860a-051bebbb973d")
 	)
-	(text "四线 XH 调试座位于 Expansion；本板仅保留小测试点"
+	(text "四线 XH 调试座位于 Expansion；Core 调试测试点已移除"
 		(exclude_from_sim no)
 		(at 15 266.7 0)
 		(effects
@@ -2531,6 +2408,14 @@
 	(no_connect
 		(at 325.12 147.32)
 		(uuid "4d5f8443-b8ea-4055-ab92-78e4798b2cd2")
+	)
+	(no_connect
+		(at 71.12 104.14)
+		(uuid "6cef5550-a5f1-46d2-8f97-65cc53826303")
+	)
+	(no_connect
+		(at 71.12 109.22)
+		(uuid "6d9bc044-1f1b-40e2-9f68-7794b4bbac69")
 	)
 	(no_connect
 		(at 325.12 142.24)
@@ -2618,16 +2503,6 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 248.92) (xy 271.78 248.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "164a3d11-6cf1-498d-85ef-8b2eeb6a0a52")
-	)
-	(wire
-		(pts
 			(xy 325.12 55.88) (xy 330.2 55.88)
 		)
 		(stroke
@@ -2635,26 +2510,6 @@
 			(type default)
 		)
 		(uuid "193abc09-53c1-5d70-bf0b-89cab4505e55")
-	)
-	(wire
-		(pts
-			(xy 247.65 238.76) (xy 231.14 238.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1c6fab99-3788-4c97-9795-38e66599a958")
-	)
-	(wire
-		(pts
-			(xy 255.27 238.76) (xy 271.78 238.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1de9420a-0cfe-42ad-9974-ac82e4f7167b")
 	)
 	(wire
 		(pts
@@ -2698,16 +2553,6 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 251.46) (xy 83.82 251.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "32bd4e35-9ac6-5a18-a4de-b4d3fd3710ae")
-	)
-	(wire
-		(pts
 			(xy 325.12 132.08) (xy 330.2 132.08)
 		)
 		(stroke
@@ -2725,16 +2570,6 @@
 			(type default)
 		)
 		(uuid "379a4c89-bc28-5329-8cc1-8285177bd2a9")
-	)
-	(wire
-		(pts
-			(xy 40.64 251.46) (xy 35.56 251.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "385593e9-51d5-5636-b961-f504d44f7cc8")
 	)
 	(wire
 		(pts
@@ -2778,16 +2613,6 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 259.08) (xy 271.78 259.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3f5e7a4c-bc6b-4f83-b422-4a6717b169b9")
-	)
-	(wire
-		(pts
 			(xy 269.24 71.12) (xy 264.16 71.12)
 		)
 		(stroke
@@ -2825,16 +2650,6 @@
 			(type default)
 		)
 		(uuid "4e843da9-5f75-5520-97ef-7c8eb629a446")
-	)
-	(wire
-		(pts
-			(xy 247.65 259.08) (xy 231.14 259.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4f8b4fd2-fe86-4202-be9c-7a1729e4c312")
 	)
 	(wire
 		(pts
@@ -2988,16 +2803,6 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 228.6) (xy 231.14 228.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "776e5f93-0435-4b9c-8c3f-b9a98343c72c")
-	)
-	(wire
-		(pts
 			(xy 325.12 152.4) (xy 330.2 152.4)
 		)
 		(stroke
@@ -3015,16 +2820,6 @@
 			(type default)
 		)
 		(uuid "7b48487a-f5a9-5f24-8462-a2805073d288")
-	)
-	(wire
-		(pts
-			(xy 71.12 104.14) (xy 66.04 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b755ccc-d6e1-5c2a-8921-6e58ee35daf9")
 	)
 	(wire
 		(pts
@@ -3155,16 +2950,6 @@
 			(type default)
 		)
 		(uuid "9d4247f0-e11f-5e34-a2fb-d0c915a9aad3")
-	)
-	(wire
-		(pts
-			(xy 71.12 109.22) (xy 66.04 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9fae8496-440c-5c54-8779-fced9cee49e9")
 	)
 	(wire
 		(pts
@@ -3355,26 +3140,6 @@
 			(type default)
 		)
 		(uuid "baca3384-5d49-5368-a213-c7e8b9637221")
-	)
-	(wire
-		(pts
-			(xy 247.65 248.92) (xy 231.14 248.92)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc92ccd4-6022-47fb-a057-bd9b184a3e51")
-	)
-	(wire
-		(pts
-			(xy 137.16 251.46) (xy 132.08 251.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bdaa7d36-f722-5ab6-b3d7-ebf84a38e29e")
 	)
 	(wire
 		(pts
@@ -3648,16 +3413,6 @@
 	)
 	(wire
 		(pts
-			(xy 255.27 228.6) (xy 271.78 228.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f380bbec-3ad7-4894-b053-424b406a61bc")
-	)
-	(wire
-		(pts
 			(xy 181.61 213.36) (xy 186.69 213.36)
 		)
 		(stroke
@@ -3715,16 +3470,6 @@
 			(type default)
 		)
 		(uuid "fad05e22-546c-5415-8dd5-45fb0ede118a")
-	)
-	(wire
-		(pts
-			(xy 185.42 251.46) (xy 180.34 251.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fbc5739a-9852-516e-a756-5f51d7c58fba")
 	)
 	(wire
 		(pts
@@ -4054,28 +3799,6 @@
 			)
 		)
 	)
-	(global_label "PA13"
-		(shape bidirectional)
-		(at 83.82 251.46 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "2ba016eb-6f12-51ed-999d-7faf93d927f9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 83.82 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "PC10"
 		(shape bidirectional)
 		(at 264.16 137.16 180)
@@ -4186,28 +3909,6 @@
 			)
 		)
 	)
-	(global_label "PC14_EDGE"
-		(shape bidirectional)
-		(at 271.78 248.92 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "40c40910-ceef-43a5-b0b9-2b34076f23f1")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 271.78 248.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "PA2"
 		(shape bidirectional)
 		(at 66.04 48.26 180)
@@ -4308,28 +4009,6 @@
 		(uuid "474dba7e-28d2-5a57-b895-c557e5331bef")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 132.08 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PC15_EDGE"
-		(shape bidirectional)
-		(at 271.78 259.08 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "475f85bf-c2f7-4f88-8992-a23c36625bd7")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 271.78 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4472,28 +4151,6 @@
 			)
 		)
 	)
-	(global_label "+3V3"
-		(shape bidirectional)
-		(at 35.56 251.46 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "5250dcca-bb9e-57b2-a355-3fb771f1481d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 35.56 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "GND"
 		(shape bidirectional)
 		(at 316.23 213.36 0)
@@ -4516,7 +4173,7 @@
 			)
 		)
 	)
-	(global_label "PC15_EDGE"
+	(global_label "PC15"
 		(shape bidirectional)
 		(at 66.04 114.3 180)
 		(effects
@@ -5000,7 +4657,7 @@
 			)
 		)
 	)
-	(global_label "PC14_EDGE"
+	(global_label "PC14"
 		(shape bidirectional)
 		(at 66.04 119.38 180)
 		(effects
@@ -5308,28 +4965,6 @@
 			)
 		)
 	)
-	(global_label "PH1_EDGE"
-		(shape bidirectional)
-		(at 66.04 104.14 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "9265e376-21ca-5ce2-96fc-15dbb84a2aaf")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 66.04 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "+3V3"
 		(shape bidirectional)
 		(at 143.51 213.36 180)
@@ -5364,28 +4999,6 @@
 		(uuid "9ba4a7bb-df17-51a9-97db-75c50eb98e97")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 66.04 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PH1"
-		(shape bidirectional)
-		(at 271.78 238.76 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "9c45d81d-e8cb-4c51-b171-7994ad4db11d")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 271.78 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5540,50 +5153,6 @@
 		(uuid "ae3432df-9887-514c-8771-6fdb5e439ba1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 66.04 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PH0"
-		(shape bidirectional)
-		(at 231.14 228.6 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "b2d68d22-6faa-48cd-bada-bf5ab4f45203")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 231.14 228.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PH0_EDGE"
-		(shape bidirectional)
-		(at 66.04 109.22 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "b37add69-021b-5aaf-81df-e86e10c86c3f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 66.04 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5814,28 +5383,6 @@
 			)
 		)
 	)
-	(global_label "PH1_EDGE"
-		(shape bidirectional)
-		(at 231.14 238.76 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "cd8331c7-d8d8-465d-9f52-070919f5d3c6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 231.14 238.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "PE14"
 		(shape bidirectional)
 		(at 132.08 134.62 0)
@@ -5880,50 +5427,6 @@
 			)
 		)
 	)
-	(global_label "PA14"
-		(shape bidirectional)
-		(at 132.08 251.46 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "d1d9fcb2-2168-576a-abd8-450579cc43e2")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 132.08 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PC14"
-		(shape bidirectional)
-		(at 231.14 248.92 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "d35a18f4-fe06-421d-adf6-f1b671f818d9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 231.14 248.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "+3V3"
 		(shape bidirectional)
 		(at 330.2 152.4 0)
@@ -5958,28 +5461,6 @@
 		(uuid "d6f906bc-6f2d-5b8e-a30d-a82e6044a39b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 330.2 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PH0_EDGE"
-		(shape bidirectional)
-		(at 271.78 228.6 0)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify left)
-		)
-		(uuid "d7da51ab-a00e-4891-88bd-59d549057c53")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 271.78 228.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6210,28 +5691,6 @@
 			)
 		)
 	)
-	(global_label "GND"
-		(shape bidirectional)
-		(at 180.34 251.46 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "e9c6b520-4fb6-543a-bc14-90e1abb331a6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 180.34 251.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
 	(global_label "PD3"
 		(shape bidirectional)
 		(at 264.16 106.68 180)
@@ -6244,28 +5703,6 @@
 		(uuid "f34dced2-013f-5023-aa47-067eb9dc6e77")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 264.16 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "PC15"
-		(shape bidirectional)
-		(at 231.14 259.08 180)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "f6fe6b3a-6de2-4a2e-98e8-7fef7bc51af5")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 231.14 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6396,162 +5833,6 @@
 			(justify right)
 		)
 		(uuid "bf404b61-e4e7-5b95-ac4f-9fc8fc4d71c2")
-	)
-	(symbol
-		(lib_id "DevBoard:Device__R")
-		(at 251.46 248.92 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "1af66c60-b6a8-5d68-b9d8-afa0e9f248e7")
-		(property "Reference" "R47"
-			(at 251.46 243.904 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0 / DNP"
-			(at 251.46 246.204 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "DevBoard:Resistor_SMD__R_0603_1608Metric"
-			(at 198.12 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 198.12 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 251.46 248.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "730e13e9-89c7-50be-a983-64f457f06ff6")
-		)
-		(pin "2"
-			(uuid "0a09a73e-368d-5c83-aa01-14b753ecfd8e")
-		)
-		(instances
-			(project "CoralC5-Core"
-				(path "/85c41429-7e40-520e-a425-d86b78022329/d26173da-a26d-50f4-8596-ef1da0dd0c82"
-					(reference "R47")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "DevBoard:Device__R")
-		(at 251.46 238.76 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "3a9b40b1-2db2-5dca-9af5-712ab07546cd")
-		(property "Reference" "R46"
-			(at 251.46 233.744 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0 / DNP"
-			(at 251.46 236.044 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "DevBoard:Resistor_SMD__R_0603_1608Metric"
-			(at -91.44 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at -91.44 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 251.46 238.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "68adb2e1-2faa-5eb0-965d-6fa9c86998b2")
-		)
-		(pin "2"
-			(uuid "052758f0-681e-55b0-95a8-3ece2f4dce60")
-		)
-		(instances
-			(project "CoralC5-Core"
-				(path "/85c41429-7e40-520e-a425-d86b78022329/d26173da-a26d-50f4-8596-ef1da0dd0c82"
-					(reference "R46")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "DevBoard:Device__R")
@@ -7156,234 +6437,6 @@
 		)
 	)
 	(symbol
-		(lib_id "DevBoard:Connector__TestPoint")
-		(at 185.42 251.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7daa9ed5-693a-5908-a311-381b36ae72f3")
-		(property "Reference" "TP4"
-			(at 185.42 244.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 185.42 247.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "DevBoard:TestPoint__TestPoint_Pad_D1.0mm"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 185.42 251.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9149a0df-96cc-5c5a-8ec4-95ae940fa298")
-		)
-		(instances
-			(project "CoralC5-Core"
-				(path "/85c41429-7e40-520e-a425-d86b78022329/d26173da-a26d-50f4-8596-ef1da0dd0c82"
-					(reference "TP4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "DevBoard:Device__R")
-		(at 251.46 228.6 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "a291be81-28c2-5393-a841-94a02fcd8755")
-		(property "Reference" "R45"
-			(at 251.46 223.584 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0 / DNP"
-			(at 251.46 225.884 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "DevBoard:Resistor_SMD__R_0603_1608Metric"
-			(at 0 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 251.46 228.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f9c48a74-cd78-5df1-9cc7-77739f410214")
-		)
-		(pin "2"
-			(uuid "dd7fdb4b-affa-5136-a9d2-b4fe1af4c6df")
-		)
-		(instances
-			(project "CoralC5-Core"
-				(path "/85c41429-7e40-520e-a425-d86b78022329/d26173da-a26d-50f4-8596-ef1da0dd0c82"
-					(reference "R45")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "DevBoard:Connector__TestPoint")
-		(at 40.64 251.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a9d412be-7619-5785-bbee-5ac5b7f0ddad")
-		(property "Reference" "TP1"
-			(at 40.64 244.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VTREF"
-			(at 40.64 247.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "DevBoard:TestPoint__TestPoint_Pad_D1.0mm"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 40.64 251.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bf286825-49d8-5778-ad67-abfd7f437ce3")
-		)
-		(instances
-			(project "CoralC5-Core"
-				(path "/85c41429-7e40-520e-a425-d86b78022329/d26173da-a26d-50f4-8596-ef1da0dd0c82"
-					(reference "TP1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "DevBoard:Device__LED")
 		(at 307.34 213.36 180)
 		(unit 1)
@@ -7830,81 +6883,6 @@
 		)
 	)
 	(symbol
-		(lib_id "DevBoard:Connector__TestPoint")
-		(at 137.16 251.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b90d0603-e495-52bc-9441-748d5830ce09")
-		(property "Reference" "TP3"
-			(at 137.16 244.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SWCLK"
-			(at 137.16 247.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "DevBoard:TestPoint__TestPoint_Pad_D1.0mm"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 137.16 251.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4c6eecc2-5562-54f4-9e6e-b30692700d95")
-		)
-		(instances
-			(project "CoralC5-Core"
-				(path "/85c41429-7e40-520e-a425-d86b78022329/d26173da-a26d-50f4-8596-ef1da0dd0c82"
-					(reference "TP3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "DevBoard:Device__R")
 		(at 91.44 210.82 0)
 		(unit 1)
@@ -7979,159 +6957,6 @@
 			(project "CoralC5-Core"
 				(path "/85c41429-7e40-520e-a425-d86b78022329/d26173da-a26d-50f4-8596-ef1da0dd0c82"
 					(reference "R49")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "DevBoard:Device__R")
-		(at 251.46 259.08 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp yes)
-		(uuid "d0229417-a93a-5a6d-ada1-f393cbf7dab7")
-		(property "Reference" "R48"
-			(at 251.46 254.064 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "0 / DNP"
-			(at 251.46 256.364 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "DevBoard:Resistor_SMD__R_0603_1608Metric"
-			(at 198.12 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 198.12 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 251.46 259.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0da4ebb1-9151-56fb-95c4-1d632d681ff2")
-		)
-		(pin "2"
-			(uuid "bc9e60c1-49ba-53ab-9160-dca51cdfb44d")
-		)
-		(instances
-			(project "CoralC5-Core"
-				(path "/85c41429-7e40-520e-a425-d86b78022329/d26173da-a26d-50f4-8596-ef1da0dd0c82"
-					(reference "R48")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "DevBoard:Connector__TestPoint")
-		(at 88.9 251.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "deb4d3ec-81a3-57b4-ae4f-88043ab6bf82")
-		(property "Reference" "TP2"
-			(at 88.9 244.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SWDIO"
-			(at 88.9 247.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "DevBoard:TestPoint__TestPoint_Pad_D1.0mm"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 88.9 251.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1c971eab-2ae8-5031-b126-ef11048800cd")
-		)
-		(instances
-			(project "CoralC5-Core"
-				(path "/85c41429-7e40-520e-a425-d86b78022329/d26173da-a26d-50f4-8596-ef1da0dd0c82"
-					(reference "TP2")
 					(unit 1)
 				)
 			)

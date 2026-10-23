@@ -10,8 +10,8 @@ J2,USB-C / USB2.0 FS,DevBoard:Connector_USB__USB_C_Receptacle_GCT_USB4105-xx-A_1
 L1,6.8uH / SRN6045TA-6R8M,DevBoard:Inductor_SMD__L_Bourns_SRN6045TA,False,${KIPRJMOD}/Models/L_Bourns_SRN6045TA.step
 R1,5.1k / 1%,DevBoard:Resistor_SMD__R_0603_1608Metric,False,${KIPRJMOD}/Models/R_0603_1608Metric.step
 R2,5.1k / 1%,DevBoard:Resistor_SMD__R_0603_1608Metric,False,${KIPRJMOD}/Models/R_0603_1608Metric.step
-R3,22,DevBoard:Resistor_SMD__R_0603_1608Metric,False,${KIPRJMOD}/Models/R_0603_1608Metric.step
-R4,22,DevBoard:Resistor_SMD__R_0603_1608Metric,False,${KIPRJMOD}/Models/R_0603_1608Metric.step
+R3,0R,DevBoard:Resistor_SMD__R_0603_1608Metric,False,${KIPRJMOD}/Models/R_0603_1608Metric.step
+R4,0R,DevBoard:Resistor_SMD__R_0603_1608Metric,False,${KIPRJMOD}/Models/R_0603_1608Metric.step
 R52,100k / 1%,DevBoard:Resistor_SMD__R_0603_1608Metric,False,${KIPRJMOD}/Models/R_0603_1608Metric.step
 R53,150k / 1%,DevBoard:Resistor_SMD__R_0603_1608Metric,False,${KIPRJMOD}/Models/R_0603_1608Metric.step
 U2,AP63203WU-7,DevBoard:Package_TO_SOT_SMD__TSOT-23-6,False,${KIPRJMOD}/Models/TSOT-23-6.step
@@ -37,10 +37,6 @@ U1,STM32C5A3VGT6,DevBoard:Package_QFP__LQFP-100_14x14mm_P0.5mm,False,${KIPRJMOD}
 Y1,24MHz / CL18pF,DevBoard:Crystal__Crystal_SMD_3225-4Pin_3.2x2.5mm,False,${KIPRJMOD}/Models/Crystal_SMD_3225-4Pin_3.2x2.5mm.step
 D3,YELLOW-GREEN,DevBoard:LED_0603_YellowGreen,False,${KIPRJMOD}/Models/LED_0603_YellowGreen.step
 D4,RED,DevBoard:LED_0603_Red,False,${KIPRJMOD}/Models/LED_0603_Red.step
-R45,0 / DNP,DevBoard:Resistor_SMD__R_0603_1608Metric,True,${KIPRJMOD}/Models/R_0603_1608Metric.step
-R46,0 / DNP,DevBoard:Resistor_SMD__R_0603_1608Metric,True,${KIPRJMOD}/Models/R_0603_1608Metric.step
-R47,0 / DNP,DevBoard:Resistor_SMD__R_0603_1608Metric,True,${KIPRJMOD}/Models/R_0603_1608Metric.step
-R48,0 / DNP,DevBoard:Resistor_SMD__R_0603_1608Metric,True,${KIPRJMOD}/Models/R_0603_1608Metric.step
 R49,10k,DevBoard:Resistor_SMD__R_0603_1608Metric,False,${KIPRJMOD}/Models/R_0603_1608Metric.step
 R50,1k,DevBoard:Resistor_SMD__R_0603_1608Metric,False,${KIPRJMOD}/Models/R_0603_1608Metric.step
 R51,1k,DevBoard:Resistor_SMD__R_0603_1608Metric,False,${KIPRJMOD}/Models/R_0603_1608Metric.step

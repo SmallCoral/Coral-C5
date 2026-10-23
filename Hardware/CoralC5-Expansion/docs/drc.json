@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/drc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-10-20T11:41:23",
+    "date": "2026-10-23T18:02:30",
     "ignored_checks": [
         {
             "description": "Footprint has no courtyard defined",
@@ -26,9 +26,10 @@
     ],
     "included_severities": [
         "error",
-        "warning"
+        "warning",
+        "exclusion"
     ],
-    "kicad_version": "10.0.5",
+    "kicad_version": "10.0.6",
     "schematic_parity": [],
     "source": "CoralC5-Expansion.kicad_pcb",
     "unconnected_items": [
@@ -5832,53 +5833,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "J9 的PTH 焊盘 34 [PH1_EDGE]",
-                    "pos": {
-                        "x": 62.265001,
-                        "y": 110.435001
-                    },
-                    "uuid": "42ff2e5b-6fd5-4f3c-b6b0-6af219b9fde2"
-                },
-                {
-                    "description": "F.Cu 上 J14 的焊盘 A13 [PH1_EDGE]",
-                    "pos": {
-                        "x": 89.0,
-                        "y": 55.025
-                    },
-                    "uuid": "be9acaa2-253c-4203-b02b-218a74971c11"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "J9 的PTH 焊盘 33 [PH0_EDGE]",
-                    "pos": {
-                        "x": 59.725001,
-                        "y": 110.435001
-                    },
-                    "uuid": "f0ae6858-7c20-4843-82df-2b572214b723"
-                },
-                {
-                    "description": "F.Cu 上 J14 的焊盘 A14 [PH0_EDGE]",
-                    "pos": {
-                        "x": 90.0,
-                        "y": 55.025
-                    },
-                    "uuid": "a63126d4-1342-45cc-ad82-d15cabbfbeef"
-                }
-            ],
-            "severity": "error",
-            "type": "unconnected_items"
-        },
-        {
-            "description": "Missing connection between items",
-            "items": [
-                {
-                    "description": "J9 的PTH 焊盘 32 [PC15_EDGE]",
+                    "description": "J9 的PTH 焊盘 32 [PC15]",
                     "pos": {
                         "x": 62.265001,
                         "y": 107.895001
@@ -5886,7 +5841,7 @@
                     "uuid": "0f49e3eb-b6fa-476e-9415-538a717789d9"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A15 [PC15_EDGE]",
+                    "description": "F.Cu 上 J14 的焊盘 A15 [PC15]",
                     "pos": {
                         "x": 91.0,
                         "y": 55.025
@@ -5901,7 +5856,7 @@
             "description": "Missing connection between items",
             "items": [
                 {
-                    "description": "J9 的PTH 焊盘 31 [PC14_EDGE]",
+                    "description": "J9 的PTH 焊盘 31 [PC14]",
                     "pos": {
                         "x": 59.725001,
                         "y": 107.895001
@@ -5909,7 +5864,7 @@
                     "uuid": "fb8c41e1-21c2-427b-97a6-bda8c148653f"
                 },
                 {
-                    "description": "F.Cu 上 J14 的焊盘 A16 [PC14_EDGE]",
+                    "description": "F.Cu 上 J14 的焊盘 A16 [PC14]",
                     "pos": {
                         "x": 92.0,
                         "y": 55.025

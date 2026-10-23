@@ -5436,7 +5436,7 @@
 			(pin passive line
 				(at -27.94 0.0 0)
 				(length 5.08)
-				(name "A13 / PH1_EDGE"
+				(name "A13 / NC"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -5454,7 +5454,7 @@
 			(pin passive line
 				(at -27.94 -5.08 0)
 				(length 5.08)
-				(name "A14 / PH0_EDGE"
+				(name "A14 / NC"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -5472,7 +5472,7 @@
 			(pin passive line
 				(at -27.94 -10.16 0)
 				(length 5.08)
-				(name "A15 / PC15_EDGE"
+				(name "A15 / PC15"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -5490,7 +5490,7 @@
 			(pin passive line
 				(at -27.94 -15.24 0)
 				(length 5.08)
-				(name "A16 / PC14_EDGE"
+				(name "A16 / PC14"
 					(effects
 						(font
 							(size 1.0 1.0)

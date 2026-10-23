@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <export version="E">
   <design>
-    <source>D:\dev\qrs\stm32\Coral-C5\Hardware\CoralC5-Expansion\CoralC5-Expansion.kicad_sch</source>
-    <date>2026-10-20T11:39:26</date>
-    <tool>Eeschema 10.0.5</tool>
+    <source>C:\Users\sc\Documents\Dev\Hardware\stm32c5a3\Hardware\CoralC5-Expansion\CoralC5-Expansion.kicad_sch</source>
+    <date>2026-10-23T18:02:26</date>
+    <tool>Eeschema 10.0.6</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
         <title>CoralC5-Expansion 模块总览</title>
@@ -2437,10 +2437,10 @@
         <pin num="A10" name="A10_/_PC1" type="bidirectional"/>
         <pin num="A11" name="A11_/_PC0" type="bidirectional"/>
         <pin num="A12" name="A12_/_NRST" type="bidirectional"/>
-        <pin num="A13" name="A13_/_PH1_EDGE" type="bidirectional"/>
-        <pin num="A14" name="A14_/_PH0_EDGE" type="bidirectional"/>
-        <pin num="A15" name="A15_/_PC15_EDGE" type="bidirectional"/>
-        <pin num="A16" name="A16_/_PC14_EDGE" type="bidirectional"/>
+        <pin num="A13" name="A13_/_NC" type="bidirectional"/>
+        <pin num="A14" name="A14_/_NC" type="bidirectional"/>
+        <pin num="A15" name="A15_/_PC15" type="bidirectional"/>
+        <pin num="A16" name="A16_/_PC14" type="bidirectional"/>
         <pin num="A17" name="A17_/_PC13" type="bidirectional"/>
         <pin num="A18" name="A18_/_PH15" type="bidirectional"/>
         <pin num="A19" name="A19_/_PE6" type="bidirectional"/>
@@ -3302,12 +3302,12 @@
       <node ref="J14" pin="A17" pinfunction="A17_/_PC13_A17" pintype="bidirectional"/>
       <node ref="J9" pin="30" pinfunction="Pin_30_30" pintype="passive"/>
     </net>
-    <net code="88" name="PC14_EDGE" class="Default">
-      <node ref="J14" pin="A16" pinfunction="A16_/_PC14_EDGE_A16" pintype="bidirectional"/>
+    <net code="88" name="PC14" class="Default">
+      <node ref="J14" pin="A16" pinfunction="A16_/_PC14_A16" pintype="bidirectional"/>
       <node ref="J9" pin="31" pinfunction="Pin_31_31" pintype="passive"/>
     </net>
-    <net code="89" name="PC15_EDGE" class="Default">
-      <node ref="J14" pin="A15" pinfunction="A15_/_PC15_EDGE_A15" pintype="bidirectional"/>
+    <net code="89" name="PC15" class="Default">
+      <node ref="J14" pin="A15" pinfunction="A15_/_PC15_A15" pintype="bidirectional"/>
       <node ref="J9" pin="32" pinfunction="Pin_32_32" pintype="passive"/>
     </net>
     <net code="90" name="PD0" class="Default">
@@ -3448,97 +3448,101 @@
       <node ref="J14" pin="B20" pinfunction="B20_/_PE15_B20" pintype="bidirectional"/>
       <node ref="J8" pin="25" pinfunction="Pin_25_25" pintype="passive"/>
     </net>
-    <net code="122" name="PH0_EDGE" class="Default">
-      <node ref="J14" pin="A14" pinfunction="A14_/_PH0_EDGE_A14" pintype="bidirectional"/>
-      <node ref="J9" pin="33" pinfunction="Pin_33_33" pintype="passive"/>
-    </net>
-    <net code="123" name="PH1_EDGE" class="Default">
-      <node ref="J14" pin="A13" pinfunction="A13_/_PH1_EDGE_A13" pintype="bidirectional"/>
-      <node ref="J9" pin="34" pinfunction="Pin_34_34" pintype="passive"/>
-    </net>
-    <net code="124" name="PH2" class="Default">
+    <net code="122" name="PH2" class="Default">
       <node ref="J14" pin="A28" pinfunction="A28_/_PH2_A28" pintype="bidirectional"/>
       <node ref="J9" pin="19" pinfunction="Pin_19_19" pintype="passive"/>
     </net>
-    <net code="125" name="PH3" class="Default">
+    <net code="123" name="PH3" class="Default">
       <node ref="J14" pin="B44" pinfunction="B44_/_PH3_B44" pintype="bidirectional"/>
       <node ref="J8" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
     </net>
-    <net code="126" name="PH4" class="Default">
+    <net code="124" name="PH4" class="Default">
       <node ref="J14" pin="A7" pinfunction="A7_/_PH4_A7" pintype="bidirectional"/>
       <node ref="J7" pin="10" pinfunction="DET_A_10" pintype="passive"/>
       <node ref="J9" pin="39" pinfunction="Pin_39_39" pintype="passive"/>
       <node ref="R44" pin="2" pintype="passive"/>
     </net>
-    <net code="127" name="PH5" class="Default">
+    <net code="125" name="PH5" class="Default">
       <node ref="J14" pin="A5" pinfunction="A5_/_PH5_A5" pintype="bidirectional"/>
       <node ref="J9" pin="40" pinfunction="Pin_40_40" pintype="passive"/>
     </net>
-    <net code="128" name="PH15" class="Default">
+    <net code="126" name="PH15" class="Default">
       <node ref="J14" pin="A18" pinfunction="A18_/_PH15_A18" pintype="bidirectional"/>
       <node ref="J9" pin="29" pinfunction="Pin_29_29" pintype="passive"/>
     </net>
-    <net code="129" name="PHY_1V2" class="Default">
+    <net code="127" name="PHY_1V2" class="Default">
       <node ref="C25" pin="1" pintype="passive"/>
       <node ref="C26" pin="1" pintype="passive"/>
       <node ref="U4" pin="6" pinfunction="VDDCR_6" pintype="power_out"/>
     </net>
-    <net code="130" name="VREF_MCU" class="Default">
+    <net code="128" name="VREF_MCU" class="Default">
       <node ref="J14" pin="A6" pinfunction="A6_/_VREF_MCU_A6" pintype="bidirectional"/>
       <node ref="TP6" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="131" name="unconnected-(J3-NC-Pad7)" class="Default">
+    <net code="129" name="unconnected-(J3-NC-Pad7)" class="Default">
       <node ref="J3" pin="7" pinfunction="NC_7" pintype="no_connect"/>
     </net>
-    <net code="132" name="unconnected-(J14B-B45_{slash}_NC-PadB45)" class="Default">
+    <net code="130" name="unconnected-(J9-Pin_33-Pad33)" class="Default">
+      <node ref="J9" pin="33" pinfunction="Pin_33_33" pintype="passive+no_connect"/>
+    </net>
+    <net code="131" name="unconnected-(J9-Pin_34-Pad34)" class="Default">
+      <node ref="J9" pin="34" pinfunction="Pin_34_34" pintype="passive+no_connect"/>
+    </net>
+    <net code="132" name="unconnected-(J14A-A13_{slash}_NC-PadA13)" class="Default">
+      <node ref="J14" pin="A13" pinfunction="A13_/_NC_A13" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="133" name="unconnected-(J14A-A14_{slash}_NC-PadA14)" class="Default">
+      <node ref="J14" pin="A14" pinfunction="A14_/_NC_A14" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="134" name="unconnected-(J14B-B45_{slash}_NC-PadB45)" class="Default">
       <node ref="J14" pin="B45" pinfunction="B45_/_NC_B45" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="133" name="unconnected-(J14B-B46_{slash}_NC-PadB46)" class="Default">
+    <net code="135" name="unconnected-(J14B-B46_{slash}_NC-PadB46)" class="Default">
       <node ref="J14" pin="B46" pinfunction="B46_/_NC_B46" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="134" name="unconnected-(U4-XTAL2-Pad4)" class="Default">
+    <net code="136" name="unconnected-(U4-XTAL2-Pad4)" class="Default">
       <node ref="U4" pin="4" pinfunction="XTAL2_4" pintype="output+no_connect"/>
     </net>
-    <net code="135" name="unconnected-(U5B-NC-Pad4)" class="Default">
+    <net code="137" name="unconnected-(U5B-NC-Pad4)" class="Default">
       <node ref="U5" pin="4" pinfunction="NC_4" pintype="no_connect"/>
     </net>
-    <net code="136" name="unconnected-(U5B-NC-Pad7)" class="Default">
+    <net code="138" name="unconnected-(U5B-NC-Pad7)" class="Default">
       <node ref="U5" pin="7" pinfunction="NC_7" pintype="no_connect"/>
     </net>
-    <net code="137" name="unconnected-(U5B-NC-Pad9)" class="Default">
+    <net code="139" name="unconnected-(U5B-NC-Pad9)" class="Default">
       <node ref="U5" pin="9" pinfunction="NC_9" pintype="no_connect"/>
     </net>
-    <net code="138" name="unconnected-(U5B-NC-Pad10)" class="Default">
+    <net code="140" name="unconnected-(U5B-NC-Pad10)" class="Default">
       <node ref="U5" pin="10" pinfunction="NC_10" pintype="no_connect"/>
     </net>
-    <net code="139" name="unconnected-(U5B-NC-Pad15)" class="Default">
+    <net code="141" name="unconnected-(U5B-NC-Pad15)" class="Default">
       <node ref="U5" pin="15" pinfunction="NC_15" pintype="no_connect"/>
     </net>
-    <net code="140" name="unconnected-(U5B-NC-Pad17)" class="Default">
+    <net code="142" name="unconnected-(U5B-NC-Pad17)" class="Default">
       <node ref="U5" pin="17" pinfunction="NC_17" pintype="no_connect"/>
     </net>
-    <net code="141" name="unconnected-(U5B-NC-Pad24)" class="Default">
+    <net code="143" name="unconnected-(U5B-NC-Pad24)" class="Default">
       <node ref="U5" pin="24" pinfunction="NC_24" pintype="no_connect"/>
     </net>
-    <net code="142" name="unconnected-(U5B-NC-Pad25)" class="Default">
+    <net code="144" name="unconnected-(U5B-NC-Pad25)" class="Default">
       <node ref="U5" pin="25" pinfunction="NC_25" pintype="no_connect"/>
     </net>
-    <net code="143" name="unconnected-(U5B-NC-Pad28)" class="Default">
+    <net code="145" name="unconnected-(U5B-NC-Pad28)" class="Default">
       <node ref="U5" pin="28" pinfunction="NC_28" pintype="no_connect"/>
     </net>
-    <net code="144" name="unconnected-(U5B-NC-Pad29)" class="Default">
+    <net code="146" name="unconnected-(U5B-NC-Pad29)" class="Default">
       <node ref="U5" pin="29" pinfunction="NC_29" pintype="no_connect"/>
     </net>
-    <net code="145" name="unconnected-(U5B-NC-Pad32)" class="Default">
+    <net code="147" name="unconnected-(U5B-NC-Pad32)" class="Default">
       <node ref="U5" pin="32" pinfunction="NC_32" pintype="no_connect"/>
     </net>
-    <net code="146" name="unconnected-(U5B-NC-Pad33)" class="Default">
+    <net code="148" name="unconnected-(U5B-NC-Pad33)" class="Default">
       <node ref="U5" pin="33" pinfunction="NC_33" pintype="no_connect"/>
     </net>
-    <net code="147" name="unconnected-(U5B-NC-Pad34)" class="Default">
+    <net code="149" name="unconnected-(U5B-NC-Pad34)" class="Default">
       <node ref="U5" pin="34" pinfunction="NC_34" pintype="no_connect"/>
     </net>
-    <net code="148" name="unconnected-(U5B-NC-Pad35)" class="Default">
+    <net code="150" name="unconnected-(U5B-NC-Pad35)" class="Default">
       <node ref="U5" pin="35" pinfunction="NC_35" pintype="no_connect"/>
     </net>
   </nets>

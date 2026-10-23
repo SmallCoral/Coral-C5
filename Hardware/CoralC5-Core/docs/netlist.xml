@@ -2,14 +2,14 @@
 <export version="E">
   <design>
     <source>C:\Users\sc\Documents\Dev\Hardware\stm32c5a3\Hardware\CoralC5-Core\CoralC5-Core.kicad_sch</source>
-    <date>2026-10-21T22:18:12</date>
+    <date>2026-10-23T18:02:26</date>
     <tool>Eeschema 10.0.6</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
         <title>CoralC5-Core 模块总览</title>
         <company>CoralC5-Core</company>
         <rev>B1</rev>
-        <date>2026-10-19</date>
+        <date>2026-10-23</date>
         <source>CoralC5-Core.kicad_sch</source>
         <comment number="1" value=""/>
         <comment number="2" value=""/>
@@ -27,9 +27,9 @@
         <title>电源输入、三点三伏降压与原生 USB</title>
         <company>CoralC5-Core</company>
         <rev>B1</rev>
-        <date>2026-10-19</date>
+        <date>2026-10-23</date>
         <source>02_Power_USB.kicad_sch</source>
-        <comment number="1" value="双板开发版本；仅完成摆放，尚未布线"/>
+        <comment number="1" value="布线复查版本；剩余问题见 DRC 记录"/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
         <comment number="4" value=""/>
@@ -45,9 +45,9 @@
         <title>主控端口、供电、复位与时钟</title>
         <company>CoralC5-Core</company>
         <rev>B1</rev>
-        <date>2026-10-19</date>
+        <date>2026-10-23</date>
         <source>03_MCU.kicad_sch</source>
-        <comment number="1" value="双板开发版本；仅完成摆放，尚未布线"/>
+        <comment number="1" value="布线复查版本；剩余问题见 DRC 记录"/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
         <comment number="4" value=""/>
@@ -63,9 +63,9 @@
         <title>公共金手指与核心板操作</title>
         <company>CoralC5-Core</company>
         <rev>B1</rev>
-        <date>2026-10-19</date>
+        <date>2026-10-23</date>
         <source>04_Interface.kicad_sch</source>
-        <comment number="1" value="双板开发版本；仅完成摆放，尚未布线"/>
+        <comment number="1" value="布线复查版本；剩余问题见 DRC 记录"/>
         <comment number="2" value=""/>
         <comment number="3" value=""/>
         <comment number="4" value=""/>
@@ -359,7 +359,7 @@
       </units>
     </comp>
     <comp ref="R3">
-      <value>22</value>
+      <value>0R</value>
       <footprint>DevBoard:Resistor_SMD__R_0603_1608Metric</footprint>
       <fields>
         <field name="Footprint">DevBoard:Resistor_SMD__R_0603_1608Metric</field>
@@ -383,7 +383,7 @@
       </units>
     </comp>
     <comp ref="R4">
-      <value>22</value>
+      <value>0R</value>
       <footprint>DevBoard:Resistor_SMD__R_0603_1608Metric</footprint>
       <fields>
         <field name="Footprint">DevBoard:Resistor_SMD__R_0603_1608Metric</field>
@@ -933,7 +933,7 @@
       <property name="Sheetname" value="主控端口、供电、复位与时钟"/>
       <property name="Sheetfile" value="03_MCU.kicad_sch"/>
       <sheetpath names="/主控端口、供电、复位与时钟/" tstamps="/74a8a62a-9b00-5f7f-826a-d15ca1a04db7/"/>
-      <tstamps>e777b077-cea1-542b-92e8-7ff77bc31687 945f1eb9-a67c-5640-b66c-ce2a5e52ebd8 78d3b59a-e3da-5238-9d9a-3b72a27615dd 1acc4f2e-ed71-5f2d-ad18-5b3e6df5a99a e20a7601-9de6-532e-ace4-460f7bdb56e4 97ffcbc6-d52f-5c31-8a01-af4410262e6d 07b267be-dd7d-5377-9c3a-9bb78c8f3358</tstamps>
+      <tstamps>945f1eb9-a67c-5640-b66c-ce2a5e52ebd8 e777b077-cea1-542b-92e8-7ff77bc31687 78d3b59a-e3da-5238-9d9a-3b72a27615dd e20a7601-9de6-532e-ace4-460f7bdb56e4 1acc4f2e-ed71-5f2d-ad18-5b3e6df5a99a 97ffcbc6-d52f-5c31-8a01-af4410262e6d 07b267be-dd7d-5377-9c3a-9bb78c8f3358</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -1262,106 +1262,6 @@
         </unit>
       </units>
     </comp>
-    <comp ref="R45">
-      <value>0 / DNP</value>
-      <footprint>DevBoard:Resistor_SMD__R_0603_1608Metric</footprint>
-      <fields>
-        <field name="Footprint">DevBoard:Resistor_SMD__R_0603_1608Metric</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="DevBoard" part="Device__R" description="Resistor"/>
-      <property name="Sheetname" value="公共金手指与核心板操作"/>
-      <property name="Sheetfile" value="04_Interface.kicad_sch"/>
-      <property name="dnp"/>
-      <property name="ki_keywords" value="R res resistor"/>
-      <property name="ki_fp_filters" value="R_*"/>
-      <sheetpath names="/公共金手指与核心板操作/" tstamps="/d26173da-a26d-50f4-8596-ef1da0dd0c82/"/>
-      <tstamps>a291be81-28c2-5393-a841-94a02fcd8755</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="R46">
-      <value>0 / DNP</value>
-      <footprint>DevBoard:Resistor_SMD__R_0603_1608Metric</footprint>
-      <fields>
-        <field name="Footprint">DevBoard:Resistor_SMD__R_0603_1608Metric</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="DevBoard" part="Device__R" description="Resistor"/>
-      <property name="Sheetname" value="公共金手指与核心板操作"/>
-      <property name="Sheetfile" value="04_Interface.kicad_sch"/>
-      <property name="dnp"/>
-      <property name="ki_keywords" value="R res resistor"/>
-      <property name="ki_fp_filters" value="R_*"/>
-      <sheetpath names="/公共金手指与核心板操作/" tstamps="/d26173da-a26d-50f4-8596-ef1da0dd0c82/"/>
-      <tstamps>3a9b40b1-2db2-5dca-9af5-712ab07546cd</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="R47">
-      <value>0 / DNP</value>
-      <footprint>DevBoard:Resistor_SMD__R_0603_1608Metric</footprint>
-      <fields>
-        <field name="Footprint">DevBoard:Resistor_SMD__R_0603_1608Metric</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="DevBoard" part="Device__R" description="Resistor"/>
-      <property name="Sheetname" value="公共金手指与核心板操作"/>
-      <property name="Sheetfile" value="04_Interface.kicad_sch"/>
-      <property name="dnp"/>
-      <property name="ki_keywords" value="R res resistor"/>
-      <property name="ki_fp_filters" value="R_*"/>
-      <sheetpath names="/公共金手指与核心板操作/" tstamps="/d26173da-a26d-50f4-8596-ef1da0dd0c82/"/>
-      <tstamps>1af66c60-b6a8-5d68-b9d8-afa0e9f248e7</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="R48">
-      <value>0 / DNP</value>
-      <footprint>DevBoard:Resistor_SMD__R_0603_1608Metric</footprint>
-      <fields>
-        <field name="Footprint">DevBoard:Resistor_SMD__R_0603_1608Metric</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="DevBoard" part="Device__R" description="Resistor"/>
-      <property name="Sheetname" value="公共金手指与核心板操作"/>
-      <property name="Sheetfile" value="04_Interface.kicad_sch"/>
-      <property name="dnp"/>
-      <property name="ki_keywords" value="R res resistor"/>
-      <property name="ki_fp_filters" value="R_*"/>
-      <sheetpath names="/公共金手指与核心板操作/" tstamps="/d26173da-a26d-50f4-8596-ef1da0dd0c82/"/>
-      <tstamps>d0229417-a93a-5a6d-ada1-f393cbf7dab7</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
     <comp ref="R49">
       <value>10k</value>
       <footprint>DevBoard:Resistor_SMD__R_0603_1608Metric</footprint>
@@ -1458,121 +1358,8 @@
         </unit>
       </units>
     </comp>
-    <comp ref="TP1">
-      <value>VTREF</value>
-      <footprint>DevBoard:TestPoint__TestPoint_Pad_D1.0mm</footprint>
-      <fields>
-        <field name="Footprint">DevBoard:TestPoint__TestPoint_Pad_D1.0mm</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="DevBoard" part="Connector__TestPoint" description="test point"/>
-      <property name="Sheetname" value="公共金手指与核心板操作"/>
-      <property name="Sheetfile" value="04_Interface.kicad_sch"/>
-      <property name="exclude_from_bom"/>
-      <property name="ki_keywords" value="test point tp"/>
-      <property name="ki_fp_filters" value="Pin* Test*"/>
-      <sheetpath names="/公共金手指与核心板操作/" tstamps="/d26173da-a26d-50f4-8596-ef1da0dd0c82/"/>
-      <tstamps>a9d412be-7619-5785-bbee-5ac5b7f0ddad</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="TP2">
-      <value>SWDIO</value>
-      <footprint>DevBoard:TestPoint__TestPoint_Pad_D1.0mm</footprint>
-      <fields>
-        <field name="Footprint">DevBoard:TestPoint__TestPoint_Pad_D1.0mm</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="DevBoard" part="Connector__TestPoint" description="test point"/>
-      <property name="Sheetname" value="公共金手指与核心板操作"/>
-      <property name="Sheetfile" value="04_Interface.kicad_sch"/>
-      <property name="exclude_from_bom"/>
-      <property name="ki_keywords" value="test point tp"/>
-      <property name="ki_fp_filters" value="Pin* Test*"/>
-      <sheetpath names="/公共金手指与核心板操作/" tstamps="/d26173da-a26d-50f4-8596-ef1da0dd0c82/"/>
-      <tstamps>deb4d3ec-81a3-57b4-ae4f-88043ab6bf82</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="TP3">
-      <value>SWCLK</value>
-      <footprint>DevBoard:TestPoint__TestPoint_Pad_D1.0mm</footprint>
-      <fields>
-        <field name="Footprint">DevBoard:TestPoint__TestPoint_Pad_D1.0mm</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="DevBoard" part="Connector__TestPoint" description="test point"/>
-      <property name="Sheetname" value="公共金手指与核心板操作"/>
-      <property name="Sheetfile" value="04_Interface.kicad_sch"/>
-      <property name="exclude_from_bom"/>
-      <property name="ki_keywords" value="test point tp"/>
-      <property name="ki_fp_filters" value="Pin* Test*"/>
-      <sheetpath names="/公共金手指与核心板操作/" tstamps="/d26173da-a26d-50f4-8596-ef1da0dd0c82/"/>
-      <tstamps>b90d0603-e495-52bc-9441-748d5830ce09</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="TP4">
-      <value>GND</value>
-      <footprint>DevBoard:TestPoint__TestPoint_Pad_D1.0mm</footprint>
-      <fields>
-        <field name="Footprint">DevBoard:TestPoint__TestPoint_Pad_D1.0mm</field>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="DevBoard" part="Connector__TestPoint" description="test point"/>
-      <property name="Sheetname" value="公共金手指与核心板操作"/>
-      <property name="Sheetfile" value="04_Interface.kicad_sch"/>
-      <property name="exclude_from_bom"/>
-      <property name="ki_keywords" value="test point tp"/>
-      <property name="ki_fp_filters" value="Pin* Test*"/>
-      <sheetpath names="/公共金手指与核心板操作/" tstamps="/d26173da-a26d-50f4-8596-ef1da0dd0c82/"/>
-      <tstamps>7daa9ed5-693a-5908-a311-381b36ae72f3</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
   </components>
   <libparts>
-    <libpart lib="DevBoard" part="Connector__TestPoint">
-      <description>test point</description>
-      <footprints>
-        <fp>Pin*</fp>
-        <fp>Test*</fp>
-      </footprints>
-      <fields>
-        <field name="Reference">TP</field>
-        <field name="Value">TestPoint</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description">test point</field>
-      </fields>
-      <pins>
-        <pin num="1" name="1" type="passive"/>
-      </pins>
-    </libpart>
     <libpart lib="DevBoard" part="Connector__USB_C_Receptacle_USB2.0_16P">
       <description>USB 2.0-only 16P Type-C Receptacle connector</description>
       <docs>https://www.usb.org/sites/default/files/documents/usb_type-c.zip</docs>
@@ -1627,10 +1414,10 @@
         <pin num="A10" name="A10_/_PC1" type="passive"/>
         <pin num="A11" name="A11_/_PC0" type="passive"/>
         <pin num="A12" name="A12_/_NRST" type="passive"/>
-        <pin num="A13" name="A13_/_PH1_EDGE" type="passive"/>
-        <pin num="A14" name="A14_/_PH0_EDGE" type="passive"/>
-        <pin num="A15" name="A15_/_PC15_EDGE" type="passive"/>
-        <pin num="A16" name="A16_/_PC14_EDGE" type="passive"/>
+        <pin num="A13" name="A13_/_NC" type="passive"/>
+        <pin num="A14" name="A14_/_NC" type="passive"/>
+        <pin num="A15" name="A15_/_PC15" type="passive"/>
+        <pin num="A16" name="A16_/_PC14" type="passive"/>
         <pin num="A17" name="A17_/_PC13" type="passive"/>
         <pin num="A18" name="A18_/_PH15" type="passive"/>
         <pin num="A19" name="A19_/_PE6" type="passive"/>
@@ -2024,7 +1811,6 @@
       <node ref="R50" pin="1" pintype="passive"/>
       <node ref="R6" pin="1" pintype="passive"/>
       <node ref="SW2" pin="2" pinfunction="2_2" pintype="passive"/>
-      <node ref="TP1" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1" pin="100" pinfunction="VDD_100" pintype="power_in"/>
       <node ref="U1" pin="11" pinfunction="VDD_11" pintype="power_in"/>
       <node ref="U1" pin="28" pinfunction="VDD_28" pintype="power_in"/>
@@ -2076,7 +1862,6 @@
       <node ref="R7" pin="2" pintype="passive"/>
       <node ref="SW1" pin="2" pinfunction="2_2" pintype="passive"/>
       <node ref="SW5" pin="2" pinfunction="2_2" pintype="passive"/>
-      <node ref="TP4" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1" pin="10" pinfunction="VSS_10" pintype="power_in"/>
       <node ref="U1" pin="20" pinfunction="VREF-_20" pintype="power_in"/>
       <node ref="U1" pin="27" pinfunction="VSS_27" pintype="power_in"/>
@@ -2200,12 +1985,10 @@
     </net>
     <net code="29" name="PA13" class="Default">
       <node ref="J13" pin="B43" pinfunction="B43_/_PA13_B43" pintype="passive"/>
-      <node ref="TP2" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1" pin="72" pinfunction="PA13_72" pintype="bidirectional"/>
     </net>
     <net code="30" name="PA14" class="Default">
       <node ref="J13" pin="A46" pinfunction="A46_/_PA14_A46" pintype="passive"/>
-      <node ref="TP3" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1" pin="76" pinfunction="PA14_76" pintype="bidirectional"/>
     </net>
     <net code="31" name="PA15" class="Default">
@@ -2329,195 +2112,177 @@
       <node ref="U1" pin="7" pinfunction="PC13_7" pintype="bidirectional"/>
     </net>
     <net code="61" name="PC14" class="Default">
-      <node ref="R47" pin="1" pintype="passive"/>
+      <node ref="J13" pin="A16" pinfunction="A16_/_PC14_A16" pintype="passive"/>
       <node ref="U1" pin="8" pinfunction="PC14_/_OSC32_IN_8" pintype="bidirectional"/>
     </net>
-    <net code="62" name="PC14_EDGE" class="Default">
-      <node ref="J13" pin="A16" pinfunction="A16_/_PC14_EDGE_A16" pintype="passive"/>
-      <node ref="R47" pin="2" pintype="passive"/>
-    </net>
-    <net code="63" name="PC15" class="Default">
-      <node ref="R48" pin="1" pintype="passive"/>
+    <net code="62" name="PC15" class="Default">
+      <node ref="J13" pin="A15" pinfunction="A15_/_PC15_A15" pintype="passive"/>
       <node ref="U1" pin="9" pinfunction="PC15_/_OSC32_OUT_9" pintype="bidirectional"/>
     </net>
-    <net code="64" name="PC15_EDGE" class="Default">
-      <node ref="J13" pin="A15" pinfunction="A15_/_PC15_EDGE_A15" pintype="passive"/>
-      <node ref="R48" pin="2" pintype="passive"/>
-    </net>
-    <net code="65" name="PD0" class="Default">
+    <net code="63" name="PD0" class="Default">
       <node ref="J13" pin="A41" pinfunction="A41_/_PD0_A41" pintype="passive"/>
       <node ref="U1" pin="81" pinfunction="PD0_81" pintype="bidirectional"/>
     </net>
-    <net code="66" name="PD1" class="Default">
+    <net code="64" name="PD1" class="Default">
       <node ref="J13" pin="A40" pinfunction="A40_/_PD1_A40" pintype="passive"/>
       <node ref="U1" pin="82" pinfunction="PD1_82" pintype="bidirectional"/>
     </net>
-    <net code="67" name="PD2" class="Default">
+    <net code="65" name="PD2" class="Default">
       <node ref="J13" pin="A39" pinfunction="A39_/_PD2_A39" pintype="passive"/>
       <node ref="R49" pin="2" pintype="passive"/>
       <node ref="SW5" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1" pin="83" pinfunction="PD2_83" pintype="bidirectional"/>
     </net>
-    <net code="68" name="PD3" class="Default">
+    <net code="66" name="PD3" class="Default">
       <node ref="J13" pin="A38" pinfunction="A38_/_PD3_A38" pintype="passive"/>
       <node ref="U1" pin="84" pinfunction="PD3_84" pintype="bidirectional"/>
     </net>
-    <net code="69" name="PD4" class="Default">
+    <net code="67" name="PD4" class="Default">
       <node ref="J13" pin="A37" pinfunction="A37_/_PD4_A37" pintype="passive"/>
       <node ref="U1" pin="85" pinfunction="PD4_85" pintype="bidirectional"/>
     </net>
-    <net code="70" name="PD5" class="Default">
+    <net code="68" name="PD5" class="Default">
       <node ref="J13" pin="A36" pinfunction="A36_/_PD5_A36" pintype="passive"/>
       <node ref="U1" pin="86" pinfunction="PD5_86" pintype="bidirectional"/>
     </net>
-    <net code="71" name="PD6" class="Default">
+    <net code="69" name="PD6" class="Default">
       <node ref="J13" pin="A35" pinfunction="A35_/_PD6_A35" pintype="passive"/>
       <node ref="U1" pin="87" pinfunction="PD6_87" pintype="bidirectional"/>
     </net>
-    <net code="72" name="PD7" class="Default">
+    <net code="70" name="PD7" class="Default">
       <node ref="J13" pin="A34" pinfunction="A34_/_PD7_A34" pintype="passive"/>
       <node ref="U1" pin="88" pinfunction="PD7_88" pintype="bidirectional"/>
     </net>
-    <net code="73" name="PD8" class="Default">
+    <net code="71" name="PD8" class="Default">
       <node ref="J13" pin="B26" pinfunction="B26_/_PD8_B26" pintype="passive"/>
       <node ref="U1" pin="55" pinfunction="PD8_55" pintype="bidirectional"/>
     </net>
-    <net code="74" name="PD9" class="Default">
+    <net code="72" name="PD9" class="Default">
       <node ref="J13" pin="B27" pinfunction="B27_/_PD9_B27" pintype="passive"/>
       <node ref="U1" pin="56" pinfunction="PD9_56" pintype="bidirectional"/>
     </net>
-    <net code="75" name="PD10" class="Default">
+    <net code="73" name="PD10" class="Default">
       <node ref="J13" pin="B28" pinfunction="B28_/_PD10_B28" pintype="passive"/>
       <node ref="U1" pin="57" pinfunction="PD10_57" pintype="bidirectional"/>
     </net>
-    <net code="76" name="PD11" class="Default">
+    <net code="74" name="PD11" class="Default">
       <node ref="J13" pin="B29" pinfunction="B29_/_PD11_B29" pintype="passive"/>
       <node ref="U1" pin="58" pinfunction="PD11_58" pintype="bidirectional"/>
     </net>
-    <net code="77" name="PD12" class="Default">
+    <net code="75" name="PD12" class="Default">
       <node ref="J13" pin="B30" pinfunction="B30_/_PD12_B30" pintype="passive"/>
       <node ref="U1" pin="59" pinfunction="PD12_59" pintype="bidirectional"/>
     </net>
-    <net code="78" name="PD13" class="Default">
+    <net code="76" name="PD13" class="Default">
       <node ref="J13" pin="B31" pinfunction="B31_/_PD13_B31" pintype="passive"/>
       <node ref="U1" pin="60" pinfunction="PD13_60" pintype="bidirectional"/>
     </net>
-    <net code="79" name="PD14" class="Default">
+    <net code="77" name="PD14" class="Default">
       <node ref="J13" pin="B32" pinfunction="B32_/_PD14_B32" pintype="passive"/>
       <node ref="U1" pin="61" pinfunction="PD14_61" pintype="bidirectional"/>
     </net>
-    <net code="80" name="PD15" class="Default">
+    <net code="78" name="PD15" class="Default">
       <node ref="J13" pin="B33" pinfunction="B33_/_PD15_B33" pintype="passive"/>
       <node ref="U1" pin="62" pinfunction="PD15_62" pintype="bidirectional"/>
     </net>
-    <net code="81" name="PE0" class="Default">
+    <net code="79" name="PE0" class="Default">
       <node ref="J13" pin="A25" pinfunction="A25_/_PE0_A25" pintype="passive"/>
       <node ref="U1" pin="97" pinfunction="PE0_97" pintype="bidirectional"/>
     </net>
-    <net code="82" name="PE1" class="Default">
+    <net code="80" name="PE1" class="Default">
       <node ref="J13" pin="A24" pinfunction="A24_/_PE1_A24" pintype="passive"/>
       <node ref="U1" pin="98" pinfunction="PE1_98" pintype="bidirectional"/>
     </net>
-    <net code="83" name="PE2" class="Default">
+    <net code="81" name="PE2" class="Default">
       <node ref="J13" pin="A23" pinfunction="A23_/_PE2_A23" pintype="passive"/>
       <node ref="U1" pin="1" pinfunction="PE2_1" pintype="bidirectional"/>
     </net>
-    <net code="84" name="PE3" class="Default">
+    <net code="82" name="PE3" class="Default">
       <node ref="J13" pin="A22" pinfunction="A22_/_PE3_A22" pintype="passive"/>
       <node ref="R51" pin="1" pintype="passive"/>
       <node ref="U1" pin="2" pinfunction="PE3_2" pintype="bidirectional"/>
     </net>
-    <net code="85" name="PE4" class="Default">
+    <net code="83" name="PE4" class="Default">
       <node ref="J13" pin="A21" pinfunction="A21_/_PE4_A21" pintype="passive"/>
       <node ref="U1" pin="3" pinfunction="PE4_3" pintype="bidirectional"/>
     </net>
-    <net code="86" name="PE5" class="Default">
+    <net code="84" name="PE5" class="Default">
       <node ref="J13" pin="A20" pinfunction="A20_/_PE5_A20" pintype="passive"/>
       <node ref="U1" pin="4" pinfunction="PE5_4" pintype="bidirectional"/>
     </net>
-    <net code="87" name="PE6" class="Default">
+    <net code="85" name="PE6" class="Default">
       <node ref="J13" pin="A19" pinfunction="A19_/_PE6_A19" pintype="passive"/>
       <node ref="U1" pin="5" pinfunction="PE6_5" pintype="bidirectional"/>
     </net>
-    <net code="88" name="PE7" class="Default">
+    <net code="86" name="PE7" class="Default">
       <node ref="J13" pin="B12" pinfunction="B12_/_PE7_B12" pintype="passive"/>
       <node ref="U1" pin="38" pinfunction="PE7_38" pintype="bidirectional"/>
     </net>
-    <net code="89" name="PE8" class="Default">
+    <net code="87" name="PE8" class="Default">
       <node ref="J13" pin="B13" pinfunction="B13_/_PE8_B13" pintype="passive"/>
       <node ref="U1" pin="39" pinfunction="PE8_39" pintype="bidirectional"/>
     </net>
-    <net code="90" name="PE9" class="Default">
+    <net code="88" name="PE9" class="Default">
       <node ref="J13" pin="B14" pinfunction="B14_/_PE9_B14" pintype="passive"/>
       <node ref="U1" pin="40" pinfunction="PE9_40" pintype="bidirectional"/>
     </net>
-    <net code="91" name="PE10" class="Default">
+    <net code="89" name="PE10" class="Default">
       <node ref="J13" pin="B15" pinfunction="B15_/_PE10_B15" pintype="passive"/>
       <node ref="U1" pin="41" pinfunction="PE10_41" pintype="bidirectional"/>
     </net>
-    <net code="92" name="PE11" class="Default">
+    <net code="90" name="PE11" class="Default">
       <node ref="J13" pin="B16" pinfunction="B16_/_PE11_B16" pintype="passive"/>
       <node ref="U1" pin="42" pinfunction="PE11_42" pintype="bidirectional"/>
     </net>
-    <net code="93" name="PE12" class="Default">
+    <net code="91" name="PE12" class="Default">
       <node ref="J13" pin="B17" pinfunction="B17_/_PE12_B17" pintype="passive"/>
       <node ref="U1" pin="43" pinfunction="PE12_43" pintype="bidirectional"/>
     </net>
-    <net code="94" name="PE13" class="Default">
+    <net code="92" name="PE13" class="Default">
       <node ref="J13" pin="B18" pinfunction="B18_/_PE13_B18" pintype="passive"/>
       <node ref="U1" pin="44" pinfunction="PE13_44" pintype="bidirectional"/>
     </net>
-    <net code="95" name="PE14" class="Default">
+    <net code="93" name="PE14" class="Default">
       <node ref="J13" pin="B19" pinfunction="B19_/_PE14_B19" pintype="passive"/>
       <node ref="U1" pin="45" pinfunction="PE14_45" pintype="bidirectional"/>
     </net>
-    <net code="96" name="PE15" class="Default">
+    <net code="94" name="PE15" class="Default">
       <node ref="J13" pin="B20" pinfunction="B20_/_PE15_B20" pintype="passive"/>
       <node ref="U1" pin="46" pinfunction="PE15_46" pintype="bidirectional"/>
     </net>
-    <net code="97" name="PH0" class="Default">
+    <net code="95" name="PH0" class="Default">
       <node ref="C17" pin="1" pintype="passive"/>
-      <node ref="R45" pin="1" pintype="passive"/>
       <node ref="U1" pin="12" pinfunction="PH0_12" pintype="bidirectional"/>
       <node ref="Y1" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
-    <net code="98" name="PH0_EDGE" class="Default">
-      <node ref="J13" pin="A14" pinfunction="A14_/_PH0_EDGE_A14" pintype="passive"/>
-      <node ref="R45" pin="2" pintype="passive"/>
-    </net>
-    <net code="99" name="PH1" class="Default">
+    <net code="96" name="PH1" class="Default">
       <node ref="C18" pin="1" pintype="passive"/>
-      <node ref="R46" pin="2" pintype="passive"/>
       <node ref="U1" pin="13" pinfunction="PH1_13" pintype="bidirectional"/>
       <node ref="Y1" pin="3" pinfunction="3_3" pintype="passive"/>
     </net>
-    <net code="100" name="PH1_EDGE" class="Default">
-      <node ref="J13" pin="A13" pinfunction="A13_/_PH1_EDGE_A13" pintype="passive"/>
-      <node ref="R46" pin="1" pintype="passive"/>
-    </net>
-    <net code="101" name="PH2" class="Default">
+    <net code="97" name="PH2" class="Default">
       <node ref="J13" pin="A28" pinfunction="A28_/_PH2_A28" pintype="passive"/>
       <node ref="R7" pin="1" pintype="passive"/>
       <node ref="SW2" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="U1" pin="94" pinfunction="PH2_/_BOOT0_94" pintype="bidirectional"/>
     </net>
-    <net code="102" name="PH3" class="Default">
+    <net code="98" name="PH3" class="Default">
       <node ref="J13" pin="B44" pinfunction="B44_/_PH3_B44" pintype="passive"/>
       <node ref="U1" pin="73" pinfunction="PH3_73" pintype="bidirectional"/>
     </net>
-    <net code="103" name="PH4" class="Default">
+    <net code="99" name="PH4" class="Default">
       <node ref="J13" pin="A7" pinfunction="A7_/_PH4_A7" pintype="passive"/>
       <node ref="U1" pin="19" pinfunction="PH4_19" pintype="bidirectional"/>
     </net>
-    <net code="104" name="PH5" class="Default">
+    <net code="100" name="PH5" class="Default">
       <node ref="J13" pin="A5" pinfunction="A5_/_PH5_A5" pintype="passive"/>
       <node ref="U1" pin="22" pinfunction="PH5_22" pintype="bidirectional"/>
     </net>
-    <net code="105" name="PH15" class="Default">
+    <net code="101" name="PH15" class="Default">
       <node ref="J13" pin="A18" pinfunction="A18_/_PH15_A18" pintype="passive"/>
       <node ref="U1" pin="6" pinfunction="PH15_6" pintype="bidirectional"/>
     </net>
-    <net code="106" name="USB_VBUS" class="Default">
+    <net code="102" name="USB_VBUS" class="Default">
       <node ref="C6" pin="1" pintype="passive"/>
       <node ref="D2" pin="2" pinfunction="A_2" pintype="passive"/>
       <node ref="J2" pin="A4" pinfunction="VBUS_A4" pintype="passive"/>
@@ -2527,23 +2292,29 @@
       <node ref="R52" pin="1" pintype="passive"/>
       <node ref="U3" pin="5" pinfunction="VBUS_5" pintype="passive"/>
     </net>
-    <net code="107" name="VREF_MCU" class="Default">
+    <net code="103" name="VREF_MCU" class="Default">
       <node ref="C14" pin="1" pintype="passive"/>
       <node ref="C15" pin="1" pintype="passive"/>
       <node ref="J13" pin="A6" pinfunction="A6_/_VREF_MCU_A6" pintype="passive"/>
       <node ref="R5" pin="2" pintype="passive"/>
       <node ref="U1" pin="21" pinfunction="VREF+_21" pintype="power_in"/>
     </net>
-    <net code="108" name="unconnected-(J2-SBU1-PadA8)" class="Default">
+    <net code="104" name="unconnected-(J2-SBU1-PadA8)" class="Default">
       <node ref="J2" pin="A8" pinfunction="SBU1_A8" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="109" name="unconnected-(J2-SBU2-PadB8)" class="Default">
+    <net code="105" name="unconnected-(J2-SBU2-PadB8)" class="Default">
       <node ref="J2" pin="B8" pinfunction="SBU2_B8" pintype="bidirectional+no_connect"/>
     </net>
-    <net code="110" name="unconnected-(J13B-B45_{slash}_NC-PadB45)" class="Default">
+    <net code="106" name="unconnected-(J13A-A13_{slash}_NC-PadA13)" class="Default">
+      <node ref="J13" pin="A13" pinfunction="A13_/_NC_A13" pintype="passive+no_connect"/>
+    </net>
+    <net code="107" name="unconnected-(J13A-A14_{slash}_NC-PadA14)" class="Default">
+      <node ref="J13" pin="A14" pinfunction="A14_/_NC_A14" pintype="passive+no_connect"/>
+    </net>
+    <net code="108" name="unconnected-(J13B-B45_{slash}_NC-PadB45)" class="Default">
       <node ref="J13" pin="B45" pinfunction="B45_/_NC_B45" pintype="passive+no_connect"/>
     </net>
-    <net code="111" name="unconnected-(J13B-B46_{slash}_NC-PadB46)" class="Default">
+    <net code="109" name="unconnected-(J13B-B46_{slash}_NC-PadB46)" class="Default">
       <node ref="J13" pin="B46" pinfunction="B46_/_NC_B46" pintype="passive+no_connect"/>
     </net>
   </nets>

@@ -1721,7 +1721,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "两组两列二十四针引出全部端口；SWD 顺序保持用户约定"
+	(text "两组两列二十四针引出八十四路 GPIO；PH0/PH1 留给 HSE"
 		(at 15 12.7 0)
 		(effects
 			(font
@@ -2598,7 +2598,7 @@
 		)
 		(uuid "0a719dd7-af2e-5981-8c02-7ac8a02d1456")
 	)
-	(global_label "PC14_EDGE"
+	(global_label "PC14"
 		(shape bidirectional)
 		(at 91.44 104.14 180)
 		(effects
@@ -2620,7 +2620,7 @@
 		)
 		(uuid "120b5156-aaad-58d7-8f81-c0ecab51420d")
 	)
-	(global_label "PC15_EDGE"
+	(global_label "PC15"
 		(shape bidirectional)
 		(at 114.3 104.14 0)
 		(effects
@@ -2630,50 +2630,6 @@
 			(justify left)
 		)
 		(uuid "c630a1e9-769c-5b1b-b7dd-4f900868dbdc")
-	)
-	(wire
-		(pts
-			(xy 96.52 109.22)
-			(xy 91.44 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c060dd9-ab57-5845-b103-4f2ee2ad2c4d")
-	)
-	(global_label "PH0_EDGE"
-		(shape bidirectional)
-		(at 91.44 109.22 180)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify right)
-		)
-		(uuid "9559dd81-78fb-59ec-bbf7-1e7821b2b1d3")
-	)
-	(wire
-		(pts
-			(xy 109.22 109.22)
-			(xy 114.3 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "010d3cbc-a917-593d-838a-7656cd4c5998")
-	)
-	(global_label "PH1_EDGE"
-		(shape bidirectional)
-		(at 114.3 109.22 0)
-		(effects
-			(font
-				(size 1.0 1.0)
-			)
-			(justify left)
-		)
-		(uuid "a52ef577-e1de-5921-91b6-d5eab4253552")
 	)
 	(wire
 		(pts
@@ -4573,7 +4529,7 @@
 		)
 		(uuid "92830c91-174b-5e5a-9d2b-3164183d9954")
 	)
-	(text "PH0、PH1、PC14、PC15 需处理核心板晶体与默认断开的连接电阻"
+	(text "PC14、PC15 直连核心板；J9 的三十三、三十四脚不连接"
 		(at 15 238.76 0)
 		(effects
 			(font
@@ -4594,4 +4550,6 @@
 		(uuid "84787a7b-0547-5e30-9893-a3d6a964a07b")
 	)
 	(embedded_fonts no)
+	(no_connect (at 96.52 109.22) (uuid "b87b5bd8-40a7-449f-8a01-d049806c2d71"))
+	(no_connect (at 109.22 109.22) (uuid "a094c139-9bc1-4191-91b5-4eac42f50bdb"))
 )
