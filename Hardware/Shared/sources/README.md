@@ -22,3 +22,5 @@
 
 本机 `pcb-model` 中的 LAN8720A/HR911105A、microSD 和 IPEX 示例用于交叉参考。PHY 的 12.1k 偏置、1uF+470pF 内核去耦、外部 RMII 时钟和无线模块自带射频接口均以本次所用芯片的原厂资料为准。
 
+2026 年 10 月 23 日晚的 USB-C 孔距修订另核对了在线 [USB4105 机械图 B4，2023-12-18](https://gct.co/files/drawings/usb4105.pdf)。定位孔仍为 0.65mm，原孔位及 0.60×1.15mm 地焊盘外尺寸保留；本项目将这两处地焊盘的圆角半径增至 0.30mm，孔到铜约为 0.233mm。具体修改和当前 DRC 结果见 [Core PCB 复查记录](../../CoralC5-Core/docs/pcb_review.md)。
+

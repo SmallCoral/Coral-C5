@@ -2046,20 +2046,23 @@
     {
       "id": "CORE_B49_GND_ISLAND",
       "board": "CoralC5-Core",
-      "status": "open",
+      "status": "fixed",
       "ref": "J13.B49",
       "xy_mm": [
         116.45,
         82.05
-      ]
+      ],
+      "resolution": "Connected in latest user routing; native refill DRC has zero unconnected items"
     },
     {
       "id": "CORE_J2_NPTH_CLEARANCE",
       "board": "CoralC5-Core",
-      "status": "open",
-      "actual_mm": 0.1944,
+      "status": "fixed",
+      "actual_mm": 0.23305638452651462,
       "minimum_mm": 0.2,
-      "drc_items": 4
+      "drc_items": 0,
+      "method": "GND pad corner radius 0.15 to 0.30 mm; drill and pad envelope unchanged",
+      "report": "pcb_review.md"
     },
     {
       "id": "EXP_J14_NPTH_CLEARANCE",

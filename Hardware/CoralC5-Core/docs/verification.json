@@ -32,98 +32,6 @@
   "remaining_erc": [],
   "remaining_drc": [
     {
-      "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2000 mm; 实际 0.1944 mm)",
-      "items": [
-        {
-          "description": "F.Cu 上 J2 的焊盘 A12 [GND]",
-          "pos": {
-            "x": 119.559999,
-            "y": 64.35
-          },
-          "uuid": "0df3c0f3-746a-4e90-8a30-845258cc7a2b"
-        },
-        {
-          "description": "J2 的 NPTH 焊盘",
-          "pos": {
-            "x": 120.634999,
-            "y": 64.66
-          },
-          "uuid": "06b7a89a-2d9b-4eee-b739-4e65e8c00810"
-        }
-      ],
-      "severity": "error",
-      "type": "hole_clearance"
-    },
-    {
-      "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2000 mm; 实际 0.1944 mm)",
-      "items": [
-        {
-          "description": "F.Cu 上 J2 的焊盘 A1 [GND]",
-          "pos": {
-            "x": 119.559999,
-            "y": 70.75
-          },
-          "uuid": "a83d8fff-e698-441e-8fd4-b1a02699c892"
-        },
-        {
-          "description": "J2 的 NPTH 焊盘",
-          "pos": {
-            "x": 120.634999,
-            "y": 70.44
-          },
-          "uuid": "5c6b3a6e-4b3f-4399-b1c8-012c5de03046"
-        }
-      ],
-      "severity": "error",
-      "type": "hole_clearance"
-    },
-    {
-      "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2000 mm; 实际 0.1944 mm)",
-      "items": [
-        {
-          "description": "F.Cu 上 J2 的焊盘 B1 [GND]",
-          "pos": {
-            "x": 119.559999,
-            "y": 64.35
-          },
-          "uuid": "df007aa5-3db8-4cca-8805-e48466a9a07c"
-        },
-        {
-          "description": "J2 的 NPTH 焊盘",
-          "pos": {
-            "x": 120.634999,
-            "y": 64.66
-          },
-          "uuid": "06b7a89a-2d9b-4eee-b739-4e65e8c00810"
-        }
-      ],
-      "severity": "error",
-      "type": "hole_clearance"
-    },
-    {
-      "description": "孔间距违规 (<电路板配置> 中的 \"孔\" 约束 间距 0.2000 mm; 实际 0.1944 mm)",
-      "items": [
-        {
-          "description": "F.Cu 上 J2 的焊盘 B12 [GND]",
-          "pos": {
-            "x": 119.559999,
-            "y": 70.75
-          },
-          "uuid": "fde48006-4262-49d1-bfe3-0fb60ec51857"
-        },
-        {
-          "description": "J2 的 NPTH 焊盘",
-          "pos": {
-            "x": 120.634999,
-            "y": 70.44
-          },
-          "uuid": "5c6b3a6e-4b3f-4399-b1c8-012c5de03046"
-        }
-      ],
-      "severity": "error",
-      "type": "hole_clearance"
-    },
-    {
       "description": "Track has unconnected end",
       "items": [
         {
@@ -169,7 +77,7 @@
       "type": "track_dangling"
     }
   ],
-  "unconnected_items": 1,
+  "unconnected_items": 0,
   "resources": {
     "C1": {
       "footprint": "DevBoard:Capacitor_SMD__C_0603_1608Metric",
@@ -444,20 +352,23 @@
       {
         "id": "CORE_B49_GND_ISLAND",
         "board": "CoralC5-Core",
-        "status": "open",
+        "status": "fixed",
         "ref": "J13.B49",
         "xy_mm": [
           116.45,
           82.05
-        ]
+        ],
+        "resolution": "Connected in latest user routing; native refill DRC has zero unconnected items"
       },
       {
         "id": "CORE_J2_NPTH_CLEARANCE",
         "board": "CoralC5-Core",
-        "status": "open",
-        "actual_mm": 0.1944,
+        "status": "fixed",
+        "actual_mm": 0.23305638452651462,
         "minimum_mm": 0.2,
-        "drc_items": 4
+        "drc_items": 0,
+        "method": "GND pad corner radius 0.15 to 0.30 mm; drill and pad envelope unchanged",
+        "report": "pcb_review.md"
       },
       {
         "id": "CORE_OVERLAPPING_SHORT_SEGMENTS",
@@ -488,7 +399,7 @@
     "button_labels": {
       "SW1": "RESET",
       "SW2": "BOOT0",
-      "SW5": "USER / PD2"
+      "SW5": "USER"
     },
     "logo": "DevBoard:Logo_SmallCoral_11mm",
     "name": "SmallCoral",
@@ -501,12 +412,130 @@
     "original_board_objects_preserved": true,
     "new_drc_violations": 0,
     "schematic_parity_issues": 0,
-    "remaining_drc_errors": 4,
+    "remaining_drc_errors": 0,
     "remaining_drc_warnings": 3,
-    "remaining_unconnected_items": 1,
+    "remaining_unconnected_items": 0,
     "preview": "placement_top.png",
     "logo_source": "../../Shared/branding/README.md",
     "caption": "Designed by SmallCoral",
-    "caption_font_mm": 0.9
+    "caption_font_mm": 0.9,
+    "user_button_gpio": "PD2"
+  },
+  "usb_clearance_review": {
+    "date": "2026-10-23T21:10:00",
+    "ref": "J2",
+    "source": "https://gct.co/files/drawings/usb4105.pdf",
+    "changed_pads": [
+      "A1",
+      "A12",
+      "B1",
+      "B12"
+    ],
+    "pad_size_mm": [
+      0.6,
+      1.15
+    ],
+    "roundrect_ratio_before": 0.25,
+    "roundrect_ratio_after": 0.5,
+    "npth_drill_mm": 0.65,
+    "minimum_hole_to_copper_mm": 0.23305638452651462,
+    "minimum_required_mm": 0.2,
+    "drills_and_pad_centers_preserved": true,
+    "all_other_objects_preserved_against_latest_user_save": true,
+    "drc_errors": 0,
+    "drc_warnings": 3,
+    "unconnected_items": 0,
+    "schematic_parity_issues": 0,
+    "overlapping_tracks_retained": [
+      {
+        "number": 1,
+        "net": "+3V3",
+        "layer": "B.Cu",
+        "uuid": "35eef34f-0de5-455f-97ef-6b9fbc8600a2",
+        "start_mm": [
+          80.0,
+          44.5
+        ],
+        "end_mm": [
+          81.0,
+          45.5
+        ],
+        "length_mm": 1.4142135623730951,
+        "width_mm": 0.2,
+        "covering_tracks": [
+          {
+            "uuid": "2db07d47-fe8e-4b49-a767-cb3bc2e493dd",
+            "start_mm": [
+              81.0,
+              45.5
+            ],
+            "end_mm": [
+              79.5,
+              44.0
+            ]
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "net": "+3V3",
+        "layer": "F.Cu",
+        "uuid": "51069f85-77a8-4a9a-bd7c-a5bb4ebd8621",
+        "start_mm": [
+          91.0,
+          63.154198
+        ],
+        "end_mm": [
+          95.077099,
+          59.077099
+        ],
+        "length_mm": 5.765888700937789,
+        "width_mm": 0.2,
+        "covering_tracks": [
+          {
+            "uuid": "a88869ad-66df-44ec-8eab-1a26db40a239",
+            "start_mm": [
+              95.077099,
+              59.077099
+            ],
+            "end_mm": [
+              90.654198,
+              63.5
+            ]
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "net": "PB15",
+        "layer": "F.Cu",
+        "uuid": "ddd8db84-95c2-49b8-980e-b4879ad0dbac",
+        "start_mm": [
+          94.193019,
+          64.556981
+        ],
+        "end_mm": [
+          94.25,
+          64.613961
+        ],
+        "length_mm": 0.08058259589390489,
+        "width_mm": 0.2,
+        "covering_tracks": [
+          {
+            "uuid": "33d88e8b-c0a4-4c91-9f35-bf28233a6241",
+            "start_mm": [
+              94.193019,
+              64.556981
+            ],
+            "end_mm": [
+              94.592857,
+              64.956819
+            ]
+          }
+        ]
+      }
+    ],
+    "position_figure": "pcb_review.png",
+    "reviewed_pcb_sha256": "8b080709e3ee2dd3b81e180517ecb26486d4b191270d14195c1342ff01f9e635"
   }
 }

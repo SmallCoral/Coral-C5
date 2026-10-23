@@ -2,7 +2,7 @@
 
 用 KiCad 10 打开 CoralC5-Core.kicad_pro。本板保留 STM32C5A3VGT6 最小系统、24MHz HSE 晶体、独立 3.3V 降压、USB-C、复位与 BOOT、用户按键和两颗 LED，通过 J13 金手指插入 Expansion。
 
-正面丝印已补上 RESET、BOOT0 和 USER，用户按键下方标有 PD2。左侧空白处放了从 Coral-Wave 沿用的珊瑚 Logo，下方署名 Designed by SmallCoral。图案转换成 11mm 单色轮廓，封装和来源放在 [Logo 说明](../Shared/branding/README.md)，可在 KiCad 中整组移动。
+正面丝印已补上 RESET、BOOT0 和 USER，用户按键接 PD2。左侧空白处放了从 Coral-Wave 沿用的珊瑚 Logo，下方署名 Designed by SmallCoral。图案转换成 11mm 单色轮廓，封装和来源放在 [Logo 说明](../Shared/branding/README.md)，可在 KiCad 中整组移动。
 
 核心板已改为 1.60mm 双层板，只保留 F.Cu 和 B.Cu。原先两个内层没有走线或铜皮，已按用户要求删除；顶底层已有布线、通孔和器件摆放保留。
 
@@ -22,4 +22,4 @@
 
 2026 年 10 月 23 日复查结果为 ERC 0 错误、0 警告，原理图与 PCB 一致性问题为 0，308 个编号焊盘与最新网表一致。双板连通性和资源检查通过 2019 项，无失败项。这些检查不代表制板 DRC 已通过。
 
-18 时这轮全检确认主控附近的地铜已接通，仍有金手指 B49 一个地铜未连接项、J2 四个孔距错误及三条重叠线段警告，PB14、PD11 的两条旧警告已消失。新发现 C7 的 2.2µF／6.3V 标注低于 C5A3 对 VCAP 电容至少 10V 的要求，还需核对 3MHz 时小于 20mΩ 的 ESR。R3、R4 在 PCB 中已重新同步为 0R，未改变布线。原厂条款和全部结果见 [双板全检记录](../Shared/full_review_2026-10-23.md)，旧的线段位置图仍放在 [PCB 复查记录](docs/pcb_review.md)。
+晚间按用户最新保存的布线复查，B49 地铜已接通。J2 两处地焊盘圆角半径由 0.15mm 增至 0.30mm，定位孔的位置和孔径保留，孔到铜约为 0.233mm，四条孔距错误已消除。Core 当前为 0 个 DRC 错误、3 条重叠线段警告、0 个未连接项，一致性问题为 0。三段线的具体坐标和放大图见 [PCB 复查记录](docs/pcb_review.md)。C7 的 2.2µF／6.3V 标注仍低于 C5A3 对 VCAP 电容至少 10V 的要求，还需核对 3MHz 时小于 20mΩ 的 ESR。原厂条款和检查边界见 [双板全检记录](../Shared/full_review_2026-10-23.md)。
