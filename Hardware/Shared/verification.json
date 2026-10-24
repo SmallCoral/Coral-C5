@@ -2088,13 +2088,15 @@
     {
       "id": "CORE_OVERLAPPING_SHORT_SEGMENTS",
       "board": "CoralC5-Core",
-      "status": "open",
+      "status": "fixed",
       "count": 3,
       "nets": [
         "+3V3 F.Cu",
         "+3V3 B.Cu",
         "PB15 F.Cu"
-      ]
+      ],
+      "resolution": "All three UUIDs absent from user commit 88247a1; native refill DRC has no warnings",
+      "resolved_date": "2026-10-24"
     },
     {
       "id": "EXP_ROUTING_INCOMPLETE",

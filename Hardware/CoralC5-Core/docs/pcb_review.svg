@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1130" viewBox="0 0 1600 1130">
 <rect width="1600" height="1130" fill="#eef2f6"/>
 <g font-family="Arial, sans-serif" fill="#15263b">
-<text x="40" y="48" font-size="29" font-weight="bold">CoralC5-Core - 3 overlapping track segments</text>
-<text x="40" y="80" font-size="18">Top-view X/Y coordinates in mm; B.Cu view is NOT mirrored. Magenta = redundant segment.</text>
+<text x="40" y="48" font-size="29" font-weight="bold">CoralC5-Core - overlapping segments removed in 88247a1</text>
+<text x="40" y="80" font-size="18">Historical location map. All 3 segments removed; top-view X/Y in mm. B.Cu is not mirrored.</text>
 <rect x="30" y="110" width="740" height="462" rx="12" fill="white" stroke="#d6dee8"/>
 <text x="52" y="144" font-size="22" font-weight="bold">Board overview</text>
 <svg x="181.33333333333331" y="164.0" width="437.33333333333337" height="328.0" viewBox="55 33 72 54">
@@ -1302,7 +1302,7 @@
 </svg>
 <text x="852" y="507" font-size="16">S (80.000000, 44.500000)   E (81.000000, 45.500000)</text>
 <text x="852" y="529" font-size="16">Length 1.4142 mm; width 0.20 mm</text>
-<text x="852" y="551" font-size="16">Fully covered by a longer track on the same net and layer.</text>
+<text x="852" y="551" font-size="16">Previously covered by a longer track on the same net and layer.</text>
 <rect x="30" y="600" width="740" height="462" rx="12" fill="white" stroke="#d6dee8"/>
 <text x="52" y="634" font-size="22" font-weight="bold">2   +3V3 / F.Cu</text>
 <svg x="246.9333333333335" y="654.0" width="306.133333333333" height="328.0" viewBox="90.2 58.5 5.599999999999994 6.0">
@@ -1357,7 +1357,7 @@
 </svg>
 <text x="52" y="997" font-size="16">S (91.000000, 63.154198)   E (95.077099, 59.077099)</text>
 <text x="52" y="1019" font-size="16">Length 5.7659 mm; width 0.20 mm</text>
-<text x="52" y="1041" font-size="16">Fully covered by a longer track on the same net and layer.</text>
+<text x="52" y="1041" font-size="16">Previously covered by a longer track on the same net and layer.</text>
 <rect x="830" y="600" width="740" height="462" rx="12" fill="white" stroke="#d6dee8"/>
 <text x="852" y="634" font-size="22" font-weight="bold">3   PB15 / F.Cu</text>
 <svg x="1028.1904761904766" y="654.0" width="343.61904761904674" height="328.0" viewBox="93.75 64.2 1.0999999999999943 1.0499999999999972">
@@ -1386,5 +1386,5 @@
 </svg>
 <text x="852" y="997" font-size="16">S (94.193019, 64.556981)   E (94.250000, 64.613961)</text>
 <text x="852" y="1019" font-size="16">Length 0.0806 mm; width 0.20 mm</text>
-<text x="852" y="1041" font-size="16">Fully covered by a longer track on the same net and layer.</text>
-<text x="40" y="1105" font-size="17">Only the redundant magenta segments are candidates for deletion. Keep the complete underlying routes.</text></g></svg>
+<text x="852" y="1041" font-size="16">Previously covered by a longer track on the same net and layer.</text>
+<text x="40" y="1105" font-size="17">These magenta segments have been removed. Core DRC is clean as of 2026-10-24.</text></g></svg>

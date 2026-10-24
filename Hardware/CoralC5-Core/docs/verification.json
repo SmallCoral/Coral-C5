@@ -16,7 +16,7 @@
   ],
   "schematic_pages": 4,
   "stage": "partially routed; not a fabrication release",
-  "track_items": 950,
+  "track_items": 944,
   "zones": 2,
   "numbered_pads_checked": 308,
   "retired_references": {
@@ -30,53 +30,7 @@
     "R48": "2026-10-22 按用户要求删除引出选装零欧电阻；PH0/PH1 仅接 HSE，PC14/PC15 直接引出。"
   },
   "remaining_erc": [],
-  "remaining_drc": [
-    {
-      "description": "Track has unconnected end",
-      "items": [
-        {
-          "description": "走线 [+3V3] (F.Cu), 长度: 5.7659 mm",
-          "pos": {
-            "x": 91.0,
-            "y": 63.154198
-          },
-          "uuid": "51069f85-77a8-4a9a-bd7c-a5bb4ebd8621"
-        }
-      ],
-      "severity": "warning",
-      "type": "track_dangling"
-    },
-    {
-      "description": "Track has unconnected end",
-      "items": [
-        {
-          "description": "走线 [+3V3] (B.Cu), 长度: 1.4142 mm",
-          "pos": {
-            "x": 80.0,
-            "y": 44.5
-          },
-          "uuid": "35eef34f-0de5-455f-97ef-6b9fbc8600a2"
-        }
-      ],
-      "severity": "warning",
-      "type": "track_dangling"
-    },
-    {
-      "description": "Track has unconnected end",
-      "items": [
-        {
-          "description": "走线 [PB15] (F.Cu), 长度: 0.0806 mm",
-          "pos": {
-            "x": 94.193019,
-            "y": 64.556981
-          },
-          "uuid": "ddd8db84-95c2-49b8-980e-b4879ad0dbac"
-        }
-      ],
-      "severity": "warning",
-      "type": "track_dangling"
-    }
-  ],
+  "remaining_drc": [],
   "unconnected_items": 0,
   "resources": {
     "C1": {
@@ -373,13 +327,15 @@
       {
         "id": "CORE_OVERLAPPING_SHORT_SEGMENTS",
         "board": "CoralC5-Core",
-        "status": "open",
+        "status": "fixed",
         "count": 3,
         "nets": [
           "+3V3 F.Cu",
           "+3V3 B.Cu",
           "PB15 F.Cu"
-        ]
+        ],
+        "resolution": "All three UUIDs absent from user commit 88247a1; native refill DRC has no warnings",
+        "resolved_date": "2026-10-24"
       },
       {
         "id": "USB_VALUES_SYNC",
@@ -413,7 +369,7 @@
     "new_drc_violations": 0,
     "schematic_parity_issues": 0,
     "remaining_drc_errors": 0,
-    "remaining_drc_warnings": 3,
+    "remaining_drc_warnings": 0,
     "remaining_unconnected_items": 0,
     "preview": "placement_top.png",
     "logo_source": "../../Shared/branding/README.md",
@@ -443,10 +399,12 @@
     "drills_and_pad_centers_preserved": true,
     "all_other_objects_preserved_against_latest_user_save": true,
     "drc_errors": 0,
-    "drc_warnings": 3,
+    "drc_warnings": 0,
     "unconnected_items": 0,
     "schematic_parity_issues": 0,
-    "overlapping_tracks_retained": [
+    "position_figure": "pcb_review.png",
+    "reviewed_pcb_sha256": "86606584a096fe02c6d426d8409b60e276f022053de7ecfb4eeec186cbe0a0bc",
+    "removed_redundant_tracks": [
       {
         "number": 1,
         "net": "+3V3",
@@ -535,7 +493,24 @@
         ]
       }
     ],
-    "position_figure": "pcb_review.png",
-    "reviewed_pcb_sha256": "8b080709e3ee2dd3b81e180517ecb26486d4b191270d14195c1342ff01f9e635"
+    "redundant_tracks_removed_in_user_commit": "88247a1"
+  },
+  "latest_native_drc_review": {
+    "date": "2026-10-24T12:32:41",
+    "checked_user_commit": "88247a1",
+    "pcb_sha256": "86606584a096fe02c6d426d8409b60e276f022053de7ecfb4eeec186cbe0a0bc",
+    "errors": 0,
+    "warnings": 0,
+    "unconnected_items": 0,
+    "schematic_parity_issues": 0,
+    "routing_segments": 621,
+    "vias": 323,
+    "usb_pad_corner_ratio": 0.5,
+    "redundant_track_uuids_removed": [
+      "35eef34f-0de5-455f-97ef-6b9fbc8600a2",
+      "51069f85-77a8-4a9a-bd7c-a5bb4ebd8621",
+      "ddd8db84-95c2-49b8-980e-b4879ad0dbac"
+    ],
+    "remaining_manual_issue": "C7 VCAP capacitor rating and ESR selection still require correction"
   }
 }
