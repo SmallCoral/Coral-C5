@@ -27,6 +27,8 @@ Streamline 公共符号、板框金手指封装、母座封装及 STEP 来自 [C
 
 `Hardware/Shared/sources` 保存了设计时使用的厂家资料，并保留 DS15137 的文本提取结果供检查脚本使用。手册、产品图纸和其中的内容归原权利人所有。关键版本、章节和原始链接列在 [资料依据](Hardware/Shared/sources/README.md) 中。
 
+新增 `Hardware/CoralC5-Motor` 的通用符号、封装和模型基于KiCad 10安装库，母座资源沿用上述Streamline来源。DRV8874封装按TI PWP0016原厂图调整，DC-005和SS12D07VG4封装按各自厂家图建立；这两件的VRML是明确标注的通用外形。厂家资料、用户指定的schematic-design skill快照及限制见 [Motor资料依据](Hardware/CoralC5-Motor/docs/sources/README.md)，原资料版权归原权利人。
+
 ## 珊瑚 Logo
 
 Core 丝印中的珊瑚图案沿用 [SmallCoral/Coral-Wave](https://github.com/SmallCoral/Coral-Wave/blob/main/Images/coral-logo.svg) 的 Logo。原始 SVG、随附的 MIT 许可和转换说明保存在 [branding](Hardware/Shared/branding/README.md)，原许可中的版权署名为 Coral Launcher contributors，2025。板上采用单色轮廓，图案下方署名 Designed by SmallCoral。
