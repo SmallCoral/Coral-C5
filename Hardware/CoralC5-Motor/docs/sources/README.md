@@ -13,7 +13,7 @@
 | [SHOU HAN SS12D07VG4](https://atta.szlcsc.com/upload/public/pdf/source/20190925/C431546_8ABE7D3BFB98214862966F2A5D931037.pdf)，`SS12D07VG4.pdf` | C431546，第3页，0.3A/50V；8.8×4.6mm，信号脚2mm间距，壳体脚8.4mm间距、1.5×0.7mm槽，中脚公共端。 |
 | [Bourns SRN6045TA](https://www.bourns.com/docs/product-datasheets/srn6045ta.pdf) | 4R7M=4.7uH，4.5A温升额定、6.8A饱和额定；已有共享PDF。 |
 | [Panasonic EEUFR1E471](https://na.industrial.panasonic.com/products/capacitors/aluminum-electrolytic-capacitors/series/83367/model/83716) | 470uF/25V、D10、高12.5mm、脚距5mm，1290mArms高频纹波额定。 |
-| [Murata输出电容](https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM31CR71A226KE15-01.pdf) | GRM31CR71A226KE15L，1206、22uF、10V、X7R。 |
+| [Murata输出电容](https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM31CR71A226KE15-01.pdf) | 原设计引用 GRM31CR71A226KE15L，1206、22uF、10V、X7R。2026-10-29 此链接未取得有效 PDF，具体频率与偏压特性需从有效厂家原件重新核对。 |
 | [STM32C5Axxx复用功能](https://www.st.com/content/st_com/en/technical-documents/stm32c5a3cg_asset/chunk-010-topic-stm32c5xx-db-ds-alternate-functions.html) | 项目共享DS15137 Rev3及针脚合同，TIM2左编码器、TIM3右编码器、TIM4两路PWM，保留SWD。 |
 
 电机参照 `D:/dev/EdgeMind-Robot/model/hardware/直流电机-MG513X（霍尔编码器）/` 及该项目 `doc/电机/拟用电机资料核对.md`。后者记录了实物MG513XP28_12V及WHEELTEC系列12V、0.36A额定、3.2A堵转、1:28、13PPR霍尔资料。原手册附有传播限制，未复制原件，实际线束和工作电流仍需核实。

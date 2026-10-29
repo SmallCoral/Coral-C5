@@ -1,8 +1,11 @@
-# Coral-C5 双板接口
+# Core 与底板接口
 
-这份说明对应 B1 硬件和 C5-EDGE-3 自定义针序。2026 年 10 月 22 日删除 Core 的 R45 至 R48，PC14、PC15 改为直接引出，PH0、PH1 仅接 24MHz HSE。Core 使用 STM32C5A3VGT6，Expansion 接网口、无线和存储。旧单板与清理前的完整快照放在项目同级的 Coral-C5-archive，当前工程保留两套 B1 设计。
+本页维护 Core B1 与 Expansion B1 的 C5-EDGE-3 电气和机械约定，Motor M1 沿用其中的核心板触点，并在 [Motor 说明](../CoralC5-Motor/README.md#接口和固件分配) 定义自身用途。
+当前有三套硬件工程，Core 一次配合其中一种底板。
+2026-10-29 复核发现 Expansion 的部分内部电源和 ESP 启动网络与旧版不同，需先修复，具体见 [验证与待办](../../docs/validation.md)。
+以下接口约定不能当作整板已通过检查的证明。
 
-## 从 Streamline 沿用的部分
+## 机械约定
 
 公共资源取自 [CurrentMakers 官方 KiCad 库](https://github.com/currentmakers/streamline_kicad_libraries/tree/27dc9a9413d3e3f1fc1cdf63371ded3b01293c0f)，固定在 `27dc9a9413d3e3f1fc1cdf63371ded3b01293c0f`。用于复核的板框和针位源文件、MIT 许可证及来源记录放在 [Streamline](Streamline) 目录中，实际使用的封装与模型随两块板分别保存。摆放参考了 [STM32H562 核心板](https://stm32world.com/wiki/Streamline_MCU_STM32H562) 的公开照片，接口同时对照 [Streamline 公共定义](https://stm32world.com/wiki/Streamline)。
 
@@ -24,7 +27,7 @@ Core 的 J13 封装自带公共板框和金手指，Expansion 的 J14 使用对�
 
 完整表以 [interface.csv](interface.csv) 为准，两块板的原理图、PCB 和表格已经逐触点核对。C5-EDGE-3 按 MCU 当前 −45° 摆放的实际焊盘坐标排序，以器件正面俯视、金手指在下方为基准，各排沿同一视图从左到右排列。下半的 43 路 GPIO 接正面 B2–B44；上半的 41 路 GPIO、NRST 和 VREF_MCU 接背面 A2–A46，其中 A13、A14 空置。电源、地及 VCAP 不参加信号排序。
 
-Streamline 只沿用机械板形与触点几何，信号针序已经自定义，必须配套使用同步更新后的 Expansion。interface.csv 的 standard 列保留历史规范用于对照，net 列才是当前实际网络，copper_layer 和 mcu_half 列标出铜面与 MCU 半区。背面 A 排的顺序仍按正面俯视坐标定义；翻转实物看背面时，视觉左右会反转。
+Streamline 只沿用机械板形与触点几何，信号针序已经自定义，必须配套使用符合 C5-EDGE-3 的底板。interface.csv 的 standard 列保留历史规范用于对照，net 列才是当前实际网络，copper_layer 和 mcu_half 列标出铜面与 MCU 半区。背面 A 排的顺序仍按正面俯视坐标定义；翻转实物看背面时，视觉左右会反转。
 
 | 触点 | 本项目连接 | 需要知道的区别 |
 | --- | --- | --- |
@@ -44,7 +47,12 @@ Streamline 只沿用机械板形与触点几何，信号针序已经自定义，
 
 Core 保留 24MHz HSE、VCAP 和 C5A3 的启动电路，32.768kHz LSE 晶体 Y2 及 C19/C20 已移除，没有把 C551 电路整段复制过来。复用功能依据本地 DS15137 Rev3 的表格解析，特别保留了 PC4 的 ETH_RXD0 为 AF12、PC5 的 ETH_RXD1 为 AF13 这两处差异。
 
-Core 的当前摆放进一步参照 H562 实物照片，MCU 保持用户调整的 −45°，RESET 与 BOOT 竖放在左上，HSE 晶体位于主控左上，模拟滤波在左侧，LED、电源与 USB 在右侧。去耦电容按 C5A3 的实际电源脚分配，AP63203 的电感和输入输出电容保留自己的回路关系。公开的 [H562 原理图 SVG](https://stm32world.com/images/6/65/Sl_mcu_stm32h562.svg) 与 [C551 原理图 SVG](https://stm32world.com/images/0/03/Sl_mcu_stm32c551.svg) 可用于对照电路，目前未找到两款 MCU 板完整的可编辑 KiCad 源工程。
+## 外设端口
+
+下表是 Core + Expansion 的端口分配，描述硬件设计，尚未在固件中接入。
+LAN8720A 的预定 PHY 地址为 0，50 MHz 振荡器独立供给 PHY 与 RMII REF_CLK。
+PHY 中断 PE1、卡检测 PH4、用户按键 PD2 分别占用 EXTI1、EXTI4、EXTI2。
+Motor 的端口用途见其独立说明，不能同时套用两种底板功能。
 
 | 功能 | B1 主控端口 |
 | --- | --- |
@@ -62,32 +70,25 @@ Core 的当前摆放进一步参照 H562 实物照片，MCU 保持用户调整�
 
 ## 调试、操作和供电
 
-四线 SWD 插座 J12 只放在 Expansion，使用 JST B4B-XH-A，实际间距 2.50mm，1 至 4 脚为 3V3／VTref、SWDIO、SWCLK、GND。当前 Core 已移除 TP1 至 TP4，单独调试需从金手指或对应网络接线；Expansion 的 TP5 为 NRST，TP6 为 VREF_MCU。
+Expansion 的 J12 和 Motor 的 J8 为四线 SWD 插座，使用 JST B4B-XH-A，实际间距 2.50mm，1 至 4 脚为 3V3／VTref、SWDIO、SWCLK、GND。当前 Core 已移除 TP1 至 TP4，单独调试需从金手指或对应网络接线；Expansion 的 TP5 为 NRST，TP6 为 VREF_MCU。Motor 的 NRST 可从 J9.10 接出。
 
-五个按钮统一为两脚常开贴片按键，参考 [SD-1107 厂家图纸](sources/SD-1107_drawing.pdf)。这是市场常标的 3×6×2.5 款，图纸实际本体为 6.10×3.60mm，总高 2.50mm，推荐焊盘为 1.50×1.00mm、中心距 7.90mm。用户现有按键尚未实物测量，焊接前要核对脚距及常开形式；只有标称外形一致还不足以证明互换。对应模型明确采用通用外形，不作为精确厂商模型。
+Core 与 Expansion 的五个按钮统一为两脚常开贴片按键，参考 [SD-1107 厂家图纸](sources/SD-1107_drawing.pdf)。这是市场常标的 3×6×2.5 款，图纸实际本体为 6.10×3.60mm，总高 2.50mm，推荐焊盘为 1.50×1.00mm、中心距 7.90mm。用户现有按键尚未实物测量，焊接前要核对脚距及常开形式；只有标称外形一致还不足以证明互换。对应模型明确采用通用外形，不作为精确厂商模型。
 
 Core 的 D3 为黄绿色电源灯，D4 为 PE3 驱动的红色用户灯，均使用 0603 英制封装和 1kΩ 电阻。按约 1.8 至 2.4V 的常见正向压降估算，电流约 0.9 至 1.5mA，实际亮度取决于手头 LED，未指定精确料号。RJ45 内置指示灯属于连接器自身，与这两颗分立 LED 分开。
 
 主电源从 Expansion 的 J1 输入 5V、2A，D1 后为 +5V_SYS。Core 的 U2 负责本板 +3V3，Expansion 的 U6 负责 +3V3_EXP，网口、无线和 SD 都从后者供电。两路稳压输出没有并联。USB 的 JP1 已移除，USB_VBUS 直接连接 D2 阳极，D2 阴极接 +5V_SYS；USB 仅用于低负载调试，整机运行仍从 J1 供电。两板之间不支持带电插拔。
 
-## 检查结果和下一步
+## 检查记录与使用边界
 
-两套工程一共 11 页原理图，Core 有 43 个电气封装，Expansion 有 75 个，另加四个纯机械安装孔。115 个采购位号都绑定了本地模型。金手指和 Expansion 的两个测试点属于 PCB 本身，没有采购模型。通用外形替代用于五个开关及 Expansion 的 U4、J3、Y3，精确装配间隙仍应看图纸。
+接口 CSV 的 `net` 列是本项目实际定义，`standard` 列只保留历史规范对照。
+已取消元件由各板 manifest 记录，不能据旧图恢复 Y2、C19／C20、R45～R48 或调试测试点。
 
-Core 已取消 Y2、C19、C20 和 R45 至 R48，PC14、PC15 直接引出，PH0、PH1 只接 HSE。2026 年 10 月 23 日按用户最新要求保留 USB 的 R3、R4，并改为 0R，U3 的 6、4 脚分别经对应电阻连接 PA11、PA12。保留原来的 0603 位置和布线，PCB 中已无临时跨层线。本次只改两个 PCB 阻值字段，用户最新保存的其他走线、过孔、摆放和铜区不变。TP1 至 TP4 已移除，清单按实际文件同步。
+2026-10-29 已重新导出网表并检查，接口、84 路 GPIO、排针和资源检查的结果见 [验证记录](../../docs/validation.md#接口资源和参数)。
+共享脚本的全部检查并未通过，不能再写为“2019 项无失败”。
+原生 ERC／DRC 及其失败项也统一在验证记录维护。
 
-Core 最新 ERC 为 0 错误、0 警告，原理图与 PCB 一致性问题为 0；Expansion 的电路和 PCB 未在本次修改。两板全部 782 个编号焊盘与网表一致，连通性及资源检查通过 2019 项，无失败项，覆盖 MCU 引脚、84 路引出 GPIO、逐触点连接、两组排针和资源路径，也核对 R3、R4 为 0R。检查脚本位于 [design_tools](design_tools)，完整结果保存在 [verification.json](verification.json)。这些检查不代表 DRC 已通过，实际问题仍保留在原生报告中。
+[2026-10-23 全检](full_review_2026-10-23.md) 和 [Core 2026-10-24 复查](../CoralC5-Core/docs/pcb_review.md) 保留设计过程中的数据。
+Core 的 USB-C 孔距、B49 接地与重叠线段旧问题已在后者记录解决，不应继续列为当前待办。
 
-目前 Core 已基本完成布线，Expansion 尚未布线。原生 DRC 仍保留以下实际问题，Core 详细位置见 [复查记录](../CoralC5-Core/docs/pcb_review.md)。
-
-| 位置 | 剩余问题 | 后续处理 |
-| --- | --- | --- |
-| Core J2 | 两个定位 NPTH 触发四项到 GND 焊盘的间距错误，约 0.1944mm，小于当前 0.20mm | 按 USB-C 原厂推荐焊盘与制板厂工艺要求确认，必要时调整焊盘或更换连接器 |
-| Expansion J14 | 51 号固定焊盘到定位 NPTH 仅 0.05mm，小于 0.25mm | 核对母座实物和原厂推荐焊盘，再修订固定焊盘，不能直接照此下单 |
-| Core 地铜 | 主控地铜已接通，剩金手指 B49 一个未连接项 | 连接主地后重新填铜检查 |
-| Core 悬空线端 | 剩两条 +3V3 和一条 PB15 的同网重叠短段 | 清理多余短段，保留下方完整长线；PB14、PD11 的旧警告已消失 |
-| Expansion | 314 个未连接项 | 后续布线后再检查，不能把网络校准通过当成制板 DRC 通过 |
-
-LAN8720 裸露焊盘采用带 0.20mm 热过孔的现成封装，工程最小通孔孔径设为 0.20mm；这和孔到铜间距是两条独立规则。[嘉立创公开工艺能力](https://jlcpcb.com/capabilities/pcb-capabilities/)允许这一孔径，但最终叠层、过孔处理和金手指工艺仍随实际制板订单确认。网口、USB、射频、电源温升和实际插合均未经过实板验证。
-
-2026 年 10 月 23 日双板全检另发现 C7 的耐压标注不符合 VCAP 要求，以及 Expansion 去耦电容需要靠近电源脚，见 [完整检查记录](full_review_2026-10-23.md)。
+本地模型可解析不代表已完成机械插合，芯片额定、供电预算和电路连接不代表已通过实板通信或温升测试。
+金手指工艺、连接器公差、封装孔距及输入电源均需在实际制板和上电前确认。

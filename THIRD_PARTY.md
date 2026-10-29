@@ -17,7 +17,7 @@ ST 设备支持包、HAL 和系统调用代码保留了原文件头及随附许�
 
 ## 元件库和资料
 
-本地库的大部分通用符号、封装与外形模型来自 KiCad 安装库。无线模块的封装和 STEP 来自 [Espressif KiCad 库](https://github.com/espressif/kicad-libraries)。项目把模型路径改成了相对路径，当前使用的封装、符号和模型分别保存在两块板的本地库中，资料入口见 [厂家资料](Hardware/Shared/sources/README.md)。
+本地库的大部分通用符号、封装与外形模型来自 KiCad 安装库。无线模块的封装和 STEP 来自 [Espressif KiCad 库](https://github.com/espressif/kicad-libraries)。项目把模型路径改成了相对路径，Core 与 Expansion 使用的封装、符号和模型分别保存在各自的本地库中，资料入口见 [厂家资料](Hardware/Shared/sources/README.md)。
 
 B1 的 U4、J3、Y3 以及 SW1 至 SW5 的 `GENERIC_` 模型是通用外形替代，具体限制写在 [双板说明](Hardware/Shared/interface.md) 中。它们不能代替厂家的精确结构模型。分立 LED 使用 KiCad 原模型，按用户现有颜色调整了显示材质，几何尺寸未改。
 
