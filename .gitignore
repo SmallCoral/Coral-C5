@@ -7,6 +7,8 @@ desktop.ini
 .idea/
 __pycache__/
 *.py[cod]
+.agent/
+node_modules/
 
 # KiCad local state, locks and automatic backups
 *.kicad_prl
@@ -45,4 +47,31 @@ compile_commands.json
 # Rendered review intermediates; deliverable PDFs and board previews are retained
 Hardware/*/docs/previews/
 Hardware/Shared/sources/*_drawing.png
+
+# Local Motor design backups and browser-rendering intermediates
+/Hardware/CoralC5-Motor/docs/baseline-2026-11-*/**
+# Keep the two verification inputs and archived BOMs from c5-car.
+!/Hardware/CoralC5-Motor/docs/baseline-2026-11-07-m28/live-netlist.xml
+!/Hardware/CoralC5-Motor/docs/baseline-2026-11-08-f8-association-71d22540/f8_association_repair.json
+!/Hardware/CoralC5-Motor/docs/baseline-2026-11-06-0603/BOM_M2_SCHEMATIC_DRAFT.csv
+!/Hardware/CoralC5-Motor/docs/baseline-2026-11-06-connector-types/BOM_M2_SCHEMATIC_DRAFT.csv
+!/Hardware/CoralC5-Motor/docs/baseline-2026-11-06-jumpers/BOM_M2_SCHEMATIC_DRAFT.csv
+!/Hardware/CoralC5-Motor/docs/baseline-2026-11-06-power-revision/BOM_M2_SCHEMATIC_DRAFT.csv
+!/Hardware/CoralC5-Motor/docs/baseline-2026-11-06-zdt-ttl/BOM_M2_SCHEMATIC_DRAFT.csv
+!/Hardware/CoralC5-Motor/docs/baseline-2026-11-06-zdt-ttl/temporary-3p/
+!/Hardware/CoralC5-Motor/docs/baseline-2026-11-06-zdt-ttl/temporary-3p/BOM_M2_SCHEMATIC_DRAFT.csv
+!/Hardware/CoralC5-Motor/docs/baseline-2026-11-07-m28/docs/
+!/Hardware/CoralC5-Motor/docs/baseline-2026-11-07-m28/docs/BOM*.csv
+/Hardware/CoralC5-Motor/docs/finalize-2026-11-08/
+/Hardware/CoralC5-Motor/docs/lcd-hole-alignment-2026-11-08/
+/Hardware/CoralC5-Motor/docs/recheck-2026-11-08-*/
+/Hardware/CoralC5-Motor/docs/schematic-only-resume/
+/Hardware/CoralC5-Motor/docs/footprint-previews/
+/Hardware/CoralC5-Motor/docs/sources/m28*/*.html
+/Hardware/CoralC5-Motor/docs/simplification-*
+/Hardware/CoralC5-Motor/docs/erc-m28-first.json
+/Hardware/CoralC5-Motor/docs/baseline-erc-cli106.json
+
+# Identical procurement copies are tracked in docs/bom/
+/Hardware/CoralC5-Motor/docs/CoralC5-Motor_立创BOM_*_2026-11-09.xlsx
 
