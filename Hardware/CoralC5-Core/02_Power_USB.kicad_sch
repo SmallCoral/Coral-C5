@@ -2387,19 +2387,19 @@
 		(uuid "7208de3b-6703-4e5e-8027-3c7340cf98db")
 	)
 	(junction
-		(at 205.74 63.5)
+		(at 187.96 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "791736a8-e15d-4a1f-81a8-f939829b0057")
 	)
 	(junction
-		(at 205.74 58.42)
+		(at 187.96 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8fc4b485-b853-5780-bac6-0111a7426a74")
 	)
 	(junction
-		(at 205.74 73.66)
+		(at 187.96 73.66)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ad16d507-5042-5bed-a610-feec345be083")
@@ -2409,6 +2409,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c119ee7f-05b3-4bf7-88e6-bebe24be522b")
+	)
+	(junction
+		(at 187.96 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cb409473-3d38-4a72-bc2f-dbb72e0b4726")
 	)
 	(junction
 		(at 101.6 73.66)
@@ -2576,7 +2582,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 93.98) (xy 200.66 93.98)
+			(xy 187.96 83.82) (xy 182.88 83.82)
 		)
 		(stroke
 			(width 0)
@@ -2606,7 +2612,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 58.42) (xy 210.82 58.42)
+			(xy 187.96 58.42) (xy 193.04 58.42)
 		)
 		(stroke
 			(width 0)
@@ -2626,7 +2632,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 85.09) (xy 162.56 76.2)
+			(xy 162.56 77.47) (xy 162.56 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2656,7 +2662,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 80.01) (xy 233.68 73.66)
+			(xy 201.93 74.93) (xy 201.93 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2676,7 +2682,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 93.98) (xy 233.68 93.98)
+			(xy 187.96 83.82) (xy 201.93 83.82)
 		)
 		(stroke
 			(width 0)
@@ -2706,7 +2712,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 87.63) (xy 205.74 93.98)
+			(xy 187.96 82.55) (xy 187.96 83.82)
 		)
 		(stroke
 			(width 0)
@@ -2736,7 +2742,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 80.01) (xy 205.74 73.66)
+			(xy 187.96 74.93) (xy 187.96 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2826,7 +2832,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 85.09) (xy 152.4 85.09)
+			(xy 162.56 77.47) (xy 152.4 77.47)
 		)
 		(stroke
 			(width 0)
@@ -2866,7 +2872,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 63.5) (xy 205.74 63.5)
+			(xy 149.86 63.5) (xy 187.96 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2876,7 +2882,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 73.66) (xy 233.68 73.66)
+			(xy 187.96 73.66) (xy 201.93 73.66)
 		)
 		(stroke
 			(width 0)
@@ -2936,7 +2942,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 85.09) (xy 152.4 58.42)
+			(xy 152.4 77.47) (xy 152.4 58.42)
 		)
 		(stroke
 			(width 0)
@@ -2986,6 +2992,16 @@
 	)
 	(wire
 		(pts
+			(xy 119.38 55.88) (xy 119.38 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d137260b-37d8-4b0e-8c71-00e83048a8f8")
+	)
+	(wire
+		(pts
 			(xy 101.6 144.78) (xy 102.87 144.78)
 		)
 		(stroke
@@ -2996,7 +3012,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 60.96) (xy 162.56 68.58)
+			(xy 162.56 60.96) (xy 162.56 66.04)
 		)
 		(stroke
 			(width 0)
@@ -3006,7 +3022,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 73.66) (xy 200.66 73.66)
+			(xy 187.96 73.66) (xy 182.88 73.66)
 		)
 		(stroke
 			(width 0)
@@ -3036,7 +3052,7 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 58.42) (xy 205.74 58.42)
+			(xy 184.15 58.42) (xy 187.96 58.42)
 		)
 		(stroke
 			(width 0)
@@ -3056,7 +3072,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 87.63) (xy 233.68 93.98)
+			(xy 201.93 82.55) (xy 201.93 83.82)
 		)
 		(stroke
 			(width 0)
@@ -3076,7 +3092,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 58.42) (xy 205.74 73.66)
+			(xy 187.96 58.42) (xy 187.96 73.66)
 		)
 		(stroke
 			(width 0)
@@ -3228,7 +3244,7 @@
 	)
 	(global_label "+3V3"
 		(shape bidirectional)
-		(at 210.82 58.42 0)
+		(at 193.04 58.42 0)
 		(effects
 			(font
 				(size 1 1)
@@ -3237,7 +3253,7 @@
 		)
 		(uuid "2f7ee088-1b44-59fb-b0dd-fb61d4259e91")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 210.82 58.42 0)
+			(at 193.04 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3294,7 +3310,7 @@
 	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 200.66 93.98 180)
+		(at 182.88 83.82 180)
 		(effects
 			(font
 				(size 1 1)
@@ -3303,7 +3319,7 @@
 		)
 		(uuid "51252871-968b-506b-a872-b68c8d0917c6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 200.66 93.98 0)
+			(at 182.88 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3470,7 +3486,7 @@
 	)
 	(global_label "+5V_SYS"
 		(shape bidirectional)
-		(at 124.46 58.42 180)
+		(at 119.38 55.88 180)
 		(effects
 			(font
 				(size 1 1)
@@ -3479,7 +3495,7 @@
 		)
 		(uuid "a40f9049-1959-5517-a37b-84ce4926a70f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 124.46 58.42 0)
+			(at 119.38 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3536,7 +3552,7 @@
 	)
 	(global_label "+3V3"
 		(shape bidirectional)
-		(at 200.66 73.66 180)
+		(at 182.88 73.66 180)
 		(effects
 			(font
 				(size 1 1)
@@ -3545,7 +3561,7 @@
 		)
 		(uuid "cbbb4db3-669d-59d5-b22b-fe3d7cbb9c7d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 200.66 73.66 0)
+			(at 182.88 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3701,7 +3717,7 @@
 	)
 	(symbol
 		(lib_id "DevBoard:Device__C")
-		(at 233.68 83.82 0)
+		(at 201.93 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3711,7 +3727,7 @@
 		(dnp no)
 		(uuid "0402fd5c-0cc2-538a-be84-0f303fa0d936")
 		(property "Reference" "C5"
-			(at 237.49 82.55 0)
+			(at 201.93 76.962 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3722,7 +3738,7 @@
 			)
 		)
 		(property "Value" "22uF / 10V X7R"
-			(at 237.49 85.09 0)
+			(at 201.93 80.518 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3733,7 +3749,7 @@
 			)
 		)
 		(property "Footprint" "DevBoard:Capacitor_SMD__C_1206_3216Metric"
-			(at 0 0 0)
+			(at -31.75 -5.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3744,7 +3760,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at -31.75 -5.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3755,7 +3771,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 233.68 83.82 0)
+			(at 201.93 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4638,7 +4654,7 @@
 	)
 	(symbol
 		(lib_id "DevBoard:Device__C")
-		(at 162.56 72.39 0)
+		(at 162.56 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4648,7 +4664,7 @@
 		(dnp no)
 		(uuid "6ce2bf93-8888-517b-97d0-d3825f08e1c9")
 		(property "Reference" "C1"
-			(at 166.37 71.12 0)
+			(at 162.56 67.818 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4659,7 +4675,7 @@
 			)
 		)
 		(property "Value" "100nF / 50V"
-			(at 166.37 73.66 0)
+			(at 162.56 71.882 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4670,7 +4686,7 @@
 			)
 		)
 		(property "Footprint" "DevBoard:Capacitor_SMD__C_0603_1608Metric"
-			(at 0 -6.35 0)
+			(at 0 -8.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4681,7 +4697,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 -6.35 0)
+			(at 0 -8.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4692,7 +4708,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 162.56 72.39 0)
+			(at 162.56 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4968,7 +4984,7 @@
 	)
 	(symbol
 		(lib_id "DevBoard:Device__C")
-		(at 205.74 83.82 0)
+		(at 187.96 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4978,7 +4994,7 @@
 		(dnp no)
 		(uuid "ba2f49e4-937f-5a1e-a7a4-a690c0e2457d")
 		(property "Reference" "C4"
-			(at 209.55 82.55 0)
+			(at 187.96 76.962 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4989,7 +5005,7 @@
 			)
 		)
 		(property "Value" "22uF / 10V X7R"
-			(at 209.55 85.09 0)
+			(at 188.214 80.772 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5000,7 +5016,7 @@
 			)
 		)
 		(property "Footprint" "DevBoard:Capacitor_SMD__C_1206_3216Metric"
-			(at 0 0 0)
+			(at -17.78 -5.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5011,7 +5027,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at -17.78 -5.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5022,7 +5038,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 205.74 83.82 0)
+			(at 187.96 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
