@@ -1,87 +1,30 @@
 # Coral-C5
 
-基于 STM32C5A3VGT6 的模块化开发板，包含一块核心板和两种可选底板的 KiCad 设计，以及系统初始化固件。
+Coral-C5 有两种基于 STM32C5A3VGT6 的方案。Expansion B3 是集成主控、网络、存储和现场总线的独立主板。小车方案使用 Core 核心板和 Motor 底板。
 
-Core B1 通过自定义 C5-EDGE-3 金手指连接 Expansion B1 或 Motor M1。
-Expansion 面向网络与存储扩展，Motor 面向双路直流电机与编码器。
-**项目仍处于硬件开发阶段，外设应用固件尚未实现，仓库没有实板测试记录。**
+**Motor 上电前请先看 [J1 极性勘误](Hardware/CoralC5-Motor/docs/interfaces.md#电源输入勘误)。** 来源工程记录了 XT60 输入正负极画反，本仓库保留原设计。实际极性核清前请勿接电。
 
-![Core B1 设计渲染图，非实物照片](Hardware/CoralC5-Core/docs/placement_top.png)
+![Core B1 的 KiCad 设计渲染图](Hardware/CoralC5-Core/docs/placement_top.png)
 
-上图为仓库已有的 KiCad 设计渲染，最新布局以 PCB 源文件为准。
-三套原理图共 16 页，均提供可编辑工程、本地元件资源和 PDF。
+## 选择工程
 
-## 设计内容与完成度
+用 KiCad 10 打开下表中的工程，保留所在目录的库表、符号、封装、模型和设计规则。三套工程合计 26 页原理图。PDF 和渲染图是导出快照，编辑及核对连接时以 KiCad 源文件为准。
 
-| 模块 | 已有设计 | 当前边界 |
+| 工程 | 主要内容 | 2026-12-13 工作区复核 |
 | --- | --- | --- |
-| [CoralC5-Core](Hardware/CoralC5-Core/README.md) | STM32C5A3VGT6、24 MHz HSE、3.3 V 降压、USB-C、复位／启动／用户按键、LED | 已有布线，本次原生 DRC 无违规；VCAP 电容选料仍待修正 |
-| [CoralC5-Expansion](Hardware/CoralC5-Expansion/README.md) | LAN8720A RMII、ESP32-C3-MINI-1U、SPI microSD、GPIO 排针、SWD | 未布线；当前原理图有 ERC 错误，且与 PCB 网络不一致 |
-| [CoralC5-Motor](Hardware/CoralC5-Motor/README.md) | 双 DRV8874、编码器整形、12 V 入口与开关、5 V 降压、SWD | 原理图检查通过；PCB 未布线，板框与制造检查未通过 |
-| [固件](Firmware/README.md) | ST HAL、CMSIS、设备支持、系统初始化和 CMake 工程 | 已验证可编译；主循环为空，无外设通信或电机控制应用 |
+| [Core B1](Hardware/CoralC5-Core/CoralC5-Core.kicad_pro) · [说明](Hardware/CoralC5-Core/README.md) | 最小系统、USB-C、按键和 LED，4 页 | ERC、DRC 无报项，VCAP 电容选料待复核 |
+| [Expansion B3](Hardware/CoralC5-Expansion/CoralC5-Expansion.kicad_pro) · [说明](Hardware/CoralC5-Expansion/README.md) | 独立主控、双网口、ESP32-S3、microSD、USB、CAN FD、LIN、测流，12 页 | ERC 无报项。已同步[十针调试座](Hardware/CoralC5-Expansion/README.md#cn4-调试口)和主控最小系统布局，尚无板框和布线，DRC 有 9 个错误。旧 B1 禁接 12 V |
+| [Motor M2.8P2](Hardware/CoralC5-Motor/CoralC5-Motor.kicad_pro) · [说明](Hardware/CoralC5-Motor/README.md) | 双轮驱动、编码器、灰度、显示、蓝牙、步进和视觉模块接口，10 页 | 已布线，ERC 无报项，DRC 有 17 个错误、6 个警告，另有 6 个一致性警告 |
 
-检查日期为 2026-10-29，具体数量、工具版本、失败项及检查边界见 [验证与待办](docs/validation.md)。
-ERC、DRC 和编译通过均不能替代上电、通信、温升或机械装配测试。
+[本仓库固件](Firmware/README.md) 演示 USER 按键切换 D4。已有 Core 的 USB DFU 下载和按键实测记录。本次重新构建成功，未烧录。网络、存储和整车控制应用尚未移入本仓库。
 
-## 系统架构
+## 开发入口
 
-```mermaid
-flowchart LR
-    Core["Core B1<br/>STM32C5A3VGT6 / USB / 最小系统"]
-    Edge["C5-EDGE-3<br/>98 触点，自定义 GPIO 与电源"]
-    Expansion["Expansion B1，可选底板<br/>以太网 / Wi-Fi·BLE / microSD / GPIO / SWD"]
-    Motor["Motor M1，可选底板<br/>双电机 / 编码器 / 电流反馈 / SWD"]
-    Core --- Edge
-    Edge --- Expansion
-    Edge --- Motor
-```
+- [系统架构](docs/architecture.md) 说明选板、供电与资源复用。金手指沿用 Streamline 机械外形，针序自定义，**禁止插入计算机 PCIe 插槽**。
+- [98 触点表](Hardware/Shared/interface.csv)、[Expansion B3 供电与接口](Hardware/CoralC5-Expansion/README.md#供电预算)和 [Motor 接口表](Hardware/CoralC5-Motor/docs/interfaces.md) 用于核对接线。
+- [验证与待办](docs/validation.md) 列出本次合并来源、失败项和实测边界。[检查命令](Hardware/Shared/design_tools/README.md) 在临时副本中执行。
+- [文档索引](docs/README.md) 收录各板说明、资料和审查记录。开发约定见 [AGENTS.md](AGENTS.md)。
 
-Core 一次配合其中一种底板使用。
-金手指沿用 Streamline 的机械外形，电气针序已自定义，**不能插入计算机 PCIe 插槽，也不能据外形推定与其他 Streamline 板兼容**。
-电源路径、模块分工和器件依据见 [架构说明](docs/architecture.md)。
+## 资源与许可
 
-## 打开工程
-
-```powershell
-git clone https://github.com/SmallCoral/Coral-C5.git
-cd Coral-C5
-```
-
-使用 KiCad 10 打开对应工程，保留工程目录内的符号库、封装库、`Models/` 和库表。
-
-| 工程 | 电路 PDF | 物料与接口 |
-| --- | --- | --- |
-| [Core](Hardware/CoralC5-Core/CoralC5-Core.kicad_pro) | [4 页原理图](Hardware/CoralC5-Core/docs/CoralC5-Core_Schematic.pdf) | [BOM](Hardware/CoralC5-Core/docs/BOM.csv) |
-| [Expansion](Hardware/CoralC5-Expansion/CoralC5-Expansion.kicad_pro) | [7 页原理图](Hardware/CoralC5-Expansion/docs/CoralC5-Expansion_Schematic.pdf) | [BOM](Hardware/CoralC5-Expansion/docs/BOM.csv)、[排针表](Hardware/CoralC5-Expansion/docs/header_pinout.csv) |
-| [Motor](Hardware/CoralC5-Motor/CoralC5-Motor.kicad_pro) | [5 页原理图](Hardware/CoralC5-Motor/docs/CoralC5-Motor_Schematic.pdf) | [BOM](Hardware/CoralC5-Motor/docs/BOM.csv)、[接口说明](Hardware/CoralC5-Motor/README.md#接口和固件分配) |
-
-PDF、预览图和历史 JSON 报告是已提交的导出快照，不能据此覆盖源文件的新变化。
-本次核验发现 Expansion 的旧报告已过时，详见验证记录。
-
-## 接线与固件开发入口
-
-- 查触点与 GPIO，使用 [共享接口说明](Hardware/Shared/interface.md) 和 [98 触点表](Hardware/Shared/interface.csv)。
-- 编译与 SWD 烧录，使用 [固件指南](Firmware/README.md)。其中烧录步骤尚未实机验证。
-- 复查硬件，使用 [检查工具说明](Hardware/Shared/design_tools/README.md)。先处理当前失败项，再考虑制板和上电。
-- 评估电机板电源与续航，使用 [Motor 说明](Hardware/CoralC5-Motor/README.md) 和 [电池估算](Hardware/CoralC5-Motor/docs/battery_assessment.md)。估算值不代表实测能力。
-
-## 目录与文档维护
-
-```text
-Firmware/                  配置文件、CMake 固件工程与固件指南
-Hardware/CoralC5-Core/      Core B1 原理图、PCB、本地库与检查快照
-Hardware/CoralC5-Expansion/ Expansion B1 原理图、PCB、本地库与检查快照
-Hardware/CoralC5-Motor/     Motor M1 原理图、PCB、本地库与检查工具
-Hardware/Shared/           接口合同、参考资料、公共资源和双板检查工具
-docs/                      跨板架构、验证记录与文档审查入口
-outputs/                   采购表及辅助输出
-```
-
-[文档索引](docs/README.md) 指向各专题的维护位置。
-修改电路后同步检查接口和导出记录；修改固件后重新核验构建步骤。
-后续代理开发遵循 [AGENTS.md](AGENTS.md)，Skills 安装与适用范围见 [Skills 记录](docs/skills.md)。
-
-## 许可证与资源来源
-
-仓库尚未为原创硬件和应用内容指定统一开源许可证，不应把第三方资源的 MIT 或 BSD 许可视为整个项目的许可。
-ST、Arm、KiCad 相关资源、Streamline 和 Logo 的现有声明均保留，详见 [第三方来源](THIRD_PARTY.md)。
+本项目尚未为原创硬件和应用内容指定统一许可证。ST、Arm、KiCad、Streamline、模型和 Logo 的原有声明见 [第三方来源](THIRD_PARTY.md)。

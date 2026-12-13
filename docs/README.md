@@ -5,15 +5,20 @@
 | 需要的信息 | 维护位置 |
 | --- | --- |
 | 模块分工、电源路径、关键器件 | [系统架构](architecture.md) |
-| 最新离线复核、失败项、人工确认和复现命令 | [验证与待办](validation.md) |
+| 合并来源、当前失败项和复现步骤 | [验证与待办](validation.md) · [检查步骤](../Hardware/Shared/design_tools/README.md) |
 | Markdown 审查范围、修改文件和验证结果 | [文档审查](documentation-review.md) |
 | Skills 安装版本、适用范围与后续使用 | [Skills 记录](skills.md) |
 | Core 电路、布局、制造规则 | [Core 说明](../Hardware/CoralC5-Core/README.md) |
-| Expansion 外设、排针、布局 | [Expansion 说明](../Hardware/CoralC5-Expansion/README.md) |
-| Motor 电源、驱动、编码器与接口 | [Motor 说明](../Hardware/CoralC5-Motor/README.md) |
+| Core 装配参考 | [LED 焊接方向](../outputs/led-soldering-2026-11-05/Core_LED_焊接方向.png) · [2026-10-29 采购表](../outputs/01a14dff-52c1-7cc0-9a6c-ac57c4de5423/CoralC5-Core_立创BOM_国内渠道_2026-10-29.xlsx) · [表格生成脚本](../outputs/01a14dff-52c1-7cc0-9a6c-ac57c4de5423/build_bom.mjs) |
+| Expansion B3 独立主板、12 V 预算、JP5 和 S3 选装 | [Expansion 说明](../Hardware/CoralC5-Expansion/README.md) |
+| ST 官方板两种装配版本与导入差异 | [MB2310B 外设对照](mb2310b.md) |
+| Motor M2.8P2 工程与采购 | [Motor 说明](../Hardware/CoralC5-Motor/README.md) · [采购快照](../Hardware/CoralC5-Motor/docs/bom/README.md) |
+| Motor 输入极性、轮组、外设和 GPIO | [电源勘误与板端接口](../Hardware/CoralC5-Motor/docs/interfaces.md) · [39 路功能表](../Hardware/CoralC5-Motor/docs/functional-pinout.csv) |
 | 共享电气约定 | [接口说明](../Hardware/Shared/interface.md)、[98 触点 CSV](../Hardware/Shared/interface.csv) |
-| 固件源码状态、编译与 SWD | [固件指南](../Firmware/README.md) |
+| 固件源码、编译、USB DFU 与 SWD | [固件指南](../Firmware/README.md) |
 | 厂家资料、资源来源及许可证 | [共享资料](../Hardware/Shared/sources/README.md)、[Motor 资料](../Hardware/CoralC5-Motor/docs/sources/README.md)、[第三方来源](../THIRD_PARTY.md) |
 
-完整针脚只在接口表维护，构建命令只在固件指南维护。
+Core 采购表是历史快照。查看工作簿无需安装依赖。重新生成时需要 Node.js、`@oai/artifact-tool` 和立创商城 BOM 模板，运行前将脚本中的 `template` 路径改为本机模板位置。仓库保留工作簿、输入数据和脚本，本机 `node_modules` 不再纳入版本控制。
+
+Core 与 Motor 的完整针脚查接口表，Expansion B3 排针查[第 7 页](../Hardware/CoralC5-Expansion/07_Headers_Debug.kicad_sch)，构建命令只在固件指南维护。
 带日期的历史检查记录保留当时的结果；当前状态以源文件及最新验证记录为准。

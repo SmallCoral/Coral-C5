@@ -1,0 +1,3 @@
+#VRML V2.0 utf8
+# 3.2 x 1.6 x 2.0 mm envelope, 2.54mm/unit
+Transform { translation 0 0 0.3937 children [ Shape { appearance Appearance { material Material { diffuseColor 0.23 0.24 0.26 } } geometry Box { size 1.25984 0.62992 0.7874 } } ] }

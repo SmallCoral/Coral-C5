@@ -19,6 +19,8 @@ ST 设备支持包、HAL 和系统调用代码保留了原文件头及随附许�
 
 本地库的大部分通用符号、封装与外形模型来自 KiCad 安装库。无线模块的封装和 STEP 来自 [Espressif KiCad 库](https://github.com/espressif/kicad-libraries)。项目把模型路径改成了相对路径，Core 与 Expansion 使用的封装、符号和模型分别保存在各自的本地库中，资料入口见 [厂家资料](Hardware/Shared/sources/README.md)。
 
+Expansion B2、B3 的 ESP32-S3-WROOM-1 和 1U 封装与 STEP 取自 [Espressif KiCad 库 d5b68fd](https://github.com/espressif/kicad-libraries/tree/d5b68fd9269c639b3a60681e00b91df33b4db4a3)，保留其 [CC BY-SA 4.0 及设计使用例外](Hardware/CoralC5-Expansion/Espressif-LICENSE.md)。两个 STEP 保持原文件。封装改用 `${KIPRJMOD}/Models` 相对路径，1 版的 41 号焊盘去掉两处完全重合的重复定义，保留九个不同位置的接地焊盘。两个本地符号按乐鑫手册表 3-1 分组绘制。
+
 B1 的 U4、J3、Y3 以及 SW1 至 SW5 的 `GENERIC_` 模型是通用外形替代，具体限制写在 [双板说明](Hardware/Shared/interface.md) 中。它们不能代替厂家的精确结构模型。分立 LED 使用 KiCad 原模型，按用户现有颜色调整了显示材质，几何尺寸未改。
 
 Streamline 公共符号、板框金手指封装、母座封装及 STEP 来自 [CurrentMakers 官方库](https://github.com/currentmakers/streamline_kicad_libraries/tree/27dc9a9413d3e3f1fc1cdf63371ded3b01293c0f)，保留了 [MIT 许可证](Hardware/Shared/Streamline/LICENSE)，版权归 CurrentMakers，2026。项目对资源作了名称和模型路径本地化，移除未设置的丝印变量，接口符号按 C5A3 实际引脚重新绘制。母座封装中的原始 UUID 与几何尺寸保持原样。
@@ -28,6 +30,14 @@ Streamline 公共符号、板框金手指封装、母座封装及 STEP 来自 [C
 `Hardware/Shared/sources` 保存了设计时使用的厂家资料，并保留 DS15137 的文本提取结果供检查脚本使用。手册、产品图纸和其中的内容归原权利人所有。关键版本、章节和原始链接列在 [资料依据](Hardware/Shared/sources/README.md) 中。
 
 新增 `Hardware/CoralC5-Motor` 的通用符号、封装和模型基于KiCad 10安装库，母座资源沿用上述Streamline来源。DRV8874封装按TI PWP0016原厂图调整，DC-005和SS12D07VG4封装按各自厂家图建立；这两件的VRML是明确标注的通用外形。厂家资料、用户指定的schematic-design skill快照及限制见 [Motor资料依据](Hardware/CoralC5-Motor/docs/sources/README.md)，原资料版权归原权利人。
+
+Motor M2.8P2 的原生设计、模型和配套检查工具来自 `c5-car` 的 `ba8ea08`。以上 DC-005 和 SS12D07VG4 记录属于早期设计。当前 XT60、保险丝、开关和其他补充模型的来源与精度限制见 [Motor 模型说明](Hardware/CoralC5-Motor/Models/README.md)及[模型清单](Hardware/CoralC5-Motor/docs/models-2026-11-09.json)。原有资源的版权和许可声明继续适用。
+
+Expansion B3 的 [X3 封装](Hardware/CoralC5-Expansion/DevBoard.pretty/Crystal__ECS-33B2_3225-4Pin_3.2x2.5mm.kicad_mod)基于 KiCad 3225 四脚晶体封装，按 [ECS-33B2 图 2](https://www.ecsxtal.com/store/pdf/ECS-33B2.pdf)调整焊盘、丝印与装配边界。沿用项目中的 3225 通用 STEP 模型，X5 的库和焊盘未改。
+
+Expansion B3 的 [CN4](Hardware/CoralC5-Expansion/README.md#cn4-调试口)符号按实物转接板定义。[封装](Hardware/CoralC5-Expansion/DevBoard.pretty/IDC__WR-BHD_62501021621_2x05_P2.00mm_Vertical.kicad_mod)与[简化模型](Hardware/CoralC5-Expansion/Models/GENERIC_IDC_2x05_P2.00mm_17.2x5.5mm.wrl)按 [Würth 62501021621 尺寸图](https://www.we-online.com/components/products/datasheet/62501021621.pdf)绘制。模型只表示外廓、缺口和针位，实际配合待确认。
+
+Expansion B3 的电路参考 [ST MB2310B](docs/mb2310b.md)。主控与 USB-C 等复用本仓库 Core 的项目库，新增通用封装和模型取自 KiCad 10 安装库。LAN8742A、LAN8651 的周边焊盘按 Microchip 推荐尺寸调整，模型使用项目相对路径。J3、SW1～SW5、L3、U21 为通用外形，其中 U21 的模型中心焊盘为 3.45 mm，电气封装按 3.50 mm。L3 只表示外包尺寸。原厂项目、商标及其许可归原权利人，参见 [ST 开放平台许可](https://www.st.com/resource/en/license_agreement/open_platform_license_agreement.pdf)。
 
 ## 珊瑚 Logo
 

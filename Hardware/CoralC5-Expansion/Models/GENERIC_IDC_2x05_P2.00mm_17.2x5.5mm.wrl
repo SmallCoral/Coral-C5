@@ -1,0 +1,18 @@
+#VRML V2.0 utf8
+# Simplified 2 mm shrouded header. One VRML unit represents 2.54 mm. Top view, notch at odd column.
+Transform { translation 0.3937008 -1.5748031 0.2165354 children [ Shape { appearance Appearance { material Material { diffuseColor 0.105 0.115 0.14 } } geometry Box { size 2.1653543 6.7716535 0.4330709 } } ] }
+Transform { translation 0.3937008 1.6929134 1.3188976 children [ Shape { appearance Appearance { material Material { diffuseColor 0.105 0.115 0.14 } } geometry Box { size 2.1653543 0.2362205 1.7716535 } } ] }
+Transform { translation 0.3937008 -4.8425197 1.3188976 children [ Shape { appearance Appearance { material Material { diffuseColor 0.105 0.115 0.14 } } geometry Box { size 2.1653543 0.2362205 1.7716535 } } ] }
+Transform { translation 1.3582677 -1.5748031 1.3188976 children [ Shape { appearance Appearance { material Material { diffuseColor 0.105 0.115 0.14 } } geometry Box { size 0.2362205 6.2992126 1.7716535 } } ] }
+Transform { translation -0.5708661 0.3937008 1.3188976 children [ Shape { appearance Appearance { material Material { diffuseColor 0.105 0.115 0.14 } } geometry Box { size 0.2362205 2.3622047 1.7716535 } } ] }
+Transform { translation -0.5708661 -3.5433071 1.3188976 children [ Shape { appearance Appearance { material Material { diffuseColor 0.105 0.115 0.14 } } geometry Box { size 0.2362205 2.3622047 1.7716535 } } ] }
+Transform { translation 0.0000000 0.0000000 0.5314961 children [ Shape { appearance Appearance { material Material { diffuseColor 0.88 0.69 0.29 } } geometry Box { size 0.1968504 0.1968504 3.0314961 } } ] }
+Transform { translation 0.7874016 0.0000000 0.5314961 children [ Shape { appearance Appearance { material Material { diffuseColor 0.88 0.69 0.29 } } geometry Box { size 0.1968504 0.1968504 3.0314961 } } ] }
+Transform { translation 0.0000000 -0.7874016 0.5314961 children [ Shape { appearance Appearance { material Material { diffuseColor 0.88 0.69 0.29 } } geometry Box { size 0.1968504 0.1968504 3.0314961 } } ] }
+Transform { translation 0.7874016 -0.7874016 0.5314961 children [ Shape { appearance Appearance { material Material { diffuseColor 0.88 0.69 0.29 } } geometry Box { size 0.1968504 0.1968504 3.0314961 } } ] }
+Transform { translation 0.0000000 -1.5748031 0.5314961 children [ Shape { appearance Appearance { material Material { diffuseColor 0.88 0.69 0.29 } } geometry Box { size 0.1968504 0.1968504 3.0314961 } } ] }
+Transform { translation 0.7874016 -1.5748031 0.5314961 children [ Shape { appearance Appearance { material Material { diffuseColor 0.88 0.69 0.29 } } geometry Box { size 0.1968504 0.1968504 3.0314961 } } ] }
+Transform { translation 0.0000000 -2.3622047 0.5314961 children [ Shape { appearance Appearance { material Material { diffuseColor 0.88 0.69 0.29 } } geometry Box { size 0.1968504 0.1968504 3.0314961 } } ] }
+Transform { translation 0.7874016 -2.3622047 0.5314961 children [ Shape { appearance Appearance { material Material { diffuseColor 0.88 0.69 0.29 } } geometry Box { size 0.1968504 0.1968504 3.0314961 } } ] }
+Transform { translation 0.0000000 -3.1496063 0.5314961 children [ Shape { appearance Appearance { material Material { diffuseColor 0.88 0.69 0.29 } } geometry Box { size 0.1968504 0.1968504 3.0314961 } } ] }
+Transform { translation 0.7874016 -3.1496063 0.5314961 children [ Shape { appearance Appearance { material Material { diffuseColor 0.88 0.69 0.29 } } geometry Box { size 0.1968504 0.1968504 3.0314961 } } ] }

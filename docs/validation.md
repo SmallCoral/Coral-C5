@@ -1,10 +1,219 @@
 # 验证与待办
 
+## 2026-12-13 合并与复核
+
+**当前版本的结果见下表和 [B3 独立主板](#expansion)。** 后文保留 Motor 合并时较早的 Expansion B1 记录。
+
+### 上传前复核
+
+2026-12-13，以 `18194b5c738f07a177965555dd8b7bfa8c1f93c7` 加待提交改动为输入。用 Git 2.45.1.windows.1 的 `git checkout-index --all --prefix=<临时目录>/` 导出暂存文件，在副本中按[检查步骤](../Hardware/Shared/design_tools/README.md)运行 KiCad CLI 10.0.8 网表导出、ERC 和带 `--schematic-parity --refill-zones` 的 DRC。三板网表和 ST 参考板网表均成功导出。检查未回写工程。
+
+| 工程 | 原理图页数 | ERC 错误 / 警告 | DRC 错误 / 警告 | 未连接 | 一致性报项 | ERC / DRC 退出码 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Core B1 | 4 | 0 / 0 | 0 / 0 | 0 | 0 | 0 / 0 |
+| Expansion B3 | 12 | 0 / 0 | 9 / 0 | 499 | 0 | 0 / 5 |
+| Motor M2.8P2 | 10 | 0 / 0 | 17 / 6 | 0 | 6 | 0 / 5 |
+
+在副本中按[固件指南](../Firmware/README.md#编译)运行配置和构建预设，CMake 4.3.1、Ninja 1.13.2、Arm GNU GCC 14.3.1 完成 17 步，生成 ELF、HEX 和 6176 字节的 BIN。没有烧录或上电验证。
+
+Motor 的检查脚本使用 KiCad 随附 Python 3.11.5。首次执行 `verify_schematic.py` 时导出目录没有 Git 提交信息，读取 HEAD 失败。为该进程指定原仓库的 `GIT_DIR` 和临时副本的 `GIT_WORK_TREE` 后重试，957 项中 953 项通过。功能引脚和模型检查分别通过 320、311 项。PCB 关联仍有 4 个 H1 缺少路径。失败明细见 [Motor 记录](#motor-m28p2)。
+
+### 合并时的输入与边界
+
+**Motor J1 有输入极性勘误，核清实物前请勿接电。** 设计文件仍沿用来源版本，见[电源输入勘误](../Hardware/CoralC5-Motor/docs/interfaces.md#电源输入勘误)。三块板的 ERC、DRC 和固件构建均在本次工作区的临时副本中执行，未改动设计规则、添加排除项或回写检查产物。
+
+| 输入 | 版本与范围 |
+| --- | --- |
+| 目标 | `stm32c5a3` 的 `18194b5c738f07a177965555dd8b7bfa8c1f93c7` 加当时未提交的工作区改动 |
+| 来源 | `c5-car` 的 `ba8ea087e7d255df0258e283c185be90cc315fb4`，子目录 `Hardware/stm32c5a3/Hardware/CoralC5-Motor`，来源目录的 Git 状态干净 |
+| 合并 | 来源 256 个受控文件中，236 个原本相同，15 个内容不同，5 个路径新增。同步后逐个计算 SHA-256，再按当前仓库改写 Markdown。未移入其他板卡、整车固件、编辑器状态和自动备份 |
+| 设计变动 | 相对合并前的本地 Motor，更新 `05_Right_Motor.kicad_sch`、`10_Lichee_Interface.kicad_sch` 和 PCB。保留来源的手工布局、走线和 UUID。两边 `Shared/interface.csv` 内容相同 |
+| PCB 指纹 | `331477e14b63084ced81a61b438d8dc929ef9729c21d6f1532b9593394dcfd09`，与来源的 [11 月 21 日快照](../Hardware/CoralC5-Motor/docs/handoff-2026-11-21/snapshot.json)相同 |
+
+上表为工作区原始字节的哈希。按仓库 `.gitattributes` 以 LF 检出后，PCB 的 SHA-256 为 `b8fd7e8ebcf3401d88b009621a7a9a9b7c8549c78f4776ac81444362a6b63bcb`。比对来源时应使用相同的换行方式。合并当时 249 个非 Markdown 文件与来源逐字节相同。上传前将[历史网表](../Hardware/CoralC5-Motor/docs/baseline-2026-11-07-m28/live-netlist.xml)的 `source` 字段从本机绝对路径改为原理图文件名，网络和引脚保持不变。
+
+### 原生检查（Motor 合并时）
+
+工具为 Git 2.45.1.windows.1、PowerShell 7.6.9、KiCad CLI 10.0.6 和随附 Python 3.11.5。按[检查步骤](../Hardware/Shared/design_tools/README.md)逐板导出 KiCad XML 网表、执行 ERC，并在内存重填铜后进行含原理图一致性检查的 DRC。三次网表导出均返回 0。
+
+| 工程 | 页数 | ERC 错误 / 警告 | DRC 错误 / 警告 | 未连接 | 一致性报项 | ERC / DRC 退出码 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Core B1 | 4 | 0 / 0 | 0 / 0 | 0 | 0 | 0 / 0 |
+| Expansion B1 | 7 | 5 / 7 | 1 / 0 | 314 | 10 | 5 / 5 |
+| Motor M2.8P2 | 10 | 0 / 0 | 17 / 6 | 0 | 6 | 0 / 5 |
+
+### Motor M2.8P2
+
+**优先复核输入极性、安装孔和器件间距。** PCB 的 146 个封装包括 140 个电气封装和 6 个孔。现有 753 段走线、878 个过孔，未连接项为零，仍不能据此放行制板。
+
+- 16 个错误为器件外框重叠，例如 R16 与 C16、R16 与 R18。另 1 个错误是 J14 的 51 号固定焊盘与定位孔的铜到孔间距。
+- 6 个 DRC 警告包括 2 个丝印距板边不足、4 个丝印压铜。
+- 6 个一致性警告均涉及 H1。5 个封装共用 H1 位号，产生 4 个重复警告，另有值和封装各 1 个不匹配。应先区分四个板级孔和两个 TFT 孔，再人工核对关联。
+
+| 脚本 | 当前结果 | 需要区分的内容 |
+| --- | --- | --- |
+| `verify_schematic.py` | 953 / 957 通过，退出 1 | Core 的 `02_Power_USB.kicad_sch`、Motor PCB 与规划基线哈希不同。旧检查预期 J1 缺模型，实际已绑定。另有 UUID 关联失败 |
+| `verify_functional_pinout.py` | 320 / 320 通过，退出 0 | 39 路功能分配与两板新网表、ST 引脚资料相符。新生成的 [CSV](../Hardware/CoralC5-Motor/docs/functional-pinout.csv) 与仓库表逐行相符 |
+| `verify_pcb_sync.py` | 退出 1 | 4 个 H1 缺少原理图路径，未匹配。按 UUID 预计新增 0，已匹配封装的焊盘网络差异为 0 |
+| `verify_3d_models.py` | 311 / 311 通过，退出 0 | 140 个电气封装均绑定模型。未验证实物尺寸、干涉和插合 |
+
+本次还用 Python 读取两板的原生 XML 和 PCB，按位号与焊盘号对照网络。Core 的 305 个、Motor 的 542 个唯一编号端点均相符。逐一检查 Core J13 和 Motor J14 的 98 个同号触点，再按[共享表](../Hardware/Shared/interface.csv)和[厂家表 13](../Hardware/Shared/sources/DS15137_STM32C5Axxx_Datasheet_Rev3.pdf)核对 84 个 GPIO。39 路已分配功能分别核对 MCU、触点和外设端点，复用与 ADC 由脚本对照厂家表 14、表 13。此项是静态连接核对，未测实物线束。
+
+[来源快照](../Hardware/CoralC5-Motor/docs/handoff-2026-11-21/snapshot.json)中 Core 的差异是 `03_MCU.kicad_sch`，本次使用本仓库 Core，失败项改为电源页。工具报告中的 11 月 8 日日期来自规划文件，不能作为本轮检查日期。
+
+合并前本地另有 11 月 8 日 F8 修复记录。它会触发一次性回归检查，要求旧 PCB 只能改变关联路径，并读取被 Git 忽略的 `.history`。首次在无编辑器历史的副本中执行时缺文件，补入历史后该旧基线检查仍失败。已将原记录原样[归入对应基线](../Hardware/CoralC5-Motor/docs/baseline-2026-11-08-f8-association-71d22540/f8_association_repair.json)。当前检查使用来源原脚本，保留上表的关联失败。
+
+目标仓库独有的旧工具 `tools/update_m28_metadata.py` 会根据上述记录阻止覆盖 M2.8 的历史 BOM。归档后同步补齐了它对新路径的判断。用 KiCad Python 3.11.5 在仅含脚本和一份记录的独立目录验证，分别把记录放在原路径和归档路径，运行 `python tools/update_m28_metadata.py` 及 `python -O tools/update_m28_metadata.py`。四次均按预期返回 1 并提示历史数据，未写文件。未对正式资料执行该工具。
+
+### Expansion
+
+#### 2026-12-13 B3 最小系统布局
+
+按两块板的原生网表和焊盘匹配器件。以 U1 为基准，将 Core 的相对位置旋转 90°，迁移 18 个外围器件。根据实际封装微调 C5、C7、C8 的间距，按焊盘网络调整 SW2、SW5、R49 的朝向。保留 B3 的 48 MHz 晶体及负载电容。后续保存稿另调整了 CN5～CN10、R130～R132、SW5、R49 的位置或方向，网络不变。
+
+上传前以 Python 3.12.16 对照布局稿和最终保存稿。按 LF 检出的 PCB SHA-256 为 `7bd311d3ccf68a9bfb0312808a667b53da187c40b076b8c2741fafca50d8435b`。板上有 206 个封装、829 个焊盘，无走线和过孔。DRC 仍报缺少板框 1 项、CN13 孔间距 4 项和 U20 铜间距 4 项。尚未验证机械配合、晶体起振和实板功能。
+
+#### 同日早期 B3 主控晶体 X3
+
+基线为 `18194b5c738f07a177965555dd8b7bfa8c1f93c7` 加最新手工布局，已包含此前调试座变更。PCB 原始字节 SHA-256 由 `fd87787df2bafbf09aa3478525cb3e077413668687e18d22763b4c4b958b4678` 变为 `4e20aa39361140f81dcfc0e002f455fb1e265bf6d2ef3f84e919cf46d9bf2e3c`。X3 采用[独立的 ECS-33B2 封装](../Hardware/CoralC5-Expansion/DevBoard.pretty/Crystal__ECS-33B2_3225-4Pin_3.2x2.5mm.kicad_mod)，C9 移到输出端附近。其余 204 个 PCB 器件保持原样。
+
+使用 KiCad CLI 10.0.8 和 Python 3.12.16 在修改前、修改后及写回副本执行[下方检查命令](#调试座与晶体检查命令)。原理图 ERC 和板图一致性均为 0 报项，206 个位号、233 个网络、802 个唯一端点，所有端点网络和引脚类型不变。核对第 8 页及 PCB 局部图，X3.1 经 PH0 对应 U1.12，X3.3 经 PH1 对应 U1.13，2、4 脚接地。DRC 仍返回 5，修改前后均为缺板框 1 项、CN13 孔间距 4 项、U20 铜间距 4 项、0 警告和 499 个未连接项。未新增 X3、C8、C9 违规。尚未布线，[起振与电容取值](../Hardware/Shared/sources/README.md#expansion-b3)未实测。
+
+#### 同日早期 B3 调试座与扩展排针同步
+
+基线为 `18194b5c738f07a177965555dd8b7bfa8c1f93c7` 加用户保存的原理图与 PCB。保存稿的第 9 页仍为旧 20 针版本。按[确认的十针线序](../Hardware/CoralC5-Expansion/README.md#cn4-调试口)合入调试改动，移除 CN11、CN12、J12、CN17，增加默认不装的 R133。CN22、JP4 及 LIN 线路保留。
+
+| 检查项 | 结果 |
+| --- | --- |
+| 布局 | 除替换的 CN4 外，204 个保留器件的位置、旋转、板面和关联路径均未改变。新 CN4 保留原方向和 X 坐标，为避开 C80 的位号丝印，1 脚沿负 Y 移动 1 mm，位于 (161.525, 127.025) mm。R133 使用原 J12 区域 |
+| 网络 | 206 个位号，233 个网络，802 个唯一端点。817 个带网络的实际焊盘逐一核对，含同号多焊盘。31 处既有名称的 `{slash}` 转义与 XML 的斜线按同义比较。U1 仅有 14 个随排针撤下而独立的引脚改为空接。CN4 的 3、4 脚同接 NRST，10 脚接地。2 脚默认经未装的 R133 与板上电源隔离 |
+| 原生检查 | 写回后独立回读，ERC 无报项，PCB 与原理图一致性问题为 0。DRC 退出码 5，与用户保存稿逐项比较无新增违规。9 个错误包括缺少板框、CN13 的 4 处孔间距、U20 的 4 处铜间距。323 个警告包括 197 处丝印与开窗冲突和 126 处丝印重叠。仍有 499 个未连接项 |
+| 范围 | 已检查总览和第 2、7、8、9 页的渲染、CN4 局部铜层、丝印与封装边界。没有执行布线、板框设计或实物测试。2.00 mm 间距和排线方向待实测。图签沿用早期原理图阶段的说明，板级状态以本条记录为准 |
+
+##### 调试座与晶体检查命令
+
+用 KiCad CLI 10.0.8、PowerShell 7.6.9 和 Python 3.12.16 分别在保存稿、修改稿和写回副本中验证。以下命令从各自的工程副本内运行，沿用工程规则和忽略项。
+
+```powershell
+$cli = 'C:/Program Files/KiCad/10.0/bin/kicad-cli.exe'
+$sch = 'CoralC5-Expansion.kicad_sch'
+$pcb = 'CoralC5-Expansion.kicad_pcb'
+& $cli version
+& $cli sch erc --format json --exit-code-violations -o ../erc.json $sch
+& $cli sch export netlist --format kicadxml -o ../board.xml $sch
+& $cli sch export pdf -o ../board.pdf $sch
+& $cli pcb drc --format json --schematic-parity --exit-code-violations -o ../drc.json $pcb
+& $cli pcb export svg -l F.Silkscreen,F.Cu,F.Courtyard --mode-single --exclude-drawing-sheet -o ../pcb-local.svg $pcb
+```
+
+PCB 原始字节 SHA-256 从 `247a45d3f1b607a1e7d8be187d3a6c4281cb86081fc4786129febe2ae3dd88b0` 变为 `3c9b86d62938e339eab95b9c92743a081a31975b2c9f16e3b8d543a18b2fc049`。12 份原理图按文件名排序、换行统一为 LF 后拼接的 SHA-256 为 `7fdf4927dcb1f122a653ca8e9ac6aa7c4ca0d0981d0a0dd5cd3a04aa552b614e`。
+
+#### 同日早期 B3 十针调试口原理图
+
+最新版本以 [CN4 针序表](../Hardware/CoralC5-Expansion/README.md#cn4-调试口)为准。基线为 `18194b5c738f07a177965555dd8b7bfa8c1f93c7` 加下方同日 B3 工作区。按文件名排序并将换行统一为 LF 后，12 份原理图拼接的 SHA-256 为 `c290f83f19dda19929cb2e1c0fd8d8758d33a4034425e472c75d9d9d82c91494`。
+
+在独立副本内用 PowerShell 7.6.9、KiCad CLI 10.0.8 和 Python 3.12.16 检查。分别导出改动前、改动后、U5 替换为 1U 以及写回后重新复制的原理图，输出目录相互独立。下列命令从工程副本内运行，SVG 导出目录须先创建。
+
+```powershell
+$cli = 'C:/Program Files/KiCad/10.0/bin/kicad-cli.exe'
+$sch = 'CoralC5-Expansion.kicad_sch'
+& $cli version
+& $cli sch erc --format json --exit-code-violations -o ../erc.json $sch
+& $cli sch export netlist --format kicadxml -o ../board.xml $sch
+& $cli sch export pdf -o ../Expansion-B3-JLink.pdf $sch
+$fp = 'IDC__WR-BHD_62501021621_2x05_P2.00mm_Vertical'
+New-Item -ItemType Directory -Force ../svg | Out-Null
+& $cli fp export svg --layers F.Silkscreen,F.Fab,F.Courtyard,F.Cu --fp $fp -o ../svg DevBoard.pretty
+```
+
+| 项目 | 静态检查结果 |
+| --- | --- |
+| ERC 和网表 | 默认 1 与备选 1U 均为 0 错误、0 警告，设置和忽略项未改。两个版本均为 208 个位号、262 个网络、866 个唯一端点，连接一致。相较前稿，除 CN4、J12、CN17、R133 外的 854 个端点全部保持原网络 |
+| 调试连接 | 对照照片、用户确认、U1 焊盘和 DS15137 Rev 3 表 13、14。CN4.3、CN4.4 同接 U1.14，PB4 未接调试口。CN4.2 只到 R133 的一端，R133 默认不装。CN4.1 接 JP5.2。PA2、PA3 和 PE2～PE6 的扩展引出保留 |
+| 图面 | 11 个子页、116 个层次引脚与子页一一对应。主控页 41 个层次端口均通过总览实线连接。24 个闭合虚线框，106 处自由文本采用默认字体 2.54 mm。核看第 1、2、9 页和十针区放大图。第 9 页 USB 区前后栅格比较有少数色阶差 1 的像素，复核原始图元和 846 个矢量绘制项均未改变。回读副本 12 页渲染与定稿一致 |
+| 封装和模型 | 各方案 208/208 个位号均有封装，39 种封装的编号焊盘与网表一致，206/208 个位号能解析模型，TP6、TP9 为纯焊盘。核对 CN4 的方焊盘、缺口、10 个孔位与简化模型针位。首次 SVG 导出因输出目录不存在失败，创建目录后重试成功 |
+
+**当时尚未同步 PCB，后续已完成，见[最新记录](#expansion)。** 当时已保存的板文件有旧 CN4、J12 和 CN17，编辑器另有未保存改动。保留现场，未改动板文件，未运行 DRC 或更新仓库历史导出。实物间距、键位、排线通断、反灌、复位及下载功能均未实测。同步前先保存手工编辑，并在重新加载原理图时避免用旧缓存覆盖新文件。
+
+#### 同日早期 B3 独立主板记录
+
+**2026-12-13，B3 独立主板。** 基线为 `18194b5c738f07a177965555dd8b7bfa8c1f93c7` 加本地 B2 原理图和既有手工修改。12 份原理图按文件名排序、换行归一为 LF 后依次拼接，SHA-256 为 `8638daf7279607a90336372374bda9cb9e53a137776136b02b48d62091b0c52c`。B1 的 PCB 与 B3 不配套，**禁止向旧板接入 12 V**。见[供电预算](../Hardware/CoralC5-Expansion/README.md#供电预算)和[官方板移植对照](mb2310b.md)。
+
+在仅含工程设置、库表、本地资源和原理图的独立副本中，以 KiCad CLI 10.0.8 分别核验默认的 S3-WROOM-1 和临时替换符号、封装后的 1U。命令从每个副本的工程目录执行。XML、ERC 报告和图面预览均在副本外保留，未刷新仓库内旧导出。
+
+```powershell
+$cli = 'C:/Program Files/KiCad/10.0/bin/kicad-cli.exe'
+$sch = 'CoralC5-Expansion.kicad_sch'
+& $cli version
+& $cli sch erc --format json --exit-code-violations -o ../erc.json $sch
+& $cli sch export netlist --format kicadxml -o ../board.xml $sch
+& $cli sch export pdf -o ../Expansion-B3.pdf $sch
+```
+
+| 核查 | 结果 |
+| --- | --- |
+| 原生 ERC | 两个版本均为 0 错误、0 警告。工程设置与原有忽略项未改。草稿首轮 108 处离网格和 2 个悬空线端已修复。增加 U20 后补正 USB 电源入口的供电标记与输出脚类型 |
+| 网表 | Python 3.12.16 逐项对比两个导出的 209 个位号、262 个网络和 882 个唯一引脚端点。两种 U5 方案连接相同，未发现非 NC 单端网络。J7.2 由 PA15 改至 PD15，J7 其余端点及无线页接线与 B2 一致 |
+| 层次与图面 | 11 个子页、130 个图页引脚和子页端口逐项对应。第 2 页的 48 个端口均通过真实导线直达功能页，包含可选 USER。12 页 PDF 逐页渲染，复核密集区域、23 个闭合虚线框和 99 个默认字体的 2.54 mm 自由文本。最终副本渲染与核查稿一致 |
+| 主控与接口 | 按 [DS15137 Rev 3 表 13、14](../Hardware/Shared/sources/DS15137_STM32C5Axxx_Datasheet_Rev3.pdf)、Core 同型号网表与本地封装复核 U1。100 个管脚均有对应编号焊盘。USB 看表 13 的附加功能。PB9/PB8、PC6/PC7、SPI2 收发线路分开，未沿用导入件的同名收发网络。JP5 后有五个 VDD 与 R5 参考支路 |
+| 本地资源 | 两种方案均为 209/209 个位号有封装，编号焊盘与引脚集合匹配。默认使用 41 种封装。207/209 有可解析模型，TP6、TP9 仅为测试焊盘。7 个默认不装位为 CN11、CN12、R57、R115、R130～R132。通用外形和模型限制见[资源说明](../THIRD_PARTY.md) |
+| 设计边界 | [12 V / 2 A 预算](../Hardware/CoralC5-Expansion/README.md#供电预算)按同时负载和两级效率估算。须实测并发发射、写卡、双网口、总线活动下的瞬态与热裕量，检查晶体起振、LSE 勘误、USB 保护、总线端接和 JP5 读数 |
+
+本轮未改 PCB、运行板级 DRC 或更新固件。未验证布板、机械配合、电磁兼容、网络吞吐量、功耗、温升及实机操作。旧的双板脚本和 J8/J9 表仅用于历史工程。
+
+#### 同日早期 B2 记录
+
+**2026-12-13，B2 原理图。** 基线为 `18194b5c738f07a177965555dd8b7bfa8c1f93c7` 加工作区改动，包含原有的手工编辑。无线页工作区原始字节的 SHA-256 为 `2b0b564786c250aa7d3bcee78d70f8c614ec57ea165f0f175212cd2c6155457b`。改图前用 KiCad CLI 10.0.8 复现了 B1 的 5 错误、7 警告。改图后保留原项目规则和排除设置，在独立副本执行下列 PowerShell 命令。`$cli` 为本机 KiCad 10 的 `bin/kicad-cli.exe`，工作目录为副本中的 `CoralC5-Expansion`。
+
+```powershell
+$sch = 'CoralC5-Expansion.kicad_sch'
+& $cli version
+& $cli sch erc --format json --exit-code-violations -o B2-erc.json $sch
+& $cli sch export netlist --format kicadxml -o B2.xml $sch
+& $cli sch export pdf -o B2.pdf $sch
+```
+
+| 项目 | 结果与范围 |
+| --- | --- |
+| ERC 与导出 | 三项退出码均为 0。默认 WROOM-1 的 ERC 为 0 错误、0 警告。在另一份副本改用 1U 符号、封装和型号后，ERC 也为 0 / 0，端点与网络名逐项一致 |
+| 电源与无线 | U6.2 与 U6.3 同接 +5V_SYS，依据 [DS41326 第 11 页](../Hardware/Shared/sources/AP63203_DS41326.pdf)。U5.2 接 +3V3_EXP，U5.3 接 ESP_EN，U5.27 接 ESP_BOOT，U5.15 经 R46 上拉。三个地脚及下载、控制、串口、扩展脚见[无线接线](../Hardware/CoralC5-Expansion/README.md#无线模组)，原厂依据见[共享资料](../Hardware/Shared/sources/README.md) |
+| 新旧连接 | Python 3.12.16 解析 KiCad XML。排除 U5、R45、R46、U6.2、J4.6、R31.2、R32、R33、R34.2、SW4.1 后，比对其余 390 个端点构成的 133 组连接，无意外变化 |
+| 跨板接口 | 对照两板新网表、已有接口焊盘与 [98 触点表](../Hardware/Shared/interface.csv)，核对 94 个有网名的触点及 4 个 NC。J8、J9 的 96 针与[排针表](../Hardware/CoralC5-Expansion/docs/header_pinout.csv)相符。依据 [DS15137 Rev 3 表 13、14](../Hardware/Shared/sources/DS15137_STM32C5Axxx_Datasheet_Rev3.pdf)复核 U1.55、56、84、85 及其到 J13、J14 的通路 |
+| 图页 | 逐页渲染 7 页并放大检查。主页 6 个图页符号与 58 个子页端口按名称逐项对应。8 个闭合虚线分区，33 条说明为默认字体 2.54 mm。PDF 导线与文字范围交叉筛查未发现压字 |
+| 项目库 | 77 个位号的符号引脚与本地封装编号集合一致。75 个装配件均有可解析模型，TP5、TP6 是裸测试焊盘。U4、J3、Y3、SW3、SW4 的 5 个模型为通用外形。两款 S3 封装分别导出 SVG，核对 1.27 mm 节距、1 脚方向、40 个周边焊盘及 41 号焊盘的九个位置。两套原厂 STEP 均已绑定 |
+
+**制板仍受阻。** 本轮没有更新 B1 PCB、重跑 DRC、改固件或覆盖历史 PDF、BOM、网表和 JSON。旧 `verify_split.py` 有 C3 专用引脚断言，未用它判断 B2。下一步需同步 S3 封装、R45、R46 和相关网络，检查天线空间、J14 孔距与布局布线，重做一致性检查。未验证物理插合、上电、射频、串口下载、以太网或存储卡工作状况。
+
+#### 同日较早的 B1 结果
+
+`verify_split.py` 共 2007 项通过、12 项失败，退出 1。10 处焊盘网络差异为 U6.2、J4.6、R31.2、R32.2、R33.2、R34.2、SW4.1、U5.5、U5.22、U5.23，另两项为 ERC 和一致性总检查。此处数字只对应 B1。
+
+### Core
+
+原生检查无报项。C7 仍标为 2.2 µF / 6.3 V，需按 DS15137 第 5.1.6 节复核 VCAP 的耐压和 ESR。DRC 不验证器件选型。
+
+### 固件与实测边界
+
+在临时副本的 `Firmware/STM32C5A3VGT6_cmake` 目录按[固件指南](../Firmware/README.md#编译)执行 `cmake --preset debug_GCC_STM32C5A3VGT6` 和 `cmake --build --preset debug_GCC_STM32C5A3VGT6`。CMake 4.3.1、Ninja 1.13.2、Arm GNU GCC 14.3.1，配置及构建均返回 0，完成 17 步，生成 ELF、HEX 和 6176 字节的 BIN。
+
+没有烧录、上电、测量温升、验证电机、通信或相机。本仓库的实板记录仅说明 11 月 5 日的 USER / LED 示例。来源项目的实车反馈仅作接线背景。
+
+## 2026-11-05 历史固件记录
+
+2026-11-05 新增 Core USER 按键切换 LED 固件，完成构建、消抖模拟检查、实板 USB DFU 烧录与回读校验。
+用户现场确认 USER 第一次按下点亮 D4，第二次按下熄灭 D4；其他外设未作实板验证。
+命令、工具版本与测试边界见 [当日固件验证](../Firmware/README.md#2026-11-05-userled-示例验证)。
+当日没有重跑硬件全检。
+
+## 2026-10-29 历史检查（含 Motor M1）
+
+以下各节描述旧提交。当前工作区请看[合并与复核](#2026-12-13-合并与复核)。
+
 检查日期为 2026-10-29，硬件与固件输入为提交 `7312a23`。
 检查在该提交的临时导出副本进行，未修改原仓库的源码、原理图、PCB、项目配置、PDF、BOM 或 JSON。
 本页是本次复核的文本记录，仓库旧 JSON 仍表示各自导出时的结果。
 
-## 原生硬件检查
+### 当时的原生硬件检查
 
 工具为 KiCad CLI 10.0.5，PCB 检查启用 `--schematic-parity --refill-zones`，没有使用 `--save-board`。
 未修改项目规则或增加排除项。
@@ -21,12 +230,12 @@
 | 结论 | 已有布线，仍需器件与实板验证 | 需修复原理图并同步 PCB，之后继续布局布线 | 需完善板框、布局和布线 |
 
 Core 旧记录使用 KiCad 10.0.6，本次 10.0.5 也得到 DRC 全零；这不证明两版本对所有规则的行为一致。
-Expansion 当前新网表与已提交 PCB 的网络差异可以直接复核，不能继续引用旧报告的“ERC／一致性全零”。
+当时 Expansion 新网表与已提交 PCB 的网络差异可以直接复核，不能继续引用旧报告的“ERC／一致性全零”。
 Motor 的原理图检查与 PCB 检查应分别理解。
 
-## 当前失败项
+### 旧版失败项
 
-### Expansion
+#### Expansion B1 历史问题
 
 - U6.2（AP63203 EN）未连接，并触发输入未驱动，共 2 个 ERC 错误；该页另有 1 个悬空导线端点警告。
 - R31.2、R32.2、R33.2 各有未连接错误，共 3 个。
@@ -39,19 +248,19 @@ Motor 的原理图检查与 PCB 检查应分别理解。
 本次只记录问题，没有修复电路或同步 PCB。
 原理图与 PCB 修正后还需重新评估去耦布局；历史距离来自 [2026-10-23 全检](../Hardware/Shared/full_review_2026-10-23.md)，不能当作最新位置测量。
 
-### Motor
+#### Motor M1 历史问题
 
 DRC 包含 1 个 `hole_clearance` 错误、1 个 `invalid_outline` 错误、4 个 `silk_over_copper` 警告。
 当前 78 个封装已进入 PCB，但没有走线或铜区。
 原理图与 PCB 网络一致不代表已具备制造条件。
 
-### Core
+#### Core B1 历史问题
 
 本次 ERC、DRC 和一致性均无违规，但 C7 仍标为 2.2 µF／6.3 V。
 本地 [DS15137 Rev3](../Hardware/Shared/sources/DS15137_STM32C5Axxx_Datasheet_Rev3.pdf) 第 5.1.6 节要求 VCAP 电容至少 10 V、3 MHz 时 ESR 小于 20 mΩ，需核对具体采购料号。
 DRC 无法判断该项电容选料是否满足厂家要求。
 
-## 接口、资源和参数
+### 接口、资源和参数
 
 | 核验内容 | 结果与边界 |
 | --- | --- |
@@ -64,7 +273,7 @@ DRC 无法判断该项电容选料是否满足厂家要求。
 | 电池续航表 | 以约 23～26 Wh 可用能量除以平均功耗，近似值与原假设相符；容量、效率、续航和电机系列电流均未经本项目实测 |
 | PDF 与图片 | 打开并渲染三套原理图共 16 页，检查现有 Core／Expansion 设计预览、PCB 复查图和 Logo。图片为设计资源，当前源文件优先；未重导出或认证全部 PDF 与新网表同步 |
 
-## 固件与命令
+### 当时的固件与命令
 
 [固件指南](../Firmware/README.md) 中的 preset、工作目录、工具链名称和 ELF 路径均与工程核对。
 在干净导出副本使用 CMake 4.4.4、Ninja 1.11.1、Arm GNU GCC 14.3.1，配置退出码 0，构建退出码 0，17 个步骤完成并生成 ELF。
@@ -75,7 +284,7 @@ STM32CubeProgrammer 2.22.0 的 CLI 帮助确认了文档中的参数语法。
 这次编译只证明当前初始化工程可以构建。
 原有 `.ioc2` 的时钟设置仍记录 8 MHz HSE 输入，硬件为 24 MHz；当前生成代码使用内部 HSI，重新生成或启用 HSE 前须先修正配置。
 
-## 复现方式
+### 旧版复现方式
 
 1. 从提交 `7312a23` 导出临时副本，或在新克隆中检出该提交。
 2. 按 [检查工具说明](../Hardware/Shared/design_tools/README.md) 对三板重跑 ERC、新网表、带一致性的 DRC，再运行共享和 Motor 检查脚本。
@@ -86,7 +295,7 @@ STM32CubeProgrammer 2.22.0 的 CLI 帮助确认了文档中的参数语法。
 共享脚本的 `passed_checks` 仅统计成功项；本次总检查数为 2007 + 12 = 2019。
 Motor 脚本将报告日期硬编码为 2026-10-27，本次重跑日期以本页为准，不能据脚本输出日期误判检查时间。
 
-## 仍需人工确认
+### 当时仍需人工确认
 
 - 先修复 Expansion 的 EN、ESP 启动脚、电阻端点及库符号，再同步 PCB 和导出文件。
 - 修正 Core C7 选料，完成 Expansion／Motor 板框、封装孔距、布局布线与制造审查。

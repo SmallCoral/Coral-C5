@@ -1,5 +1,51 @@
 # Markdown 文档审查记录
 
+## 2026-12-13 Expansion B3 主控晶体
+
+基于 `18194b5` 加本地手工布局，沿用[项目 docs 支持树](skills.md)，按 `verify-behavior` 核验[主板说明](../Hardware/CoralC5-Expansion/README.md#板载接口)、[选型与封装依据](../Hardware/Shared/sources/README.md#expansion-b3)和[检查结果](validation.md#expansion)。区分厂家规格、设计估算与实测，保留此前记录。无程序、固件、应用界面开发、视频或遥测改动。未提交 Git，未执行提交前独立审查。
+
+## 2026-12-13 Expansion B3 调试座与排针同步
+
+以 `18194b5` 加已保存的工作区为基线，对照[接线说明](../Hardware/CoralC5-Expansion/README.md#cn4-调试口)、[官方板差异](mb2310b.md)与[板级核查记录](validation.md#expansion)。标清 CN11、CN12 已移除，CN22 仍是 LIN 外部电源口。按 `verify-behavior` 回读工程并复核命令，文档沿用[本地 docs 支持树](skills.md)。无程序、固件、应用界面开发、视频或遥测改动。未提交 Git，未运行提交前独立审查。
+
+## 2026-12-13 Expansion B3 十针调试口
+
+在 `18194b5` 加已有工作区改动上，按 `schematic-design`、`verify-behavior` 和[项目记录的 docs 副本](skills.md)复核[针序表](../Hardware/CoralC5-Expansion/README.md#cn4-调试口)、[固件接线](../Firmware/README.md#swd-接线和烧录)、[官方板差异](mb2310b.md)和[验证记录](validation.md#expansion)。区分用户确认的双 NRST、照片估计的间距及模型参考尺寸，保留旧版本的接线和检查记录。全局未安装 `docs`。用 Python 3.12.16 检查 14 份 Markdown 中 294 处本地链接及锚点，并通过 Git 2.45.1.windows.1 的 `git diff --check` 检查本轮涉及的受控文件。未改固件、程序、应用界面、视频或遥测，相关流程不适用。未提交 Git，未执行提交前独立审查。
+
+## 2026-12-13 Expansion B3 独立主板
+
+在 `18194b5` 的工作区复核了[工程说明](../Hardware/CoralC5-Expansion/README.md)、[架构](architecture.md)、[参考板对照](mb2310b.md)、[厂家资料](../Hardware/Shared/sources/README.md#expansion-b3)与[验证记录](validation.md#expansion)。Core 与固件指南已区分旧核心板接线和独立主板，历史 5 V 输入、排针、板级检查和导出均限定适用版本。
+
+按 [schematic-design](https://github.com/SmallCoral/schematic-design-skill/blob/main/SKILL.md) 当日 main 的文件对象 `d3a524e7a0d674d03a9a8d0d8c21931c14746278` 核对层次实线、原厂资料、文字和资源，使用 `verify-behavior` 核验命令与网表。全局缺少 `docs`，使用[已记录的本地支持树副本](skills.md)。核对本轮涉及的 14 份 Markdown 及其相对链接、锚点、大小写和 Git 可见性。没有程序代码、固件、应用界面、视频或遥测改动，未执行相应流程。本轮未提交 Git，未做提交前独立审查。
+
+## 2026-12-13 Expansion B2 原理图
+
+在 `18194b5` 的工作区更新了[入口](../README.md)、[架构](architecture.md)、[无线与下载](../Hardware/CoralC5-Expansion/README.md)、[官方板对照](mb2310b.md)、共享资料和[验证记录](validation.md#expansion)。B1 失败记录、PCB、历史导出和原厂参考工程保持原状。
+
+使用 `schematic-design` 的功能分区、原厂资料、封装与实际渲染要求，文档沿用[已记录的 docs 副本](skills.md)，按 `verify-behavior` 用独立副本核对命令和连接。本轮检查 12 个 Markdown 文件中的 216 处相对链接和锚点，核对路径大小写与 Git 可见性。未提交 Git，未做提交前独立审查。无应用界面、视频、遥测、固件或检查脚本改动，对应流程不适用。
+
+## 2026-12-13 Motor M2.8P2 合并
+
+检查对象为 `18194b5` 的本地工作区和 `c5-car` 的 `ba8ea08`。硬件、固件、命令和失败项见[验证与待办](validation.md)。文档使用 [docs 更新规则](skills.md)，沿用现有 Markdown 层级。
+
+| 文档 | 本轮修正 |
+| --- | --- |
+| [项目首页](../README.md)、[索引](README.md)、[架构](architecture.md) | 改正 Motor 版本、页数、布线和电源分配，标出输入极性风险 |
+| [Motor](../Hardware/CoralC5-Motor/README.md)、[板端接口](../Hardware/CoralC5-Motor/docs/interfaces.md) | 将来源工程的跨仓库入口换成本地文件，区分电气左右组和来源实车线束，保留引脚表的单一维护位置 |
+| [采购](../Hardware/CoralC5-Motor/docs/bom/README.md)、[资料](../Hardware/CoralC5-Motor/docs/sources/README.md)、[电池估算](../Hardware/CoralC5-Motor/docs/battery_assessment.md)、[第三方声明](../THIRD_PARTY.md) | 区分设计值、候选件和旧版估算，保留资料与模型来源 |
+| [Core](../Hardware/CoralC5-Core/README.md)、[共享接口](../Hardware/Shared/interface.md)、[固件](../Firmware/README.md) | 修正 Motor 调试复位引出、过期端口链接和历史状态，区分固件构建与实测 |
+| [工具说明](../Hardware/Shared/design_tools/README.md)、[验证记录](validation.md) | 记录新网表、重填铜、原理图一致性、脚本输入和失败项 |
+
+本轮在 PowerShell 7.6.9 中用 Git 2.45.1、Python 3.11.5 检查本地引用。用 `git ls-files` 和来源清单准备临时 Git 副本，按 `.gitattributes` 检出。逐条解析项目 Markdown 中的本地链接、图片、路径大小写和锚点，也在工作区重复核对。临时副本不含交付范围外的个人缓存、旧设计备份和 `outputs` 中的依赖。未检查外站可用性，也未改写存档里的历史页面或厂商文档。
+
+27 份项目 Markdown 中的 277 个本地链接和图片引用均能解析，其中 26 个带锚点。工作区与临时副本结果相同。合并差异通过 `git diff --check`。
+
+`review-loop` 在隔离的本地对比副本中执行。独立 `branch-reviewer` 对比合并前工作区，发现一项中等风险。F8 记录归档后，目标仓库独有的旧工具可能在 Python 优化模式下覆盖 BOM。已补齐新旧路径保护，独立复核和隔离测试均确认在写入前退出。硬件检查失败项继续保留，见上方验证记录。
+
+此次没有 UI、视频、遥测、PR 发布或整车程序开发，相关流程不适用。
+
+## 2026-10-29 历史审查
+
 日期为 2026-10-29，输入工程提交为 `7312a23`。
 本次先检查仓库、源码、原理图、PCB、图片、已有文档与许可，向用户汇报发现及计划后再修改。
 硬件和固件结果见 [验证与待办](validation.md)，本页只记录文档审查范围与交付。
