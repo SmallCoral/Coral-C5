@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-07",
+  "revision": "M2.8",
+  "source": "fresh native netlist; H1/H2 excluded",
+  "native_netlist_sha256": "13dba5282aabd167fb976dbc2fb3a4876d57c435213e54ca5aa1d346e31e9642",
+  "physical_bom_references": 178,
+  "csv_rows": 178,
+  "errors": [],
+  "csv_sha256": "2fbcaa4330af4c27089b7be81331572f215c7a38c2220d7d404c68ec7f3581c8",
+  "pass": true
+}

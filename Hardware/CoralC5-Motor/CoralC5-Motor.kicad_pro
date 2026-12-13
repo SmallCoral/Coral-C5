@@ -63,7 +63,7 @@
           "min_clearance": 0.5,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 1,
+          "pad_connection": 2,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
@@ -240,7 +240,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "M1"
+      "sch_revision": "M2.8P2"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -469,6 +469,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -524,7 +525,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "../../../../../../../../Downloads/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
@@ -684,6 +685,26 @@
     [
       "ddf41ba8-06a1-59de-bdac-eecd21fc55cb",
       "右电机与编码器"
+    ],
+    [
+      "433415cc-03a8-5189-8d36-253244603d4b",
+      "中景园屏幕与四个操作按钮"
+    ],
+    [
+      "d6318ee1-12d4-5089-84c2-bb1addcd6fe6",
+      "灰度与 MaixCAM2 识别"
+    ],
+    [
+      "259119ae-63bb-582f-a484-b0d1b9da613b",
+      "共享五伏的 USB-C 与三伏三"
+    ],
+    [
+      "6805c229-363d-5720-8872-3a09dea05270",
+      "四脚蓝牙与外接步进驱动接口"
+    ],
+    [
+      "185fc758-680e-5cca-9205-ee46946e4fad",
+      "荔枝派 4A：Type-C 与 UART1"
     ]
   ],
   "text_variables": {
