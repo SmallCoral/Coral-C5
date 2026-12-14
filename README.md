@@ -10,10 +10,10 @@ Coral-C5 有两种基于 STM32C5A3VGT6 的方案。Expansion B3 是集成主控�
 
 用 KiCad 10 打开下表中的工程，保留所在目录的库表、符号、封装、模型和设计规则。三套工程合计 26 页原理图。PDF 和渲染图是导出快照，编辑及核对连接时以 KiCad 源文件为准。
 
-| 工程 | 主要内容 | 2026-12-13 工作区复核 |
+| 工程 | 主要内容 | 工作区复核 |
 | --- | --- | --- |
 | [Core B1](Hardware/CoralC5-Core/CoralC5-Core.kicad_pro) · [说明](Hardware/CoralC5-Core/README.md) | 最小系统、USB-C、按键和 LED，4 页 | ERC、DRC 无报项，VCAP 电容选料待复核 |
-| [Expansion B3](Hardware/CoralC5-Expansion/CoralC5-Expansion.kicad_pro) · [说明](Hardware/CoralC5-Expansion/README.md) | 独立主控、双网口、ESP32-S3、microSD、USB、CAN FD、LIN、测流，12 页 | ERC 无报项。已同步[十针调试座](Hardware/CoralC5-Expansion/README.md#cn4-调试口)和主控最小系统布局，尚无板框和布线，DRC 有 9 个错误。旧 B1 禁接 12 V |
+| [Expansion B3](Hardware/CoralC5-Expansion/CoralC5-Expansion.kicad_pro) · [说明](Hardware/CoralC5-Expansion/README.md) | 独立主控、双网口、ESP32-S3、microSD、USB、CAN FD、LIN、测流，12 页 | ERC 无报项。已同步[四针 SWD 调试座](Hardware/CoralC5-Expansion/README.md#cn4-调试口)。电源局部已布线，板框待定，DRC 有 10 个错误、16 个警告。旧 B1 禁接 12 V |
 | [Motor M2.8P2](Hardware/CoralC5-Motor/CoralC5-Motor.kicad_pro) · [说明](Hardware/CoralC5-Motor/README.md) | 双轮驱动、编码器、灰度、显示、蓝牙、步进和视觉模块接口，10 页 | 已布线，ERC 无报项，DRC 有 17 个错误、6 个警告，另有 6 个一致性警告 |
 
 [本仓库固件](Firmware/README.md) 演示 USER 按键切换 D4。已有 Core 的 USB DFU 下载和按键实测记录。本次重新构建成功，未烧录。网络、存储和整车控制应用尚未移入本仓库。

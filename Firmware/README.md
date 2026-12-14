@@ -98,7 +98,7 @@ STM32_Programmer_CLI -c port=USB1 -g 0x08000000
 ## SWD 接线和烧录
 
 先完成[硬件待办](../docs/validation.md)中与所用底板相关的修正。Motor 须另查 [J1 极性勘误](../Hardware/CoralC5-Motor/docs/interfaces.md#电源输入勘误)。
-Expansion B3 仅保留 [CN4 十针 J-Link 调试座](../Hardware/CoralC5-Expansion/README.md#cn4-调试口)。按该表接线，旧版 CN4 的复位针号已经改变。接线说明不代表本固件已适配 B3。
+Expansion B3 仅保留 [CN4 四针 SWD 调试座](../Hardware/CoralC5-Expansion/README.md#cn4-调试口)。按该表接线，CN4 不带 NRST。接线说明不代表本固件已适配 B3。
 
 以下四针表适用于 Motor J8 和历史 Expansion B1/B2 的 J12，均为 XH 2.50 mm。按焊盘编号接线。
 

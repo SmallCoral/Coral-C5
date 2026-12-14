@@ -35,7 +35,9 @@ Motor M2.8P2 的原生设计、模型和配套检查工具来自 `c5-car` 的 `b
 
 Expansion B3 的 [X3 封装](Hardware/CoralC5-Expansion/DevBoard.pretty/Crystal__ECS-33B2_3225-4Pin_3.2x2.5mm.kicad_mod)基于 KiCad 3225 四脚晶体封装，按 [ECS-33B2 图 2](https://www.ecsxtal.com/store/pdf/ECS-33B2.pdf)调整焊盘、丝印与装配边界。沿用项目中的 3225 通用 STEP 模型，X5 的库和焊盘未改。
 
-Expansion B3 的 [CN4](Hardware/CoralC5-Expansion/README.md#cn4-调试口)符号按实物转接板定义。[封装](Hardware/CoralC5-Expansion/DevBoard.pretty/IDC__WR-BHD_62501021621_2x05_P2.00mm_Vertical.kicad_mod)与[简化模型](Hardware/CoralC5-Expansion/Models/GENERIC_IDC_2x05_P2.00mm_17.2x5.5mm.wrl)按 [Würth 62501021621 尺寸图](https://www.we-online.com/components/products/datasheet/62501021621.pdf)绘制。模型只表示外廓、缺口和针位，实际配合待确认。
+Expansion B3-M 的 [CN4](Hardware/CoralC5-Expansion/README.md#cn4-调试口)按转接板四针丝印定义，复用本地 KiCad 库的 [JST XH 封装](Hardware/CoralC5-Expansion/DevBoard.pretty/Connector_JST__JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical.kicad_mod)与 [STEP 模型](Hardware/CoralC5-Expansion/Models/JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical.step)，尺寸见 [JST XH 图纸](https://www.jst-mfg.com/product/pdf/eng/eXH.pdf)。
+
+旧版 Expansion B3 的 [CN4](Hardware/CoralC5-Expansion/README.md#cn4-调试口)符号按实物转接板定义。[封装](Hardware/CoralC5-Expansion/DevBoard.pretty/IDC__WR-BHD_62501021621_2x05_P2.00mm_Vertical.kicad_mod)与[简化模型](Hardware/CoralC5-Expansion/Models/GENERIC_IDC_2x05_P2.00mm_17.2x5.5mm.wrl)按 [Würth 62501021621 尺寸图](https://www.we-online.com/components/products/datasheet/62501021621.pdf)绘制。模型只表示外廓、缺口和针位，实际配合待确认。
 
 Expansion B3 的电路参考 [ST MB2310B](docs/mb2310b.md)。主控与 USB-C 等复用本仓库 Core 的项目库，新增通用封装和模型取自 KiCad 10 安装库。LAN8742A、LAN8651 的周边焊盘按 Microchip 推荐尺寸调整，模型使用项目相对路径。J3、SW1～SW5、L3、U21 为通用外形，其中 U21 的模型中心焊盘为 3.45 mm，电气封装按 3.50 mm。L3 只表示外包尺寸。原厂项目、商标及其许可归原权利人，参见 [ST 开放平台许可](https://www.st.com/resource/en/license_agreement/open_platform_license_agreement.pdf)。
 

@@ -29,6 +29,6 @@ flowchart LR
 
 ## 机械与资源
 
-Core 沿用 Streamline 的板形和触点几何，电气针序已自定义。板厚、触点方向与插槽尺寸见[机械约定](../Hardware/Shared/interface.md#机械约定)。Core 和 Motor 为双层，名义板厚 1.6 mm。Expansion B3 的 [CN4 调试口](../Hardware/CoralC5-Expansion/README.md#cn4-调试口)已改为十针。原理图与 PCB 已同步移除 CN11、CN12，保留 CN22 供 LIN 外部供电。板框和布线尚未完成。
+Core 沿用 Streamline 的板形和触点几何，电气针序已自定义。板厚、触点方向与插槽尺寸见[机械约定](../Hardware/Shared/interface.md#机械约定)。Core 和 Motor 为双层，名义板厚 1.6 mm。Expansion B3 的 [CN4 调试口](../Hardware/CoralC5-Expansion/README.md#cn4-调试口)采用 XH 2.50 mm 四针 SWD 座。原理图与 PCB 已同步移除 CN11、CN12，保留 CN22 供 LIN 外部供电。板框和布线尚未完成。
 
 三套工程随附本地符号、封装和模型。部分模型只表示通用外形，不能据此判断实物间隙。Motor 的安装孔位号和封装关联仍需复核，见[当前失败项](validation.md#motor-m28p2)。

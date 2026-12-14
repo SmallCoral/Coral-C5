@@ -70,7 +70,7 @@ Core 的当前摆放进一步参照 H562 实物照片，MCU 保持用户调整�
 
 ## 调试、操作和供电
 
-四线 SWD 在历史 Expansion B1/B2 上为 J12，在 Motor 上为 J8，针序见[固件指南](../../Firmware/README.md#swd-接线和烧录)。旧 Expansion 的 TP5 为 NRST，TP6 为 VREF_MCU。独立主板 B3 改用 [CN4 十针座](../CoralC5-Expansion/README.md#cn4-调试口)。当前 Core 已移除 TP1 至 TP4，单独调试需从金手指或对应网络接线。
+四线 SWD 在历史 Expansion B1/B2 上为 J12，在 Motor 上为 J8，针序见[固件指南](../../Firmware/README.md#swd-接线和烧录)。旧 Expansion 的 TP5 为 NRST，TP6 为 VREF_MCU。独立主板 B3 改用 [CN4 四针 SWD 座](../CoralC5-Expansion/README.md#cn4-调试口)。当前 Core 已移除 TP1 至 TP4，单独调试需从金手指或对应网络接线。
 
 五个按钮统一为两脚常开贴片按键，参考 [SD-1107 厂家图纸](sources/SD-1107_drawing.pdf)。这是市场常标的 3×6×2.5 款，图纸实际本体为 6.10×3.60mm，总高 2.50mm，推荐焊盘为 1.50×1.00mm、中心距 7.90mm。用户现有按键尚未实物测量，焊接前要核对脚距及常开形式；只有标称外形一致还不足以证明互换。对应模型明确采用通用外形，不作为精确厂商模型。
 

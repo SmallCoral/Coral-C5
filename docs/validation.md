@@ -1,8 +1,70 @@
 # 验证与待办
 
+## 2026-12-14 Expansion B3-M 四针 SWD
+
+源提交 `3edd21299fc7f0002f64267bffde78427fa2dc79` 加本机手动工作区。主板在前次布局同步后已有手调和电源布线。按[转接板四针线序](../Hardware/CoralC5-Expansion/README.md#cn4-调试口)更换两份工程的 CN4，原 R133 支路随旧接口撤下。KiCad CLI 10.0.8、Python 3.12.16、Node.js 24.22.3。检查命令同下节，另用 `kicad-cli sch export svg` 和 `kicad-cli pcb export svg` 检视总览、第 7、9 页和 CN4 区域。
+
+| PCB | 本机文件 SHA-256 前 12 位，改前 → 改后 | 线段 / 过孔 | DRC 错误 / 警告 | 报告列出的未连接项 |
+| --- | --- | --- | --- | --- |
+| [主板](../Hardware/CoralC5-Expansion/) | `a49b495e5ddf` → `43aaffc7ec03` | 72 / 0 | 10 / 16 | 499，报告上限 |
+| [模块副本](../Hardware/CoralC5-Expansion-Modules/) | `ac92ff46ac6f` → `755ef41d9f3e` | 1009 / 91 | 9 / 0 | 322 |
+
+- 两份工程回读 ERC、原理图与 PCB 一致性均为 0 项。XML 网表相同，814 个唯一端点和 829 个带网焊盘逐一核对，包含同号焊盘。CN4 首末孔中心距 7.50 mm，1 脚接 JP5.2，数据及时钟分别与 U1.72、U1.76 同网，4 脚接地。板载 SW2 与 U1.14 仍同网。
+- 每板保留 210 个其他封装的全部属性及其 810 个端点，主板 72 段线和 2 处铜区不变。副本仅移除原 CN4 两复位脚间一段线。按手调后主板刷新[108 针坐标](../Hardware/CoralC5-Expansion/docs/header_pinout.csv)和调试复用说明。参考图均按副本出图。
+- 两板 DRC 均返回 5，前后违规类型与对象一致。共有 U20 铜间距 4 项、CN13 孔间距 4 项及缺少板框 1 项。主板另有 C18 与 C20 封装边界重叠和 16 项丝印重叠警告。未加排除项，未实测插合、通断或下载，禁止投板。
+
+## 2026-12-14 Expansion B3-M 两档开关与布局同步
+
+源提交 `3edd21299fc7f0002f64267bffde78427fa2dc79`。基线取自本机手动工作区。[主板](../Hardware/CoralC5-Expansion/)和[独立副本](../Hardware/CoralC5-Expansion-Modules/)都使用 [MSK-1132-2H](../Hardware/CoralC5-Expansion/README.md#两档电源选择)。[12 张参考图](../Hardware/CoralC5-Expansion/docs/layout-msk/)的虚线只在图中存在。
+
+| PCB | 修改前 SHA-256 前 12 位 | 修改后 SHA-256 前 12 位 | 线段 / 过孔 | 未连接报告项 |
+| --- | --- | --- | --- | --- |
+| 主板 | `4fa91fcd39fd` | `56c7a1159416` | 0 / 0 | 499，按报告列出，未作精确总数 |
+| 副本 | `4984108b11c1` | `ac92ff46ac6f` | 1010 / 91 | 328 |
+
+- KiCad CLI 10.0.8，Python 3.12.16，Node.js 24.22.3。两份原理图各 12 页，ERC 0 项。两份 XML 网表的 822 个引脚网络相同，原理图与对应 PCB 一致性问题 0 项。逐一核对 212 个封装与 849 个焊盘对象的位置、朝向、形状尺寸及网络。已更新[排针表](../Hardware/CoralC5-Expansion/docs/header_pinout.csv)的 108 个坐标。未改检查规则。
+- DRC 均退出 5，与各自改前相同。U20 焊盘间距 4 项，CN13 孔间距 4 项，缺少板框 1 项。布局以副本为准，模块尚未互连。主板没有走线、过孔或铺铜。副本保留原信号布线，撤下旧开关相关 17 段铜线，不添加新铜线。SW6、J2、TP6 和 TP9 未绑定 3D 模型。未做实物校验、打样、带载测试或固件测试。
+
+按工程目录分别运行，报告写到临时目录。
+
+```powershell
+$cli = "C:/Program Files/KiCad/10.0/bin/kicad-cli.exe"
+$board = Split-Path (Get-Location).Path -Leaf
+& $cli version
+& $cli sch erc --format json --exit-code-violations -o "$env:TEMP/$board-erc.json" "$board.kicad_sch"
+& $cli sch export netlist --format kicadxml -o "$env:TEMP/$board.xml" "$board.kicad_sch"
+& $cli pcb drc --schematic-parity --refill-zones --format json --exit-code-violations -o "$env:TEMP/$board-drc.json" "$board.kicad_pcb"
+```
+
+## 2026-12-14 Expansion B3 排针与布局
+
+本节为同步 MSK-1132-2H 前的对照记录。现行坐标和电源改动见上节。
+
+源提交为 `3edd21299fc7f0002f64267bffde78427fa2dc79`。对照版本取自用户在 KiCad 中最新保存的工作区，包含已校正的 UNO 母座和手动平移的主控区。[当前 PCB](../Hardware/CoralC5-Expansion/CoralC5-Expansion.kicad_pcb) 的 LF 规范化 SHA-256 为 `109b58d84d86f08af9d4785f7d20547cc00fb05e6d751d0d1ceba9cbc4db2057`，[第 7 页](../Hardware/CoralC5-Expansion/07_Headers_Debug.kicad_sch) 为 `bda58bcb32d6154d2bc3fb215e8bcad6f510ea27c9196879f8cb2372ab754202`。
+
+- **孔位。** Python 3.12.16 解析 [Arduino 原始 CAD](https://docs.arduino.cc/static/6bb7a3ca51ebee82a252f60c0b418787/A000066-cad-files.zip) 中的 `UNO-TH_Rev3e.brd`，以 A5 为相对原点，对应 UNO 的 32 孔。再按 CN8.6 对齐 [MB2310B 导入板](../Hardware/Source/MB2310B/kicad/MB2310.kicad_pcb)，六座 108 孔的最大相对偏差为 0.00004 mm。仅 CN7、CN10 平移，1 脚分别在 (173.125, 101.600) 和 (234.085, 101.600) mm。实物净高、干涉和插合待验证。
+- **方向。** 将六座视作刚体，比较 0°、90°、180° 和 270°。用装配边界包围盒在中心 X 198～213、Y 110～130 mm 内按 0.05 mm 搜索，两个横放方向均未找到无重叠位置。原方向的可选针序交叉较少，保留 U1 的 45° 及其余模块手动布局。这是局部搜索，未证明全局最优。
+- **电气。** 从原理图重新导出 XML，与 PCB 焊盘及 [DS15137 Rev 3 表 13、14](../Hardware/Shared/sources/DS15137_STM32C5Axxx_Datasheet_Rev3.pdf) 交叉核对。53 个排针接点换网，其中 CN5、CN7、CN8、CN9、CN10 分别为 3、15、5、8、22 个。U1 和所有非排针器件的网络均未变。保留 206 个封装、829 个焊盘，六座均有本地模型。逐针核对[现行表](../Hardware/CoralC5-Expansion/docs/header_pinout.csv)，CN7、CN10 不再遵循 ST 信号顺序。无走线、过孔或铜区。
+- **规则。** 修改前、候选版和写回回读的 ERC 均为 0 项。DRC 均返回 5，缺少板框 1 项，CN13 孔间距 4 项，U20 铜间距 4 项。违规对象与类型未变，0 警告，报告列出 499 项未连接，0 项原理图一致性问题。未调整规则或排除项。已检查第 7 页渲染及[五张布局图](../Hardware/CoralC5-Expansion/README.md#pcb-布局进度)。
+
+在独立副本的工程目录使用 KiCad CLI 10.0.8。下列路径为同一轮验证中各副本的示例输出名。
+
+```powershell
+$cli = 'C:/Program Files/KiCad/10.0/bin/kicad-cli.exe'
+& $cli sch export netlist --format kicadxml -o ../main.xml CoralC5-Expansion.kicad_sch
+& $cli sch erc --format json --exit-code-violations -o ../erc.json CoralC5-Expansion.kicad_sch
+& $cli pcb drc --format json --exit-code-violations --schematic-parity --refill-zones -o ../board-check.json CoralC5-Expansion.kicad_pcb
+& $cli sch export svg -o ../schematic-svg CoralC5-Expansion.kicad_sch
+& $cli pcb export svg --mode-single --exclude-drawing-sheet -l F.Cu,F.Silkscreen,F.Courtyard -o ../top.svg CoralC5-Expansion.kicad_pcb
+```
+
+**区分两种交叉估算。** 图 05 取每个 GPIO 从 U1 到最近同网排针孔的直线，只统计线段内部相交。49 条主控引线从 215 对降至 92 对，其中 UNO 的 22 条从 81 对降至 37 对。在只校正孔距而沿用旧针序的中间版，49 条引线仍有 217 对交叉。图中省略复位、电源和板载外设支路，KiCad 显示的完整飞线会不同。
+
+图 03 仅比较 UNO 的 22 个 GPIO 和复位。按 U1 脚号递增与插座左列向下、右列向上的先后关系计算逆序数。固定复位、A0～A5 在顶层，将 D0～1、D2～3、D4 至 D10 各单脚、D11～13 和 SDA/SCL 分为 11 组，枚举 2048 个分层方案。53 对单层逆序可拆为顶层 4 对、底层 7 对。这是出线顺序建议，尚未考虑走线障碍、过孔或参考面，也未做固件与上电测试。
+
 ## 2026-12-13 合并与复核
 
-**当前版本的结果见下表和 [B3 独立主板](#expansion)。** 后文保留 Motor 合并时较早的 Expansion B1 记录。
+**Expansion 最新布局见[排针与布局](#2026-12-14-expansion-b3-排针与布局)。** 下表保留三板上传前检查，后文保留 Motor 合并时较早的 Expansion B1 记录。
 
 ### 上传前复核
 
@@ -67,6 +129,8 @@ Motor 的检查脚本使用 KiCad 随附 Python 3.11.5。首次执行 `verify_sc
 
 ### Expansion
 
+最新板图核对见 [2026-12-14 四针 SWD](#2026-12-14-expansion-b3-m-四针-swd)。
+
 #### 2026-12-13 B3 最小系统布局
 
 按两块板的原生网表和焊盘匹配器件。以 U1 为基准，将 Core 的相对位置旋转 90°，迁移 18 个外围器件。根据实际封装微调 C5、C7、C8 的间距，按焊盘网络调整 SW2、SW5、R49 的朝向。保留 B3 的 48 MHz 晶体及负载电容。后续保存稿另调整了 CN5～CN10、R130～R132、SW5、R49 的位置或方向，网络不变。
@@ -81,7 +145,7 @@ Motor 的检查脚本使用 KiCad 随附 Python 3.11.5。首次执行 `verify_sc
 
 #### 同日早期 B3 调试座与扩展排针同步
 
-基线为 `18194b5c738f07a177965555dd8b7bfa8c1f93c7` 加用户保存的原理图与 PCB。保存稿的第 9 页仍为旧 20 针版本。按[确认的十针线序](../Hardware/CoralC5-Expansion/README.md#cn4-调试口)合入调试改动，移除 CN11、CN12、J12、CN17，增加默认不装的 R133。CN22、JP4 及 LIN 线路保留。
+基线为 `18194b5c738f07a177965555dd8b7bfa8c1f93c7` 加用户保存的原理图与 PCB。保存稿的第 9 页仍为旧 20 针版本。按当时确认的十针线序合入调试改动，移除 CN11、CN12、J12、CN17，增加默认不装的 R133。CN22、JP4 及 LIN 线路保留。
 
 | 检查项 | 结果 |
 | --- | --- |
@@ -178,7 +242,7 @@ $sch = 'CoralC5-Expansion.kicad_sch'
 | ERC 与导出 | 三项退出码均为 0。默认 WROOM-1 的 ERC 为 0 错误、0 警告。在另一份副本改用 1U 符号、封装和型号后，ERC 也为 0 / 0，端点与网络名逐项一致 |
 | 电源与无线 | U6.2 与 U6.3 同接 +5V_SYS，依据 [DS41326 第 11 页](../Hardware/Shared/sources/AP63203_DS41326.pdf)。U5.2 接 +3V3_EXP，U5.3 接 ESP_EN，U5.27 接 ESP_BOOT，U5.15 经 R46 上拉。三个地脚及下载、控制、串口、扩展脚见[无线接线](../Hardware/CoralC5-Expansion/README.md#无线模组)，原厂依据见[共享资料](../Hardware/Shared/sources/README.md) |
 | 新旧连接 | Python 3.12.16 解析 KiCad XML。排除 U5、R45、R46、U6.2、J4.6、R31.2、R32、R33、R34.2、SW4.1 后，比对其余 390 个端点构成的 133 组连接，无意外变化 |
-| 跨板接口 | 对照两板新网表、已有接口焊盘与 [98 触点表](../Hardware/Shared/interface.csv)，核对 94 个有网名的触点及 4 个 NC。J8、J9 的 96 针与[排针表](../Hardware/CoralC5-Expansion/docs/header_pinout.csv)相符。依据 [DS15137 Rev 3 表 13、14](../Hardware/Shared/sources/DS15137_STM32C5Axxx_Datasheet_Rev3.pdf)复核 U1.55、56、84、85 及其到 J13、J14 的通路 |
+| 跨板接口 | 对照两板新网表、已有接口焊盘与 [98 触点表](../Hardware/Shared/interface.csv)，核对 94 个有网名的触点及 4 个 NC。J8、J9 的 96 针与[历史排针表](../Hardware/CoralC5-Expansion/docs/header_pinout_b1_b2.csv)相符。依据 [DS15137 Rev 3 表 13、14](../Hardware/Shared/sources/DS15137_STM32C5Axxx_Datasheet_Rev3.pdf)复核 U1.55、56、84、85 及其到 J13、J14 的通路 |
 | 图页 | 逐页渲染 7 页并放大检查。主页 6 个图页符号与 58 个子页端口按名称逐项对应。8 个闭合虚线分区，33 条说明为默认字体 2.54 mm。PDF 导线与文字范围交叉筛查未发现压字 |
 | 项目库 | 77 个位号的符号引脚与本地封装编号集合一致。75 个装配件均有可解析模型，TP5、TP6 是裸测试焊盘。U4、J3、Y3、SW3、SW4 的 5 个模型为通用外形。两款 S3 封装分别导出 SVG，核对 1.27 mm 节距、1 脚方向、40 个周边焊盘及 41 号焊盘的九个位置。两套原厂 STEP 均已绑定 |
 

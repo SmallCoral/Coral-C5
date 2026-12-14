@@ -1,18 +1,41 @@
-# CoralC5-Expansion B3
+# CoralC5-Expansion B3-M
 
-**独立主板，J1 设计输入为稳压 12 V。** STM32C5A3VGT6 直接焊在板上，无 Core 插槽、板载调试器或 M.2。用 KiCad 10 打开[工程](CoralC5-Expansion.kicad_pro)，从[总览](CoralC5-Expansion.kicad_sch)进入 11 张功能页。总览中间为主控端口，左右实线连接板载外设，同名网络也引至扩展口。
+**独立主板，J2 接稳压 12 V，CN13 支持 USB 轻载供电。** STM32C5A3VGT6 直接焊在板上，无 Core 插槽、板载调试器或 M.2。用 KiCad 10 打开[工程](CoralC5-Expansion.kicad_pro)，从[总览](CoralC5-Expansion.kicad_sch)进入 11 张功能页。总览中间为主控端口，左右实线连接板载外设，同名网络也引至扩展口。
 
-**[PCB](CoralC5-Expansion.kicad_pcb) 已同步 [CN4 十针调试座](#cn4-调试口)和扩展排针变更。尚无板框和走线，不能据此下单。旧 B1 实物仅用 5 V，禁止接 12 V。** 参考[官方板差异](../../docs/mb2310b.md)、[元件依据](../Shared/sources/README.md#expansion-b3)和[检查结果](../../docs/validation.md#expansion)。
+**[PCB](CoralC5-Expansion.kicad_pcb) 已同步 [CN4 四针 SWD 座](#cn4-调试口)、两档电源选择和分区摆位。已开始电源布线，尚无板框，不能据此下单。旧 B1 实物仅用 5 V，禁止接 12 V。** 参考[官方板差异](../../docs/mb2310b.md)、[元件依据](../Shared/sources/README.md#expansion-b3)和[检查结果](../../docs/validation.md#expansion)。
 
 ## PCB 布局进度
 
-U1 保留在 (209.5, 120.25) mm，旋转 45°。以它为中心，参照 [Core PCB](../CoralC5-Core/CoralC5-Core.kicad_pcb) 排布供电去耦、VCAP、参考电压、48 MHz 晶体、复位与 BOOT0 电路。X3 仍用 ECS 3225 封装，C8、C9 各 1.8 pF。低速晶体 X2 和测流跳帽 JP5 等独有器件留待后续布局。
+主板与[副本](../CoralC5-Expansion-Modules/)各有 211 个封装。主板保留后续手动调整和电源区的 72 段走线、2 处铜区。U1 位于 (169.700, 83.500) mm，旋转 45°。模块图使用副本坐标，查找主板器件请按位号定位。
 
-当前文件保留了迁移后手动调整的排针和 BOOT0 区域。布线前先复核排针机械位置、CN13 和 U20 的间距，详见[最新检查](../../docs/validation.md#expansion)。
+**CN7、CN10 采用 Coral 自定义针序。** 2026-12-14 已按 [MB2310B](../Source/MB2310B/kicad/MB2310.kicad_pcb) 校正两组 2×19 排针的孔位。1 脚中心距 60.960 mm，两侧内列与相邻 UNO 母座各隔 5.080 mm。接线请查[当前 108 针表](docs/header_pinout.csv)及[第 7 页](07_Headers_Debug.kicad_sch)，不要照搬 ST Morpho 的 GPIO 线序。
+
+CN5、CN6、CN8、CN9 沿用 [UNO R3 机械位置](https://docs.arduino.cc/hardware/uno-rev3/)。两列中心距 48.260 mm，VIN 到 A0 为 5.080 mm，D8 到 D7 为 4.064 mm，A5 与 D0 齐平。49 个双排 GPIO 都保留，22 个 UNO GPIO 各自与同侧双排的对应脚同网。CN7.6 已改为 NC，所有坐标均以本版主板为准。
+
+**选择扩展板时注意 3.3 V 逻辑。** D0、D1 用 USART2，D10 用 GPIO 片选，D11～D13 用 SPI1。D13 与绿灯共用 PA5。I²C1 走 CN5 上独立的 SDA、SCL，A4、A5 仅作独立模拟口，不与 SDA、SCL 短接。六路 ADC 和六个 PWM 脚的复用选项见针表，PWM 与同脚 SPI 功能按需切换。A0、D3、D9 已分别避开卡检测、调试输出和 LIN 发送。上述分配尚未做固件或实物验证。
+
+[打开 12 张模块参考图](docs/layout-msk/README.md) · [电源区放大图](docs/layout-msk/05-power.png) · [静态验证](../../docs/validation.md)
+
+![各模块顶视布线参考](../CoralC5-Expansion-Modules/routing.png)
+
+上一版 [B3 排布示意](docs/layout-b3/01-modules.png)仅作历史对照，位置及电源入口已变更。
+
+## 两档电源选择
+
+[电源页](03_Power.kicad_sch)用 SW6 **MSK-1132-2H** 在 USB 和 DC005 之间切换，无中间关机档。移除 J1、D1、JP1、JP3 和 CN2，原外部 5 V 支路取消。不要从扩展排针反向供电。切换前断开电源，USB 接口保护、VBUS 检测与 LD5 可能在 DC 档仍然带电。
+
+| 设计档位 | SW6 闭合触点 | 设计电源路径 |
+| --- | --- | --- |
+| USB | 1–2、4–5 | CN13 经 U20、Q5、D2 接系统 5 V，Q2 关闭。4 脚悬空。供轻载调试，压降可能使 CAN 供电低于 4.5 V |
+| DC | 2–3、5–6 | J2 经 D4、Q2 送至 VIN_12V 和 U2，降压后经共源背靠背 Q3、Q4 接系统 5 V。U6 再降至 3.3 V |
+
+- [SW6 封装](ModuleInput.pretty/MSK-1132-2H_2x03_P2.50mm_Horizontal.kicad_mod)依据用户图纸下半部。外壳 9.1 × 3.5 mm，侧柄伸出 2 mm，六个 1.20 × 1.85 mm 焊盘，同排节距 2.50 mm，排距 (7.8 + 4.1) / 2 = 5.95 mm。没有定位孔。以本板顶视滑柄向左为准，靠滑柄一列从上至下为 1、2、3，另一列为 4、5、6。
+- **触点定义为设计假设。** 截图只提供尺寸，未能从厂家核实额定电压、电流、拨向或内部接法。在焊接前用万用表确认两档分别闭合上表的两组触点，两排互相绝缘。若两档次序相反，按实测修订标识。若公共端不同，需调整引脚映射。SW6 只切换栅极控制，开路时 3 脚仍可能接近 12 V，须核实额定值。
+- [AO3401A 原厂资料第 1–2 页](https://www.aosmd.com/sites/default/files/res/datasheets/AO3401A.pdf#page=1)对应 1 脚 G、2 脚 S、3 脚 D。[符号库](ModuleInput.kicad_sym)的 MOS 符号基于 KiCad 10 Transistor_FET 库的 TP0610T 图形和 GSD 顺序，使用 AO3401A 参数。Q2 由 R134、R135 各 10 kΩ 分压，选中后栅源电压约 −5.8 V。R136、R137 各 10 kΩ 提供栅源上拉。背靠背开关的用途参见 [TI TIDA-00514](https://www.ti.com/tool/TIDA-00514)。关断隔离、切换瞬态、反灌和温升均待验证。
 
 ## 供电预算
 
-[J1、JP1 和两级降压](03_Power.kicad_sch)按 12 V / 2 A 适配器设计。J1.1 为正，J1.2 为地。D1 串联防反接，U2 AP63205WU-7 产生 5 V，U6 AP63203WU-7 产生 3.3 V。LIN 从 D1 后取电。**单板按下表估算约需 7.9 W，12 V / 2 A 足够。** 不含外部负载、马达、车载电源瞬态或未来 M.2。未做上电、浪涌、温升或满载实测。
+J2 为 [DC-005 插座](../CoralC5-Expansion-Modules/README.md#j2-接线)，稳压 12 V，内正外负。以下为 12 V / 2 A 适配器的单板估算，不含外接负载、马达、车载电源瞬态或未来 M.2。未做上电或满载实测。
 
 | 支路 | 同时工作时的预留电流 | 取值说明 |
 | --- | ---: | --- |
@@ -23,24 +46,24 @@ U1 保留在 (209.5, 120.25) mm，旋转 45°。以它为中心，参照 [Core P
 | 3.3 V microSD | 250 mA | 暂估写入负载，需用目标卡验证 |
 | 3.3 V 其余电路 | 80 mA | 指示灯、上拉和接口等 |
 | 5 V 直接负载 | 150 mA | CAN FD 预留 100 mA，另留 50 mA。收发器在手册指定条件下显性电流最大 70 mA |
-| D1 后的 LIN 及偏置 | 50 mA | 只含本节点，不向其他节点供电 |
+| Q2 后的 LIN 及偏置 | 50 mA | 只含本节点，不向其他节点供电 |
 
-两级效率各暂取 85%，D1 暂取 0.45 V 压降。以下逐级折算，避免重复计算。
+两级效率各暂取 85%，D4 暂取 0.45 V 压降。以下逐级折算，避免重复计算。
 
 - U6 输出合计 **1.35 A**，即 4.46 W。
-- U2 输出包含 U6 输入，`3.3 × 1.35 ÷ (5 × 0.85) + 0.15 ≈ 1.20 A`，即约 6 W。
-- J1 输入约 `5 × 1.198 ÷ (11.55 × 0.85) + 0.05 ≈ 0.66 A`。两级各按 80% 时约 0.73 A。
-- 两颗降压芯片的额定输出均为 2 A。5 V 级总上限按 10 W、3.3 V 级按 6.6 W 核算，**两者不能相加**。扩展负载须同时满足 `1.35 + ΔI₃.₃ ≤ 2` 与 `1.20 + 0.776 × ΔI₃.₃ + ΔI₅ ≤ 2`，单位 A，仅为额定边界。实际还需留出电感、接插件、压降、温升和瞬态余量。
+- U2 以 5 V 计算。暂按 Q3、Q4 各 60 mΩ，串联损耗约 0.18 W，系统电压约 4.85 V。估算 U2 电流为 `4.46 ÷ (4.85 × 0.85) + 0.15 ≈ 1.23 A`。
+- 暂按 Q2 压降 0.04 V、D4 压降 0.45 V，J2 输入约 `5 × 1.23 ÷ (11.51 × 0.85) + 0.05 ≈ 0.68 A`，约 8.2 W。按此预算 12 V / 2 A 有余量，不能据此认定 USB 可带全负载。两级降压输出额定值均为 2 A，不能相加。
+
 
 ## 跳帽与电流测量
 
-出厂建议为 JP1、JP4 短接 1–2，JP5 短接，JP6 短接 2–3，JP2、JP3、JP7 断开。断电切换，三针座一次只装一个跳帽。
+建议 JP4 短接 1–2，JP5 短接，JP6 短接 2–3，JP2、JP7 断开。断电切换，三针座一次只装一个跳帽。
 
 | 位号 | 用法 |
 | --- | --- |
-| JP1、JP3 | JP1 选 1–2 使用 J1。选 2–3 时，可从 CN2.1 输入稳压 5 V、CN2.2 接地，JP3 断开。仅在轻载 USB 调试时，断开 CN2 和其他外部 5 V 源，选 2–3 并短接 JP3。CN7.6 也接 EXT_5V。USB 经 U20 和 D2，压降后可能无法满足 CAN 的 4.5 V 下限 |
+| SW6 | 见[两档电源选择](#两档电源选择)，按实物先核对公共端和拨向 |
 | JP2 | 短接后在 CANH、CANL 之间接入 R110 的 120 Ω，仅在总线两端使用 |
-| JP4、JP6 | JP4 选 1–2 使用 D1 后的 12 V 支路，2–3 改用 CN22.1 提供的外部 LIN 电源，CN22.2 接地。JP6 的 1–2 选主节点，2–3 选从节点。CN21.2 与所选电源相通，禁止并接另一路电源 |
+| JP4、JP6 | JP4 选 1–2 使用 Q2 后的 12 V 支路，2–3 改用 CN22.1 提供的外部 LIN 电源，CN22.2 接地。JP6 的 1–2 选主节点，2–3 选从节点。CN21.2 与所选电源相通，禁止并接另一路电源 |
 | JP5 | 常态短接。串表前断电，确认 R115 未装，拔下跳帽，电流表正端接 1 脚、负端接 2 脚再上电。测完断电恢复跳帽。另可用已知阻值的 R115 做压降测量，此时也须拔下跳帽 |
 | JP7 | 短接后接入两只 49.9 Ω 串联终端。仅在 10BASE-T1S 总线两端使用 |
 
@@ -55,34 +78,33 @@ U1 保留在 (209.5, 120.25) mm，旋转 45°。以它为中心，参照 [Core P
 | 图页 | 功能与主控端口 |
 | --- | --- |
 | [04 百兆以太网](04_Ethernet.kicad_sch) | LAN8742A 由 X4 的 25 MHz 产生 50 MHz 送 PA1，PHY 地址 0。PC1、PE12 为 MDC、MDIO。PB12、PB15、PB13 为 TXD0、TXD1、TX_EN。PC4、PC5、PD1 为 RXD0、RXD1、CRS_DV。J3 集成网络变压器 |
-| [06 microSD](06_microSD.kicad_sch) | SPI3 使用 PC10、PC11、PC12，片选从 PA15 改至 PD15，以保留 JTDI。PH4 低电平表示插卡，与 CN8 的 A0 共用 |
-| [07 扩展](07_Headers_Debug.kicad_sch) | CN5、CN6、CN8、CN9 按 Uno V3 信号顺序，CN7、CN10 为 Morpho 风格，已移除 CN11、CN12。3.3 V 逻辑，按图核对留空和共用脚。R130、R131 默认断开 USB 支线，R132 默认断开 AREF。外部参考接入前须先隔离 R5 |
-| [09 USB 与外接调试](09_USB_Debug.kicad_sch) | CN13 为 USB-C 全速设备，PA11 为 D−，PA12 为 D+，PE15 检测 U20 后电压。主控仅设一个 [CN4 调试口](#cn4-调试口)，使用照片中最左侧的十针线序 |
+| [06 microSD](06_microSD.kicad_sch) | SPI3 使用 PC10、PC11、PC12，片选使用 PD15，PA15 引至 CN10.18。PH4 低电平表示插卡，另引至 CN7.26 |
+| [07 扩展](07_Headers_Debug.kicad_sch) | CN5、CN6、CN8、CN9 按 Uno V3 信号顺序，CN7、CN10 使用 Morpho 孔位及自定义 GPIO 顺序，已移除 CN11、CN12。3.3 V 逻辑，按图核对留空和共用脚。R130、R131 默认断开 USB 支线，R132 默认断开 AREF。外部参考接入前须先隔离 R5 |
+| [09 USB 与外接调试](09_USB_Debug.kicad_sch) | CN13 为 USB-C 全速设备，PA11 为 D−，PA12 为 D+，PE15 检测 U20 后电压。主控仅设一个 [CN4 调试口](#cn4-调试口)，按转接板白色四针口接线 |
 | [10 CAN FD 与 LIN](10_CAN_LIN.kicad_sch) | MCP2562FD 使用 FDCAN1，PB9 发送、PB8 接收、PD0 控制待机。CN20 从 1 脚起为 CANH、CANL、GND。TJA1027T 使用 USART6，PC6 发送、PC7 接收、PD7 控制 SLP_N。CN21 依次为 LIN、VBAT_LIN、GND。两路均无电气隔离 |
 | [11 单对以太网](11_10BASE_T1S.kicad_sch) | LAN8651 通过 SPI2 工作。PB2、PC2、PC3 为 SCK、MISO、MOSI，PD10、PD11、PD12 为低有效片选、中断、复位。CN18.1 为 P，2 为 N，不承载电源 |
 | [12 按键与灯](12_Controls.kicad_sch) | USER 默认经 R50 接 PC8，按下为高。SW2 复位，SW5 接 PH2 / BOOT0。绿灯 PA5 高有效，红灯 PE0、蓝灯 PE1 低有效。LD5 指示 USB 支路，LD7 指示 5 V |
 
-**使用 LSE 时保持 PC13 稳定。** [ES0677 Rev 1 第 4～5 页](../Shared/sources/ES0677_C5A3_C593_C591_Errata.pdf)指出 PC13 跳变可能扰动 LQFP 器件的 LSE，且禁止使用 LSEDRV = 00。只有在停用晶体 LSE 后才考虑移除 R50、装 R57 切回官方 PC13。CN7.23 和 CN10.2 分别共用 PC13、PC8。
+**使用 LSE 时保持 PC13 稳定。** [ES0677 Rev 1 第 4～5 页](../Shared/sources/ES0677_C5A3_C593_C591_Errata.pdf)指出 PC13 跳变可能扰动 LQFP 器件的 LSE，且禁止使用 LSEDRV = 00。只有在停用晶体 LSE 后才考虑移除 R50、装 R57 切回官方 PC13。CN7.23 和 CN10.26 分别共用 PC13、PC8。
 
 [现有固件](../../Firmware/README.md)针对 Core，不能直接沿用其按键、时钟和 LED 配置。B3 的无线、总线、以太网、USB 和存储功能均待固件适配与实测。
 
 ## CN4 调试口
 
-[第 9 页](09_USB_Debug.kicad_sch)按 J-Link 转接板最左侧的带缺口 2×5 座设计。**正看插接面，缺口朝左，1 脚在左上，左列为奇数。** 照片中的背面方焊盘为 1 脚。使用直通排线，核对两端 1 脚，不套用标准 Cortex 10 针或原 MIPI-20 线序。
+[第 9 页](09_USB_Debug.kicad_sch)采用 J-Link 转接板白色 4P 口的线序。[主板座](DevBoard.pretty/Connector_JST__JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical.kicad_mod)为 JST B4B-XH-A，立式，间距 2.50 mm。**按当前 PCB 元件面俯视，右端圆角方焊盘为 1 脚，从右向左为 1～4 脚。** 见[局部图](docs/layout-msk/04b-jlink.png)。
 
-| 左列 | 板端连接 | 右列 | 板端连接 |
-| --- | --- | --- | --- |
-| 1 · VREF | JP5.2 后的 VDD_MCU，电平参考 | 2 · 3.3 V | JL_3V3，R133 默认不装 |
-| 3 · NRST | U1.14，系统复位 | 4 · NRST | 同接 U1.14 |
-| 5 · TDI | PA15，U1.77 | 6 · TDO / SWO | PB3，U1.89 |
-| 7 · TMS / SWDIO | PA13，U1.72 | 8 · GND | 地 |
-| 9 · TCK / SWCLK | PA14，U1.76 | 10 · GND | 地 |
+| CN4 | 信号 | 板上连接 |
+| --- | --- | --- |
+| 1 | VREF | JP5.2 后的 VDD_MCU，仅供调试器检测电平 |
+| 2 | SWDIO | PA13，U1.72，与 CN10.16 共用 |
+| 3 | SWCLK | PA14，U1.76，与 CN10.1 共用 |
+| 4 | GND | 主板与调试器共地 |
 
-- **使用 SWD** 时主板自行供电，接参考、数据、时钟和地，可带 NRST。两根复位线按用户确认并接，均不接 PB4。**新 CN4.10 为地**。使用其他转接板前先断电确认线序，尤其要排除两路不同输出并接。
-- **R133 保持不装。** 2 脚与板上 +3V3_EXP 默认隔离，避免电源反灌。1 脚单独取自测流跳帽的主控侧。用 JP5 测低功耗时拔下调试排线。
-- **针距按照片暂估 2.00 mm。** [本地封装](DevBoard.pretty/IDC__WR-BHD_62501021621_2x05_P2.00mm_Vertical.kicad_mod)带防呆缺口。定板前核实同列 1 至 9 脚中心距为 8.00 mm、两列中心距为 2.00 mm，并用实际排线核对键位和方向。
+主板独立供电，使用 SWD 模式。**首次接线先断电，按转接板背面的方焊盘和信号名逐芯测通断**，避免线束两端顺序相反。测量主控电流前拔下调试线。
 
-已取消独立的 J12 四针 SWD、CN17 串口和 CN4 并行跟踪。PA2、PA3 仍接 CN7.9、CN7.11。移除两组 2×16 排针后，PD13、PD14、PE2～PE11、PH3 和 PH15 留空。调试期间不要从扩展排针驱动复用脚。
+CN4 不引出 NRST、JTAG 或 SWO。手动复位按 SW2，需要外接复位时可从 CN6.3 或 CN7.14 取 NRST。PA15 和 PB3 分别保留在 CN10.18 和 CN7.9，原调试供电支路 R133 已取消。
+
+已取消独立的 J12 四针 SWD、CN17 串口和 CN4 并行跟踪。PA2、PA3 分别引至 CN9 的 D1、D0，并与 CN10.35、CN10.37 同网。移除两组 2×16 排针后，PD13、PD14、PE2～PE11、PH3 和 PH15 留空。调试期间不要从扩展排针驱动复用脚。
 
 ## 无线模组
 
@@ -113,4 +135,4 @@ U1 保留在 (209.5, 120.25) mm，旋转 45°。以它为中心，参照 [Core P
 
 ## 历史文件
 
-旧 [排针 CSV](docs/header_pinout.csv) 仅用于 B1/B2 的 J8、J9。[历史 PDF](docs/CoralC5-Expansion_Schematic.pdf)、[BOM](docs/BOM.csv)、[渲染图](docs/placement_top.png)、网表、JSON 和[布局分析](../Shared/full_review_2026-10-23.md)均不适用于 B3。B3 排针以第 7 页为准，未验证机械兼容性。器件模型来源和通用外形例外见[第三方来源](../../THIRD_PARTY.md)。
+旧 [排针 CSV](docs/header_pinout_b1_b2.csv) 仅用于 B1/B2 的 J8、J9。[历史 PDF](docs/CoralC5-Expansion_Schematic.pdf)、[BOM](docs/BOM.csv)、[渲染图](docs/placement_top.png)、网表、JSON 和[布局分析](../Shared/full_review_2026-10-23.md)均不适用于 B3。B3 针表的 paired_header 列指同网接口，onboard 标注共用板载功能或装配条件，坐标单位为 mm。器件模型来源和通用外形例外见[第三方来源](../../THIRD_PARTY.md)。

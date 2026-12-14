@@ -1,0 +1,3 @@
+(sym_lib_table (lib (name "DevBoard")(type "KiCad")(uri "${KIPRJMOD}/../CoralC5-Expansion/DevBoard.kicad_sym")(options "")(descr "CoralC5 portable symbols"))
+ (lib (name "ModuleInput")(type "KiCad")(uri "${KIPRJMOD}/ModuleInput.kicad_sym")(options "")(descr "XKB DC-005 A0 + MSK-1132-2H + AO3401A"))
+)
