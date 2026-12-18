@@ -2,7 +2,7 @@
 
 先复制当前工作区的 `Hardware/` 到临时目录。脚本会写回 BOM、CSV、网表和 JSON。不要在手工编辑的工程里运行生成器或保存重填铜结果。下面的 PowerShell 命令从仓库根目录执行，适用于 KiCad 10.0.6。安装路径不同请修改 `$bin`。
 
-**Expansion B3 使用[独立原理图检查步骤](../../../docs/validation.md#expansion)。** `verify_split.py` 仍假设 B1 的 Core 插槽、J8/J9 和 C3。下文涉及 Expansion 的跨板、旧 PCB 和导出命令仅适用于历史工程，不能用于判定 B3 或生成当前板的采购表。
+**Expansion B4-S 主板与布线副本使用 [KiCad 10.0.8 复查步骤](../../../docs/validation.md#2026-12-18-expansion-b4-s-压缩布局与正面丝印)。** `verify_split.py` 仍假设 B1 的 Core 插槽、J8/J9 和 C3。下文涉及 Expansion 的跨板、旧 PCB 和导出命令仅适用于历史工程，不能用于判定 B4-S 或生成当前板的采购表。
 
 ## 准备独立副本
 

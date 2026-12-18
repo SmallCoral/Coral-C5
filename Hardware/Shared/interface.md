@@ -1,6 +1,6 @@
 # Coral-C5 核心板与底板接口
 
-**本页适用于 Core、Motor 及历史 Expansion B1/B2。Expansion B3 取消金手指母座，供电、调试和排针请查[独立主板说明](../CoralC5-Expansion/README.md)。切勿把 B3 的 12 V 接入旧板。**
+**Core、Motor 和 Expansion B4 共用 98 触点定义。** 本页下面涉及 Expansion 的接口与板框尺寸为旧 B1/B2 记录。B4 使用 J14 直插，A6 在底板空接，A47、B47 与底板 3.3 V 分开，A48、B48 经 D1 供电。接线请查[主板说明](../CoralC5-Expansion/README.md)及[参考板说明](../CoralC5-Expansion-Modules/README.md)。切勿把 12 V 接入金手指或旧 B1。
 
 本页说明 C5-EDGE-3 自定义针序。2026 年 10 月 22 日删除 Core 的 R45 至 R48，PC14、PC15 改为直接引出，PH0、PH1 仅接 24 MHz HSE。Core 使用 STM32C5A3VGT6，Expansion 接网口、无线和存储。
 
@@ -14,7 +14,7 @@ Core 配套 [Motor M2.8P2](../CoralC5-Motor/README.md)。下文涉及 Expansion 
 | --- | --- |
 | Core 完整外框 | 70.00×51.45mm，直接沿用 SL_BOARD 的闭合轮廓 |
 | Core 安装孔 | 两个 3.00mm NPTH，中心间距 64.00mm，距上边和侧边各 3.00mm |
-| 板厚与层数 | 两板名义板厚均为 1.60mm；Core 为双层，Expansion 仍为四层，插槽配合公差待制板前确认 |
+| 板厚与层数 | Core 和 Expansion B4-S 均为双层，名义板厚 1.60 mm，插槽配合公差待实物确认 |
 | 金手指 | A、B 各 49 个触点，1.00mm 间距，单触点 0.70×4.30mm |
 | 接触面 | A 面在背面 B.Cu，B 面在正面 F.Cu |
 | 防呆缺口 | 位于 11 与 12 号触点之间，宽 1.90mm，沿用原模板的圆顶缺口 |

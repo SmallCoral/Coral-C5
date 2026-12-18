@@ -3851,7 +3851,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "DevBoard:ESP32-S3-WROOM-1"
+		(property "Footprint" "ModuleInput:ESP32-S3-WROOM-1_Edge"
 			(at 138.43 92.71 0)
 			(hide yes)
 			(show_name no)

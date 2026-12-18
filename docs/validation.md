@@ -1,5 +1,64 @@
 # 验证与待办
 
+## 2026-12-18 Expansion B4-S 压缩布局与正面丝印
+
+基于 `f3f5cb329f9906914fd28f5cc03797f292daf68d` 和本机已保存的改动。以下为 KiCad CLI 10.0.8 和 Python 3.12.16 的静态检查。主板与参考板的板框均为 82 × 82 mm，双层。**两板均不可直接投板。**
+
+| 工程 | PCB 输入 → 输出 SHA-256 前 12 位 | 封装 | 走线段 / 过孔 | ERC / 一致性 | DRC 错误 / 警告 | 未连接 |
+| --- | --- | --- | --- | --- | --- | --- |
+| [主板](../Hardware/CoralC5-Expansion/README.md) | `40f380f88a2e` → `fd52da907cf0` | 184 | 80 / 0 | 0 / 0 | 8 / 1 | 479 |
+| [布线副本](../Hardware/CoralC5-Expansion-Modules/README.md) | `93bece9fe512` → `4038a5fc17ee` | 188 | 1,548 / 158 | 0 / 0 | 8 / 0 | 32，均为 GND |
+
+表中哈希取自本机文件。按 [Git 属性](../.gitattributes) 将 CRLF 统一为 LF 后，主板和布线副本的 PCB 文件 SHA-256 前 12 位分别为 `ac5870374398` 和 `1fe614d2e185`。可用 Git 2.45.1.windows.1 的 `git checkout-index --all --prefix=<临时目录>/` 导出暂存内容，在导出的根目录复查。
+
+- 对照两份原理图导出网表和 PCB 逐脚核对，主板 733、副本 741 个唯一编号触点均相符。Core J13 的 98 个触点与[接口表](../Hardware/Shared/interface.csv)一致。其中 86 个有 MCU 引脚号的触点与 [DS15137 Rev 3](../Hardware/Shared/sources/DS15137_STM32C5Axxx_Datasheet_Rev3.pdf) LQFP100 列及 U1 焊盘一致。主板 J14.A45 留空，参考板用于 PA15。
+- 184 个共用器件坐标和朝向逐一相符。CN7、CN10 的 76 个针脚只更新排针表坐标。对每个信号合并同网顶层线段的铜面，副本 68 条引出路径均在 F.Cu 连续覆盖 J14 与排针焊盘中心。两板均在正反面标注 14 组接口的 118 个脚位。JP2、JP4、JP6、JP7 和 CN22 的焊盘网络保留。
+- SW6 改为 Motor 使用的三脚开关，新增共阴极 D5。主板 80 段线的标识、网络、层、线宽和长度均与原手绘段相符。拆除通往旧开关的 6 段线，未布新线，DC_SEL 留下 1 项末端悬空警告。副本保留这 80 段及两块电源铜区，重新整理其余走线。副本只有双面地铜，无独立地线或地孔。[地网图](../Hardware/CoralC5-Expansion-Modules/ground.png)中仍有 33 个连通组。未在焊盘内布孔。
+- 两板各有 U20 焊盘间距 4 项（0.150 mm，规则 0.200 mm）、CN13 定位孔到铜间距 4 项（0.233 mm，规则 0.250 mm）。未放宽规则或添加排除项。需根据实物及板厂工艺复核封装，补全回流并再做 DRC。未做实物插拔、上电、温升、阻抗、时序或固件验证。
+- 复查暂存内容时，两板已放置封装的 3D 模型引用均能在仓库中解析。若在副本中从库重新载入封装，31 个共用封装文件的模型前缀会相对于副本目录解析，需保留[现有模型路径](../Hardware/CoralC5-Expansion-Modules/README.md)。两份总览标题及 CN4 描述中的旧版字样见 [CN4 说明](../Hardware/CoralC5-Expansion/README.md#cn4-调试口)。
+- 在仓库根目录用以下 PowerShell 命令复核原生检查。ERC 退出码为 0，DRC 为 5。网表、坐标和铜面比对为本次独立静态核对。
+
+```powershell
+$cli = "C:/Program Files/KiCad/10.0/bin/kicad-cli.exe"
+& $cli version
+foreach ($n in "CoralC5-Core", "CoralC5-Expansion", "CoralC5-Expansion-Modules") {
+    $b = "Hardware/$n/$n"
+    & $cli sch export netlist --format kicadxml -o "$env:TEMP/$n.xml" "$b.kicad_sch"
+    if ($n -eq "CoralC5-Core") { continue }
+    & $cli sch erc --format json --exit-code-violations -o "$env:TEMP/$n-erc.json" "$b.kicad_sch"
+    & $cli pcb drc --refill-zones --schematic-parity --format json --exit-code-violations -o "$env:TEMP/$n-drc.json" "$b.kicad_pcb"
+}
+```
+
+## 2026-12-18 Expansion B4 核心板直插
+
+此节为 B4-S 之前的记录，当前结果见[本页顶部](#验证与待办)。
+
+源提交 `f3f5cb329f9906914fd28f5cc03797f292daf68d` 及本机已保存的手工改动。两工程均使用 Core J13 对 J14，左右保留 CN7、CN10。其余外设沿各自的原网表接入，不能交叉使用固件引脚定义。以下为 KiCad CLI 10.0.8、Python 3.12.16 的静态检查，未试插或上电。
+
+| 工程 | PCB 输入 → 输出 SHA-256 前 12 位 | 走线段 / 过孔 | ERC / 一致性 | DRC 错误 / 警告 | 未连接 |
+| --- | --- | --- | --- | --- | --- |
+| [主板](../Hardware/CoralC5-Expansion/) | `93844ccd5764` → `40f380f88a2e` | 86 / 0 | 0 / 0 | 10 / 16 | 478 |
+| [布线副本](../Hardware/CoralC5-Expansion-Modules/) | `f2cb0617dd2f` → `93bece9fe512` | 1,652 / 180 | 0 / 0 | 8 / 0 | 25，均为地 |
+
+- 按 Core 导出网表、实际 J13 焊盘与[共享表](../Hardware/Shared/interface.csv)检查 98 个触点。按 [DS15137 Rev 3](../Hardware/Shared/sources/DS15137_STM32C5Axxx_Datasheet_Rev3.pdf) 的 LQFP100 列核对其中 86 个有 MCU 脚号的触点。主板 733、副本 741 个唯一编号焊盘与各自导出网表相符。A6 和四个空位不接，主板 A45 留空，副本 A45 接 PA15。
+- 对比线路与铜区对象，主板 86 段走线、两块电源铜区保持原样。副本保留原电源组与手工调整的 60 段线。对每个信号合并同网顶层线段的铜面，68 条路径均由同一连续铜面覆盖排针和 J14 对应焊盘中心。地网另行检查，未打地孔。
+- 两份工程各有 U20 间距 4 项、CN13 孔距 4 项。主板另外缺板框、C18 与 C20 装配边界重叠，16 个警告为丝印重叠。未更改规则或排除。双面铺地后仍须处理回流、核对 J14 定位与整机干涉、验证供电与高速信号。禁止据此投板。
+
+在仓库根目录用 PowerShell 复查，ERC 应返回 0，DRC 仍返回非零。
+
+```powershell
+$cli = "C:/Program Files/KiCad/10.0/bin/kicad-cli.exe"
+& $cli version
+foreach ($n in "CoralC5-Core", "CoralC5-Expansion", "CoralC5-Expansion-Modules") {
+    $b = "Hardware/$n/$n"
+    & $cli sch export netlist --format kicadxml -o "$env:TEMP/$n.xml" "$b.kicad_sch"
+    if ($n -eq "CoralC5-Core") { continue }
+    & $cli sch erc --format json --exit-code-violations -o "$env:TEMP/$n-erc.json" "$b.kicad_sch"
+    & $cli pcb drc --refill-zones --schematic-parity --format json --exit-code-violations -o "$env:TEMP/$n-drc.json" "$b.kicad_pcb"
+}
+```
+
 ## 2026-12-14 Expansion B3-M 四针 SWD
 
 源提交 `3edd21299fc7f0002f64267bffde78427fa2dc79` 加本机手动工作区。主板在前次布局同步后已有手调和电源布线。按[转接板四针线序](../Hardware/CoralC5-Expansion/README.md#cn4-调试口)更换两份工程的 CN4，原 R133 支路随旧接口撤下。KiCad CLI 10.0.8、Python 3.12.16、Node.js 24.22.3。检查命令同下节，另用 `kicad-cli sch export svg` 和 `kicad-cli pcb export svg` 检视总览、第 7、9 页和 CN4 区域。

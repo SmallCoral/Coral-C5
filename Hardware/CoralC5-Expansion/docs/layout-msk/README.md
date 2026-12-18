@@ -1,6 +1,8 @@
 # CoralC5-Expansion 布线参考图
 
-以下 12 张图按模块副本的元件面俯视。图中红、蓝实线取自[独立副本](../../../CoralC5-Expansion-Modules/CoralC5-Expansion-Modules.kicad_pcb)，金色为焊盘，虚线是局部建议路径或净空标注。[主板](../../CoralC5-Expansion.kicad_pcb)已有独立的手动布局和局部布线，图中没有跨区布线，3.3 V 与 GND 均留空。不能把这些图用于制板或测量阻抗。
+> **历史图集，2026-12-14。** 以下图示为使用 MSK-1132-2H 的分模块版本。当前 B4-S 已改为 Core 直插，见[双层板总览](../../../CoralC5-Expansion-Modules/README.md)和[实际走线](../../../CoralC5-Expansion-Modules/traces.png)。
+
+以下 12 张图按模块副本的元件面俯视。图中红、蓝实线取自当时的独立副本，金色为焊盘，虚线是局部建议路径或净空标注。当时主板已有独立的手动布局和局部布线，图中没有跨区布线，3.3 V 与 GND 均留空。不能把这些图用于制板或测量阻抗。
 
 ![全部模块](../../../CoralC5-Expansion-Modules/routing.png)
 

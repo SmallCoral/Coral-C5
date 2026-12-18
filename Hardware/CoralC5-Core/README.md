@@ -1,6 +1,6 @@
 # CoralC5-Core
 
-用 KiCad 10 打开 CoralC5-Core.kicad_pro。本板保留 STM32C5A3VGT6 最小系统、24MHz HSE 晶体、独立 3.3V 降压、USB-C、复位与 BOOT、用户按键和两颗 LED，通过 J13 金手指接入 [Motor](../CoralC5-Motor/README.md)。[Expansion B3](../CoralC5-Expansion/README.md) 已改为独立主板。使用 Motor 前先核对 [J1 输入极性勘误](../CoralC5-Motor/docs/interfaces.md#电源输入勘误)。
+用 KiCad 10 打开 CoralC5-Core.kicad_pro。本板保留 STM32C5A3VGT6 最小系统、24MHz HSE 晶体、独立 3.3V 降压、USB-C、复位与 BOOT、用户按键和两颗 LED，通过 J13 金手指接入 [Motor](../CoralC5-Motor/README.md) 或 [Expansion B4-S](../CoralC5-Expansion/README.md) 的 J14 插槽。Expansion 仍有[间距和接地待办](../../docs/validation.md)，尚未试插或通电。使用 Motor 前先核对 [J1 输入极性勘误](../CoralC5-Motor/docs/interfaces.md#电源输入勘误)。
 
 正面丝印已补上 RESET、BOOT0 和 USER，用户按键接 PD2。左侧空白处放了从 Coral-Wave 沿用的珊瑚 Logo，下方署名 Designed by SmallCoral。图案转换成 11mm 单色轮廓，封装和来源放在 [Logo 说明](../Shared/branding/README.md)，可在 KiCad 中整组移动。
 

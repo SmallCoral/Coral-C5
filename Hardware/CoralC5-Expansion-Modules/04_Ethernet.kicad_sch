@@ -6,10 +6,10 @@
 	(paper "A3")
 	(title_block
 		(title "百兆以太网")
-		(date "2026-12-13")
-		(rev "B3")
-		(company "CoralC5-Expansion")
-		(comment 1 "独立主板，原理图设计，未同步电路板")
+		(date "2026-12-16")
+		(rev "B3-C")
+		(company "CoralC5-Expansion-Modules")
+		(comment 1 "紧凑版，地线及参考平面待补，禁止投板。")
 	)
 	(lib_symbols
 		(symbol "DevBoard:Device__C"

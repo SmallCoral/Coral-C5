@@ -98,7 +98,7 @@ STM32_Programmer_CLI -c port=USB1 -g 0x08000000
 ## SWD 接线和烧录
 
 先完成[硬件待办](../docs/validation.md)中与所用底板相关的修正。Motor 须另查 [J1 极性勘误](../Hardware/CoralC5-Motor/docs/interfaces.md#电源输入勘误)。
-Expansion B3 仅保留 [CN4 四针 SWD 调试座](../Hardware/CoralC5-Expansion/README.md#cn4-调试口)。按该表接线，CN4 不带 NRST。接线说明不代表本固件已适配 B3。
+Expansion B4-S 通过 J14 接入 Core，调试器接 [CN4 四针 SWD 座](../Hardware/CoralC5-Expansion/README.md#cn4-调试口)。CN4 不带 NRST，复位可使用 SW2。底板仍有未连接和间距错误，尚未验证通过 CN4 烧录。
 
 以下四针表适用于 Motor J8 和历史 Expansion B1/B2 的 J12，均为 XH 2.50 mm。按焊盘编号接线。
 
@@ -126,7 +126,7 @@ STM32_Programmer_CLI -c port=SWD -w build/debug_GCC_STM32C5A3VGT6/STM32C5A3VGT6.
 
 ## 接入外设前
 
-Expansion B3 使用独立主控，端口查[板载接口](../Hardware/CoralC5-Expansion/README.md#板载接口)。USER 默认为 PC8，指示灯和时钟也与 Core 不同。Core 上的下载、按键实测不覆盖 B3。
+Expansion B4-S 使用 Core 的主控和 24 MHz HSE。Core 自带的 USER 键接 PD2。底板另有 USER 键，[主板](../Hardware/CoralC5-Expansion/README.md#板载接口)默认接 PC8，[布线副本](../Hardware/CoralC5-Expansion-Modules/README.md#引脚与外设)默认接 PB8。两版外设分配不同，Core 的固件验证不覆盖底板。
 Motor M2.8P2 的轮驱动、编码器、显示、灰度和串口分配查 [39 路功能表](../Hardware/CoralC5-Motor/docs/functional-pinout.csv)。查线束方向、轮驱动使能和模块供电请看[板端接口](../Hardware/CoralC5-Motor/docs/interfaces.md)。
 两种方案复用部分 GPIO，目前未实现自动识别或分别配置。
 

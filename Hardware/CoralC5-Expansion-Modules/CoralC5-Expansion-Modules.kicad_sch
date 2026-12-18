@@ -6,10 +6,10 @@
 	(paper "A3")
 	(title_block
 		(title "独立主板总览")
-		(date "2026-12-14")
-		(rev "B3-M")
+		(date "2026-12-18")
+		(rev "B4-D")
 		(company "CoralC5-Expansion-Modules")
-		(comment 1 "模块参考，三点三伏与地线留空，禁止投板。")
+		(comment 1 "Core 直插底板 • 工程验证中，禁止投板")
 	)
 	(lib_symbols)
 	(polyline
@@ -31,7 +31,7 @@
 		)
 		(uuid "fb93f41c-3572-53ac-84d0-5872f521cf15")
 	)
-	(text "独立主板总览"
+	(text "Core 直插底板总览"
 		(exclude_from_sim no)
 		(at 18.24 16.47 0)
 		(effects
@@ -53,7 +53,7 @@
 		)
 		(uuid "3a705ac9-d4a0-5608-89d9-5bd5a3c35041")
 	)
-	(text "SW6 选择 USB 或直流输入。上方母线为地与三点三伏，主控电流测量见第八页。"
+	(text "SW6 选择 USB 或直流供电。D1 隔离核心板五伏输入。两路三点三伏电源独立。"
 		(exclude_from_sim no)
 		(at 18 274 0)
 		(effects
@@ -86,7 +86,7 @@
 		)
 		(uuid "787bddb8-fea6-5765-a50b-bbecc22f2f95")
 	)
-	(text "主控直接焊接，外接调试器。第七页排针与同名信号共用，不可同时驱动。"
+	(text "主控在 Core 上。J14 接金手指，CN7 与 CN10 依触点顺序引出。禁止外部同时驱动。"
 		(exclude_from_sim no)
 		(at 18 282 0)
 		(effects
@@ -97,7 +97,7 @@
 		)
 		(uuid "8495049d-31b1-5839-8b7d-f048c5a169b9")
 	)
-	(text "差分总线"
+	(text "CAN FD"
 		(exclude_from_sim no)
 		(at 222.25 184.15 0)
 		(effects
@@ -2511,7 +2511,7 @@
 			)
 		)
 	)
-	(global_label "PD11"
+	(global_label "PD3"
 		(shape bidirectional)
 		(at 273.05 152.4 0)
 		(effects
@@ -2599,7 +2599,7 @@
 			)
 		)
 	)
-	(global_label "PD3"
+	(global_label "PB5"
 		(shape bidirectional)
 		(at 133.35 181.61 0)
 		(effects
@@ -2709,7 +2709,7 @@
 			)
 		)
 	)
-	(global_label "PD4"
+	(global_label "PD7"
 		(shape bidirectional)
 		(at 133.35 189.23 0)
 		(effects
@@ -2819,7 +2819,7 @@
 			)
 		)
 	)
-	(global_label "PC2"
+	(global_label "PC11"
 		(shape bidirectional)
 		(at 273.05 137.16 0)
 		(effects
@@ -2841,7 +2841,7 @@
 			)
 		)
 	)
-	(global_label "PD10"
+	(global_label "PD0"
 		(shape bidirectional)
 		(at 273.05 147.32 0)
 		(effects
@@ -2863,7 +2863,7 @@
 			)
 		)
 	)
-	(global_label "PC8"
+	(global_label "PB8"
 		(shape bidirectional)
 		(at 273.05 220.98 0)
 		(effects
@@ -2885,7 +2885,7 @@
 			)
 		)
 	)
-	(global_label "PB8"
+	(global_label "PD9"
 		(shape bidirectional)
 		(at 273.05 181.61 0)
 		(effects
@@ -2907,7 +2907,7 @@
 			)
 		)
 	)
-	(global_label "PB3"
+	(global_label "PD8"
 		(shape bidirectional)
 		(at 133.35 134.62 180)
 		(effects
@@ -2973,7 +2973,7 @@
 			)
 		)
 	)
-	(global_label "PC11"
+	(global_label "PC2"
 		(shape bidirectional)
 		(at 133.35 229.87 0)
 		(effects
@@ -3061,7 +3061,7 @@
 			)
 		)
 	)
-	(global_label "PD15"
+	(global_label "PB9"
 		(shape bidirectional)
 		(at 133.35 250.19 0)
 		(effects
@@ -3127,7 +3127,7 @@
 			)
 		)
 	)
-	(global_label "PB2"
+	(global_label "PC10"
 		(shape bidirectional)
 		(at 273.05 132.08 0)
 		(effects
@@ -3171,7 +3171,7 @@
 			)
 		)
 	)
-	(global_label "PE15"
+	(global_label "PA15"
 		(shape bidirectional)
 		(at 133.35 86.36 0)
 		(effects
@@ -3193,7 +3193,7 @@
 			)
 		)
 	)
-	(global_label "PD0"
+	(global_label "PD11"
 		(shape bidirectional)
 		(at 273.05 186.69 0)
 		(effects
@@ -3259,7 +3259,7 @@
 			)
 		)
 	)
-	(global_label "PD8"
+	(global_label "PB3"
 		(shape bidirectional)
 		(at 133.35 166.37 0)
 		(effects
@@ -3303,7 +3303,7 @@
 			)
 		)
 	)
-	(global_label "PC12"
+	(global_label "PC3"
 		(shape bidirectional)
 		(at 133.35 240.03 0)
 		(effects
@@ -3347,7 +3347,7 @@
 			)
 		)
 	)
-	(global_label "PD9"
+	(global_label "PB4"
 		(shape bidirectional)
 		(at 133.35 173.99 0)
 		(effects
@@ -3391,7 +3391,7 @@
 			)
 		)
 	)
-	(global_label "PC10"
+	(global_label "PB2"
 		(shape bidirectional)
 		(at 133.35 219.71 0)
 		(effects
@@ -3413,7 +3413,7 @@
 			)
 		)
 	)
-	(global_label "PD7"
+	(global_label "PD10"
 		(shape bidirectional)
 		(at 273.05 201.93 0)
 		(effects
@@ -3435,7 +3435,7 @@
 			)
 		)
 	)
-	(global_label "PD12"
+	(global_label "PD4"
 		(shape bidirectional)
 		(at 273.05 157.48 0)
 		(effects
@@ -3457,7 +3457,7 @@
 			)
 		)
 	)
-	(global_label "PB9"
+	(global_label "PA10"
 		(shape bidirectional)
 		(at 273.05 176.53 0)
 		(effects
@@ -3523,7 +3523,7 @@
 			)
 		)
 	)
-	(global_label "PA15"
+	(global_label "PE15"
 		(shape bidirectional)
 		(at 133.35 124.46 180)
 		(effects
@@ -3545,7 +3545,7 @@
 			)
 		)
 	)
-	(global_label "PC3"
+	(global_label "PC12"
 		(shape bidirectional)
 		(at 273.05 142.24 0)
 		(effects
@@ -3722,7 +3722,7 @@
 				(justify left)
 			)
 		)
-		(pin "PC10" bidirectional
+		(pin "PB2" bidirectional
 			(at 115.57 222.25 0)
 			(uuid "86f01e60-2b85-5495-9c50-98d97e2265db")
 			(effects
@@ -3732,7 +3732,7 @@
 				(justify right)
 			)
 		)
-		(pin "PC11" bidirectional
+		(pin "PC2" bidirectional
 			(at 115.57 232.41 0)
 			(uuid "31c5b256-2beb-501c-9634-04d13d296975")
 			(effects
@@ -3742,7 +3742,7 @@
 				(justify right)
 			)
 		)
-		(pin "PC12" bidirectional
+		(pin "PC3" bidirectional
 			(at 115.57 242.57 0)
 			(uuid "ab82307e-5d8c-593f-a56f-a20dd3796add")
 			(effects
@@ -3752,7 +3752,7 @@
 				(justify right)
 			)
 		)
-		(pin "PD15" bidirectional
+		(pin "PB9" bidirectional
 			(at 115.57 252.73 0)
 			(uuid "aa5d5376-dcf4-5e3d-a27b-8332ff827359")
 			(effects
@@ -3785,7 +3785,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "2bf7e8eb-5de2-5b58-b96e-dfa000c05dee")
-		(property "Sheetname" "02  主控端口分配"
+		(property "Sheetname" "02  Core 金手指接口"
 			(at 162.56 67.945 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3827,7 +3827,7 @@
 				(justify left)
 			)
 		)
-		(pin "PE15" bidirectional
+		(pin "PA15" bidirectional
 			(at 162.56 88.9 180)
 			(uuid "ca9a8415-48cd-5b5d-87fe-9cac3012e7bc")
 			(effects
@@ -3857,7 +3857,7 @@
 				(justify left)
 			)
 		)
-		(pin "PB3" bidirectional
+		(pin "PD8" bidirectional
 			(at 162.56 134.62 180)
 			(uuid "c2b86bda-b77d-517a-aaf7-cb3dd53ca8ee")
 			(effects
@@ -3867,7 +3867,7 @@
 				(justify left)
 			)
 		)
-		(pin "PA15" bidirectional
+		(pin "PE15" bidirectional
 			(at 162.56 124.46 180)
 			(uuid "3b50e7d5-7a44-5f2c-a380-d927b3301b04")
 			(effects
@@ -3877,7 +3877,7 @@
 				(justify left)
 			)
 		)
-		(pin "PD8" bidirectional
+		(pin "PB3" bidirectional
 			(at 162.56 168.91 180)
 			(uuid "bef0c3e1-43d5-587d-b648-0b3abf2cc26d")
 			(effects
@@ -3887,7 +3887,7 @@
 				(justify left)
 			)
 		)
-		(pin "PD9" bidirectional
+		(pin "PB4" bidirectional
 			(at 162.56 176.53 180)
 			(uuid "f1b15f36-e004-58a3-baf3-456967eaf945")
 			(effects
@@ -3897,7 +3897,7 @@
 				(justify left)
 			)
 		)
-		(pin "PD3" bidirectional
+		(pin "PB5" bidirectional
 			(at 162.56 184.15 180)
 			(uuid "5996a4e1-268b-5c6e-828d-6e4708ccaf35")
 			(effects
@@ -3907,7 +3907,7 @@
 				(justify left)
 			)
 		)
-		(pin "PD4" bidirectional
+		(pin "PD7" bidirectional
 			(at 162.56 191.77 180)
 			(uuid "98241a01-aa40-5e84-a48a-705692968539")
 			(effects
@@ -3917,7 +3917,7 @@
 				(justify left)
 			)
 		)
-		(pin "PC10" bidirectional
+		(pin "PB2" bidirectional
 			(at 162.56 222.25 180)
 			(uuid "fd3fa1d7-3db9-5f8b-8db1-b4c9f0be0d23")
 			(effects
@@ -3927,7 +3927,7 @@
 				(justify left)
 			)
 		)
-		(pin "PC11" bidirectional
+		(pin "PC2" bidirectional
 			(at 162.56 232.41 180)
 			(uuid "50ef0d09-c7c7-5157-8125-6801df93e46a")
 			(effects
@@ -3937,7 +3937,7 @@
 				(justify left)
 			)
 		)
-		(pin "PC12" bidirectional
+		(pin "PC3" bidirectional
 			(at 162.56 242.57 180)
 			(uuid "10fd38ee-e43a-50ec-a31b-6dc408e70698")
 			(effects
@@ -3947,7 +3947,7 @@
 				(justify left)
 			)
 		)
-		(pin "PD15" bidirectional
+		(pin "PB9" bidirectional
 			(at 162.56 252.73 180)
 			(uuid "c942a091-2b1f-5bbb-91f8-3ee949a775cd")
 			(effects
@@ -4047,7 +4047,7 @@
 				(justify right)
 			)
 		)
-		(pin "PB2" bidirectional
+		(pin "PC10" bidirectional
 			(at 255.27 134.62 0)
 			(uuid "4e84f080-20a5-5098-b8d5-bea6a0de2e57")
 			(effects
@@ -4057,7 +4057,7 @@
 				(justify right)
 			)
 		)
-		(pin "PC2" bidirectional
+		(pin "PC11" bidirectional
 			(at 255.27 139.7 0)
 			(uuid "1c8dfd37-6a7c-5c87-bb6a-1c7d0826b983")
 			(effects
@@ -4067,7 +4067,7 @@
 				(justify right)
 			)
 		)
-		(pin "PC3" bidirectional
+		(pin "PC12" bidirectional
 			(at 255.27 144.78 0)
 			(uuid "2665205d-265f-5ded-a05a-d55cf3a9438d")
 			(effects
@@ -4077,7 +4077,7 @@
 				(justify right)
 			)
 		)
-		(pin "PD10" bidirectional
+		(pin "PD0" bidirectional
 			(at 255.27 149.86 0)
 			(uuid "aca35e6c-3bd4-5fcd-a643-8f18a587d115")
 			(effects
@@ -4087,7 +4087,7 @@
 				(justify right)
 			)
 		)
-		(pin "PD11" bidirectional
+		(pin "PD3" bidirectional
 			(at 255.27 154.94 0)
 			(uuid "12d2c930-9258-5ee9-8224-9dde70bde149")
 			(effects
@@ -4097,7 +4097,7 @@
 				(justify right)
 			)
 		)
-		(pin "PD12" bidirectional
+		(pin "PD4" bidirectional
 			(at 255.27 160.02 0)
 			(uuid "64e793fd-7089-5482-bebc-4c42d6b0653c")
 			(effects
@@ -4107,7 +4107,7 @@
 				(justify right)
 			)
 		)
-		(pin "PB9" bidirectional
+		(pin "PA10" bidirectional
 			(at 255.27 179.07 0)
 			(uuid "6e28d1fe-4469-58fd-b2dd-02569e35d506")
 			(effects
@@ -4117,7 +4117,7 @@
 				(justify right)
 			)
 		)
-		(pin "PB8" bidirectional
+		(pin "PD9" bidirectional
 			(at 255.27 184.15 0)
 			(uuid "0d1d92f9-1d4a-5077-8f8a-f7e96841d47f")
 			(effects
@@ -4127,7 +4127,7 @@
 				(justify right)
 			)
 		)
-		(pin "PD0" bidirectional
+		(pin "PD11" bidirectional
 			(at 255.27 189.23 0)
 			(uuid "3a01341e-0453-5ce1-9f3f-e3f78704a603")
 			(effects
@@ -4157,7 +4157,7 @@
 				(justify right)
 			)
 		)
-		(pin "PD7" bidirectional
+		(pin "PD10" bidirectional
 			(at 255.27 204.47 0)
 			(uuid "182bd412-c866-5c3a-830c-9ea0da5d63de")
 			(effects
@@ -4167,7 +4167,7 @@
 				(justify right)
 			)
 		)
-		(pin "PC8" bidirectional
+		(pin "PB8" bidirectional
 			(at 255.27 223.52 0)
 			(uuid "82294609-b793-56bb-a7b0-742daac92241")
 			(effects
@@ -4335,7 +4335,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "57532645-0cbd-5ef2-be4e-02c2ca25792e")
-		(property "Sheetname" "08  主控供电与时钟"
+		(property "Sheetname" "08  核心板供电与控制"
 			(at 162.56 33.655 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4482,7 +4482,7 @@
 				(justify right)
 			)
 		)
-		(pin "PB9" bidirectional
+		(pin "PA10" bidirectional
 			(at 302.26 179.07 180)
 			(uuid "68af0845-6463-5fb0-8778-9b8791da876c")
 			(effects
@@ -4492,7 +4492,7 @@
 				(justify left)
 			)
 		)
-		(pin "PB8" bidirectional
+		(pin "PD9" bidirectional
 			(at 302.26 184.15 180)
 			(uuid "0af71853-acb1-5596-b58c-3d91c43e9d74")
 			(effects
@@ -4502,7 +4502,7 @@
 				(justify left)
 			)
 		)
-		(pin "PD0" bidirectional
+		(pin "PD11" bidirectional
 			(at 302.26 189.23 180)
 			(uuid "1f445667-ca40-5975-996e-defb0ad65a43")
 			(effects
@@ -4532,7 +4532,7 @@
 				(justify left)
 			)
 		)
-		(pin "PD7" bidirectional
+		(pin "PD10" bidirectional
 			(at 302.26 204.47 180)
 			(uuid "186ec207-6016-59d3-a5c3-9f6de390ab3a")
 			(effects
@@ -4637,7 +4637,7 @@
 				(justify right)
 			)
 		)
-		(pin "PE15" bidirectional
+		(pin "PA15" bidirectional
 			(at 115.57 88.9 0)
 			(uuid "ad0cf151-0e84-5c74-b86e-8609d9c54b7c")
 			(effects
@@ -4732,7 +4732,7 @@
 				(justify right)
 			)
 		)
-		(pin "PB2" bidirectional
+		(pin "PC10" bidirectional
 			(at 302.26 134.62 180)
 			(uuid "1794f8b6-2765-5f19-b93b-6ad6dafac332")
 			(effects
@@ -4742,7 +4742,7 @@
 				(justify left)
 			)
 		)
-		(pin "PC2" bidirectional
+		(pin "PC11" bidirectional
 			(at 302.26 139.7 180)
 			(uuid "da564702-aee6-532c-9ada-d6e072f8b265")
 			(effects
@@ -4752,7 +4752,7 @@
 				(justify left)
 			)
 		)
-		(pin "PC3" bidirectional
+		(pin "PC12" bidirectional
 			(at 302.26 144.78 180)
 			(uuid "e70548b8-16c8-516c-ae3b-fe2a97fdd25a")
 			(effects
@@ -4762,7 +4762,7 @@
 				(justify left)
 			)
 		)
-		(pin "PD10" bidirectional
+		(pin "PD0" bidirectional
 			(at 302.26 149.86 180)
 			(uuid "20096905-3a26-5a0a-a6ff-307e95b8774f")
 			(effects
@@ -4772,7 +4772,7 @@
 				(justify left)
 			)
 		)
-		(pin "PD11" bidirectional
+		(pin "PD3" bidirectional
 			(at 302.26 154.94 180)
 			(uuid "365e31ee-2e91-5ec8-b946-e8cc992332da")
 			(effects
@@ -4782,7 +4782,7 @@
 				(justify left)
 			)
 		)
-		(pin "PD12" bidirectional
+		(pin "PD4" bidirectional
 			(at 302.26 160.02 180)
 			(uuid "1d9aac41-1706-5769-94df-a8cb23897e30")
 			(effects
@@ -5022,7 +5022,7 @@
 				(justify left)
 			)
 		)
-		(pin "PD8" bidirectional
+		(pin "PB3" bidirectional
 			(at 115.57 168.91 0)
 			(uuid "5bc209d7-f835-5c38-995b-fb68841ed36b")
 			(effects
@@ -5032,7 +5032,7 @@
 				(justify right)
 			)
 		)
-		(pin "PD9" bidirectional
+		(pin "PB4" bidirectional
 			(at 115.57 176.53 0)
 			(uuid "e8cbe5e0-e92d-5e57-b002-7ade7cf79c85")
 			(effects
@@ -5042,7 +5042,7 @@
 				(justify right)
 			)
 		)
-		(pin "PD3" bidirectional
+		(pin "PB5" bidirectional
 			(at 115.57 184.15 0)
 			(uuid "ce37966f-e7be-5b83-99ce-8fc87e4e8518")
 			(effects
@@ -5052,7 +5052,7 @@
 				(justify right)
 			)
 		)
-		(pin "PD4" bidirectional
+		(pin "PD7" bidirectional
 			(at 115.57 191.77 0)
 			(uuid "6afce754-8b9e-5a64-9a52-ce0e82bbcbba")
 			(effects
@@ -5147,7 +5147,7 @@
 				(justify right)
 			)
 		)
-		(pin "PC8" bidirectional
+		(pin "PB8" bidirectional
 			(at 302.26 223.52 180)
 			(uuid "67ba18f1-9d98-5311-b719-5204f10b8a1b")
 			(effects
@@ -5220,7 +5220,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "ce875cb0-79f6-5cb4-b3dd-2ce15d56777b")
-		(property "Sheetname" "07  通用扩展接口"
+		(property "Sheetname" "07  双排扩展接口"
 			(at 302.26 33.655 0)
 			(show_name no)
 			(do_not_autoplace no)

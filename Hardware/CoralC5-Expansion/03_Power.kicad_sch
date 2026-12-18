@@ -1302,285 +1302,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "ModuleInput:MSK-1132-2H"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(property "Reference" "SW"
-				(at 0 15.24 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "MSK-1132-2H"
-				(at 0 12.7 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "ModuleInput:MSK-1132-2H_2x03_P2.50mm_Horizontal"
-				(at 0 0 0)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "MSK-1132-2H DPDT ON-ON, right angle SMD, pin assignment to verify on sample"
-				(at 0 0 0)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "MSK-1132-2H*"
-				(at 0 0 0)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "MSK-1132-2H_0_1"
-				(circle
-					(center -5.08 10.16)
-					(radius 0.45)
-					(stroke
-						(width 0.23)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -5.08 5.08)
-					(radius 0.45)
-					(stroke
-						(width 0.23)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 5.08 7.62)
-					(radius 0.45)
-					(stroke
-						(width 0.23)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 4.63 7.62)
-						(xy -4.63 5.18)
-					)
-					(stroke
-						(width 0.35)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -5.08 -5.08)
-					(radius 0.45)
-					(stroke
-						(width 0.23)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -5.08 -10.16)
-					(radius 0.45)
-					(stroke
-						(width 0.23)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 5.08 -7.62)
-					(radius 0.45)
-					(stroke
-						(width 0.23)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 4.63 -7.62)
-						(xy -4.63 -10.06)
-					)
-					(stroke
-						(width 0.35)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 6.44)
-						(xy 0 -8.8)
-					)
-					(stroke
-						(width 0.18)
-						(type dash)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "MSK-1132-2H_1_1"
-				(pin passive line
-					(at -10.16 10.16 0)
-					(length 4.63)
-					(name ""
-						(effects
-							(font
-								(size 1.1 1.1)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.1 1.1)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 7.62 180)
-					(length 4.63)
-					(name ""
-						(effects
-							(font
-								(size 1.1 1.1)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.1 1.1)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -10.16 5.08 0)
-					(length 4.63)
-					(name ""
-						(effects
-							(font
-								(size 1.1 1.1)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.1 1.1)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -10.16 -5.08 0)
-					(length 4.63)
-					(name ""
-						(effects
-							(font
-								(size 1.1 1.1)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.1 1.1)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 10.16 -7.62 180)
-					(length 4.63)
-					(name ""
-						(effects
-							(font
-								(size 1.1 1.1)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.1 1.1)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -10.16 -10.16 0)
-					(length 4.63)
-					(name ""
-						(effects
-							(font
-								(size 1.1 1.1)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.1 1.1)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "ModuleInput:AO3401A"
 			(pin_names
 				(hide yes)
@@ -2045,6 +1766,430 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ModuleInput:SS12D10G5_3P"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SS12D10G5"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "ModuleInput:SS12D10G5_SHOUHAN_3P_P4.80mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://datasheet.lcsc.com/lcsc/2306211618_SHOU-HAN-SS12D10G5_C7431054.pdf"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "SHOU HAN SS12D10G5, non-shorting SPDT, pin 2 common, 4.8 mm pitch"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "switch single-pole double-throw spdt ON-ON"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SS12D10G5_3P_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.651 0.254)
+						(xy 1.651 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 -2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SS12D10G5_3P_1_1"
+				(rectangle
+					(start -3.175 3.81)
+					(end 3.175 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ModuleInput:BAV70"
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "BAV70"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "DevBoard:Package_TO_SOT_SMD__SOT-23-3"
+				(at 1.27 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAV70.pdf"
+				(at 1.27 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Nexperia BAV70, dual common-cathode switching diode, SOT23, 1 A1 / 2 A2 / 3 K"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BAV70_0_0"
+				(polyline
+					(pts
+						(xy 0 1.27)
+						(xy 0 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27)
+						(xy 0 -3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "BAV70_0_1"
+				(polyline
+					(pts
+						(xy -2.54 3.81)
+						(xy 0 2.54)
+						(xy -2.54 1.27)
+						(xy -2.54 3.81)
+						(xy -2.54 3.81)
+						(xy -2.54 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -1.27)
+						(xy 0 -2.54)
+						(xy -2.54 -3.81)
+						(xy -2.54 -1.27)
+						(xy -2.54 -1.27)
+						(xy -2.54 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -2.54)
+						(xy 1.27 -2.54)
+						(xy 1.27 2.54)
+						(xy -2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0)
+						(xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.27 0)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4829,7 +4974,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ModuleInput:XKB_DC005_2mm_A0"
+		(property "Footprint" "ModuleInput:XKB_DC005_2mm_A0_Edge"
 			(at 29.21 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -5041,8 +5186,90 @@
 		)
 	)
 	(symbol
-		(lib_id "ModuleInput:MSK-1132-2H")
-		(at 127 46.99 0)
+		(lib_id "ModuleInput:BAV70")
+		(at 121.92 39.37 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9f16b007-96ae-5b23-9e7a-a8e32698f436")
+		(property "Reference" "D5"
+			(at 121.92 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+			)
+		)
+		(property "Value" "BAV70"
+			(at 121.92 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Footprint" "DevBoard:Package_TO_SOT_SMD__SOT-23-3"
+			(at 121.92 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAV70.pdf"
+			(at 121.92 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Description" "Nexperia BAV70, dual common-cathode switching diode, SOT23, 1 A1 / 2 A2 / 3 K"
+			(at 121.92 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "78f97691-5a4e-56a3-aa71-8fcded4610fd")
+		)
+		(pin "2"
+			(uuid "79b66863-3d80-5c23-99bb-97bd1a44338c")
+		)
+		(pin "3"
+			(uuid "a9111a22-befe-51e6-82dd-e47c58b9f684")
+		)
+		(instances
+			(project "CoralC5-Expansion"
+				(path "/31672fb3-2283-55e8-8ba0-9720622e3890/2f57b387-95cc-5dec-a1aa-147481928076"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ModuleInput:SS12D10G5_3P")
+		(at 146.05 41.91 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5052,7 +5279,7 @@
 		(dnp no)
 		(uuid "35ab243d-8883-580d-8cf9-05bd7afe4ac9")
 		(property "Reference" "SW6"
-			(at 127 30.48 0)
+			(at 146.05 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5061,8 +5288,8 @@
 				)
 			)
 		)
-		(property "Value" "MSK-1132-2H"
-			(at 127 33.02 0)
+		(property "Value" "SS12D10G5"
+			(at 146.05 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5071,8 +5298,8 @@
 				)
 			)
 		)
-		(property "Footprint" "ModuleInput:MSK-1132-2H_2x03_P2.50mm_Horizontal"
-			(at 127 46.99 0)
+		(property "Footprint" "ModuleInput:SS12D10G5_SHOUHAN_3P_P4.80mm"
+			(at 146.05 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5082,8 +5309,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 127 46.99 0)
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/2306211618_SHOU-HAN-SS12D10G5_C7431054.pdf"
+			(at 146.05 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5093,8 +5320,8 @@
 				)
 			)
 		)
-		(property "Description" "MSK-1132-2H DPDT ON-ON, right angle SMD, pin assignment to verify on sample"
-			(at 127 46.99 0)
+		(property "Description" "SHOU HAN SS12D10G5, non-shorting SPDT, pin 2 common, 4.8 mm pitch"
+			(at 146.05 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5112,15 +5339,6 @@
 		)
 		(pin "3"
 			(uuid "e8f48e28-30d7-5b4f-9be1-07d8283d50cb")
-		)
-		(pin "4"
-			(uuid "58207e26-16af-58b8-859e-54f6311d53e3")
-		)
-		(pin "5"
-			(uuid "5c9c13e7-f8db-5819-88f0-409964fdb391")
-		)
-		(pin "6"
-			(uuid "7f7d54ee-4093-522b-abba-ec618b8c41be")
 		)
 		(instances
 			(project "CoralC5-Expansion"
@@ -5936,17 +6154,6 @@
 		)
 		(uuid "4c161608-23a2-5383-80af-a6572458f6d9")
 	)
-	(wire
-		(pts
-			(xy 97.79 36.83)
-			(xy 116.84 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8a67e6ab-622b-555d-8d20-2c10fdc8ca70")
-	)
 	(label "DC_SEL"
 		(at 101.6 36.83 0)
 		(effects
@@ -6012,19 +6219,8 @@
 			)
 		)
 	)
-	(wire
-		(pts
-			(xy 101.6 41.91)
-			(xy 116.84 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e806d97-f15b-54b1-bd51-b42b0e88dc7a")
-	)
 	(label "USB_GATE"
-		(at 101.6 41.91 0)
+		(at 101.6 44.45 0)
 		(effects
 			(font
 				(size 1 1)
@@ -6033,19 +6229,8 @@
 		)
 		(uuid "17ac054a-e72d-5a34-95f1-3d0041aa0256")
 	)
-	(wire
-		(pts
-			(xy 101.6 52.07)
-			(xy 116.84 52.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ea15136-31e7-5390-ba08-1d66346ffc62")
-	)
 	(label "BUCK_GATE"
-		(at 101.6 52.07 0)
+		(at 101.6 41.91 0)
 		(effects
 			(font
 				(size 1 1)
@@ -6054,46 +6239,9 @@
 		)
 		(uuid "3933952a-b202-5872-a316-ff899097505d")
 	)
-	(no_connect
-		(at 116.84 57.15)
-		(uuid "958a3ad6-fec2-5ce2-9ea7-8c950204944b")
-	)
-	(wire
-		(pts
-			(xy 137.16 39.37)
-			(xy 147.32 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ebfc84bd-a7ba-516e-90e4-912492201683")
-	)
-	(wire
-		(pts
-			(xy 147.32 39.37)
-			(xy 147.32 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2f3207fa-06d3-5580-ba62-3df1e55db3c9")
-	)
-	(wire
-		(pts
-			(xy 147.32 54.61)
-			(xy 137.16 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d0090ae8-75b6-5288-85e5-8b6c9104f898")
-	)
 	(global_label "GND"
 		(shape bidirectional)
-		(at 147.32 54.61 0)
+		(at 157.48 41.91 0)
 		(effects
 			(font
 				(size 1 1)
@@ -6102,7 +6250,7 @@
 		)
 		(uuid "c2c4853c-95af-5fdf-ba10-9e212afc93a0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 147.32 54.61 0)
+			(at 157.48 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6472,7 +6620,7 @@
 		)
 		(uuid "cf501692-1d0d-58c4-b4be-876e902a3fa8")
 	)
-	(text "SW6 两档无关机位。断电切换，先核对实物端子。"
+	(text "SW6 无关机位。断电切换，先核对实物公共脚。"
 		(exclude_from_sim no)
 		(at 17 176 0)
 		(effects
@@ -6483,7 +6631,7 @@
 		)
 		(uuid "939932d8-8684-5c03-b419-0feefc08af4d")
 	)
-	(text "USB 档接通一二和四五，直流档接通二三和五六。"
+	(text "USB 档接通 1、2 脚，直流档接通 2、3 脚。"
 		(exclude_from_sim no)
 		(at 17 186 0)
 		(effects
@@ -6493,5 +6641,81 @@
 			(justify left top)
 		)
 		(uuid "8f07e03d-181a-5a16-9202-ed21c8b5a3e8")
+	)
+	(label "DC_CTRL"
+		(at 129.54 39.37 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "8838aa2e-c281-5a2c-afff-d018645f639e")
+	)
+	(wire
+		(pts
+			(xy 97.79 36.83)
+			(xy 116.84 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "37fcb0eb-90f8-56af-bb7e-583d71571ca4")
+	)
+	(wire
+		(pts
+			(xy 101.6 41.91)
+			(xy 116.84 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04e86584-ae87-54c9-9988-14f245e86815")
+	)
+	(wire
+		(pts
+			(xy 101.6 44.45)
+			(xy 140.97 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c14df9c9-d2c2-5a4c-9211-934540d205b6")
+	)
+	(wire
+		(pts
+			(xy 127 39.37)
+			(xy 140.97 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efe5be49-c8bc-5a99-8e32-cc8ee263015f")
+	)
+	(wire
+		(pts
+			(xy 151.13 41.91)
+			(xy 157.48 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72600b4b-a67a-5ef9-94c3-924e5ba08069")
+	)
+	(text "D5 隔开两组栅极。直流档经共阴极拉低。"
+		(exclude_from_sim no)
+		(at 91 51.5 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left top)
+		)
+		(uuid "53cf8fb8-e32a-53cd-8df1-c00b99c662d4")
 	)
 )

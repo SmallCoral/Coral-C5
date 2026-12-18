@@ -21,9 +21,11 @@ ST 设备支持包、HAL 和系统调用代码保留了原文件头及随附许�
 
 Expansion B2、B3 的 ESP32-S3-WROOM-1 和 1U 封装与 STEP 取自 [Espressif KiCad 库 d5b68fd](https://github.com/espressif/kicad-libraries/tree/d5b68fd9269c639b3a60681e00b91df33b4db4a3)，保留其 [CC BY-SA 4.0 及设计使用例外](Hardware/CoralC5-Expansion/Espressif-LICENSE.md)。两个 STEP 保持原文件。封装改用 `${KIPRJMOD}/Models` 相对路径，1 版的 41 号焊盘去掉两处完全重合的重复定义，保留九个不同位置的接地焊盘。两个本地符号按乐鑫手册表 3-1 分组绘制。
 
+B4-S 的 [ESP32-S3 板边封装](Hardware/CoralC5-Expansion/ModuleInput.pretty/ESP32-S3-WROOM-1_Edge.kicad_mod)沿用上述 Espressif 库资源。SW6 的 [STEP](Hardware/CoralC5-Expansion/Models/DEALON_SS-12D10-G5_PackageReference_C2998777.step) 与 [Motor 的同名参考模型](Hardware/CoralC5-Motor/Models/DEALON_SS-12D10-G5_PackageReference_C2998777.step)相同。它只用于检查占位，不能据此确定实物尺寸。J2 和 RJ45 使用本地简化外形。
+
 B1 的 U4、J3、Y3 以及 SW1 至 SW5 的 `GENERIC_` 模型是通用外形替代，具体限制写在 [双板说明](Hardware/Shared/interface.md) 中。它们不能代替厂家的精确结构模型。分立 LED 使用 KiCad 原模型，按用户现有颜色调整了显示材质，几何尺寸未改。
 
-Streamline 公共符号、板框金手指封装、母座封装及 STEP 来自 [CurrentMakers 官方库](https://github.com/currentmakers/streamline_kicad_libraries/tree/27dc9a9413d3e3f1fc1cdf63371ded3b01293c0f)，保留了 [MIT 许可证](Hardware/Shared/Streamline/LICENSE)，版权归 CurrentMakers，2026。项目对资源作了名称和模型路径本地化，移除未设置的丝印变量，接口符号按 C5A3 实际引脚重新绘制。母座封装中的原始 UUID 与几何尺寸保持原样。
+Streamline 公共符号、板框金手指封装、母座封装及 STEP 来自 [CurrentMakers 官方库](https://github.com/currentmakers/streamline_kicad_libraries/tree/27dc9a9413d3e3f1fc1cdf63371ded3b01293c0f)，保留了 [MIT 许可证](Hardware/Shared/Streamline/LICENSE)，版权归 CurrentMakers，2026。项目对资源作了名称和模型路径本地化，移除未设置的丝印变量，接口符号按 C5A3 实际引脚重新绘制。原始母座封装的 UUID 与几何尺寸保持原样。Expansion B4-S 另存了 [J14 本地封装](Hardware/CoralC5-Expansion/DevBoard.pretty/Streamline_Socket_Core.kicad_mod)，扩大 51 号固定焊盘对定位孔的避让，未改变信号焊盘和孔位。
 
 新两脚按键封装与通用外形按 [SD-1107 产品页](https://sungmun.cn/qingchukaiguan/qingchu3625liangjiaotiepiananj.html) 中的厂家图纸绘制。图纸原件保存在 Hardware/Shared/sources，版权归原权利人所有。板形摆放参考了 STM32World 公开的 H562 照片和 C551、H562 原理图，来源记录保存在 Hardware/Shared/Streamline。
 
