@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "按键与指示灯")
-		(date "2026-12-18")
-		(rev "B4")
+		(date "2026-12-19")
+		(rev "B4-S")
 		(company "CoralC5-Expansion")
 		(comment 1 "Core 直插底板 • 工程验证中，禁止投板")
 	)
@@ -857,7 +857,7 @@
 		)
 		(uuid "6a5007d8-33a4-51fd-a725-1fc61bb7da17")
 	)
-	(text "默认接 PC8，按下为高"
+	(text "默认接 PB8，按下为高"
 		(exclude_from_sim no)
 		(at 24 65 0)
 		(effects
@@ -1772,7 +1772,7 @@
 		)
 		(uuid "0aea813a-aa08-5dcd-bf0e-0d942f8563d6")
 	)
-	(hierarchical_label "PC8"
+	(hierarchical_label "PB8"
 		(shape bidirectional)
 		(at 96.52 48.26 0)
 		(effects

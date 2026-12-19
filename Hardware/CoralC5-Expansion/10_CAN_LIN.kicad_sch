@@ -6,10 +6,10 @@
 	(paper "A4")
 	(title_block
 		(title "现场总线接口")
-		(date "2026-12-13")
-		(rev "B3")
+		(date "2026-12-19")
+		(rev "B4-S")
 		(company "CoralC5-Expansion")
-		(comment 1 "独立主板，原理图设计，未同步电路板")
+		(comment 1 "双层底板，待验证回流路径和信号完整性。")
 	)
 	(lib_symbols
 		(symbol "DevBoard:B3_PinHeader_1x2_2_54_5u"
@@ -3405,7 +3405,7 @@
 		)
 		(uuid "437307e9-7200-508c-9d64-6aa5443fbe25")
 	)
-	(hierarchical_label "PD7"
+	(hierarchical_label "PD10"
 		(shape bidirectional)
 		(at 40.64 127 180)
 		(effects
@@ -3416,7 +3416,7 @@
 		)
 		(uuid "6463be33-1cb1-51d6-a1f5-99e04f15a6ab")
 	)
-	(hierarchical_label "PB9"
+	(hierarchical_label "PA10"
 		(shape bidirectional)
 		(at 45.72 36.83 180)
 		(effects
@@ -3427,7 +3427,7 @@
 		)
 		(uuid "6d1e6394-8015-5472-8276-ea7fcd4351b6")
 	)
-	(hierarchical_label "PB8"
+	(hierarchical_label "PD9"
 		(shape bidirectional)
 		(at 45.72 45.72 180)
 		(effects
@@ -3438,7 +3438,7 @@
 		)
 		(uuid "72a510d0-c985-5e02-a481-72762e4663fb")
 	)
-	(hierarchical_label "PD0"
+	(hierarchical_label "PD11"
 		(shape bidirectional)
 		(at 45.72 55.88 180)
 		(effects

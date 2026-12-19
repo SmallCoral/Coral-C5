@@ -1,3 +1,0 @@
-(fp_lib_table (lib (name "DevBoard")(type "KiCad")(uri "${KIPRJMOD}/../CoralC5-Expansion/DevBoard.pretty")(options "")(descr "CoralC5 portable footprints"))
- (lib (name "ModuleInput")(type "KiCad")(uri "${KIPRJMOD}/ModuleInput.pretty")(options "")(descr "XKB DC-005 A0 + MSK-1132-2H + AO3401A"))
-)

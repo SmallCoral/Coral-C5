@@ -1,26 +1,30 @@
 # KiCad 检查步骤
 
-先复制当前工作区的 `Hardware/` 到临时目录。脚本会写回 BOM、CSV、网表和 JSON。不要在手工编辑的工程里运行生成器或保存重填铜结果。下面的 PowerShell 命令从仓库根目录执行，适用于 KiCad 10.0.6。安装路径不同请修改 `$bin`。
+[2026-12-19 三板复查](../../../docs/validation.md#三板复查)使用 KiCad 10.0.8。只看 Expansion 的工艺检查时，可以直接用[主工程复查命令](../../../docs/validation.md#主工程复查命令)。以下 PowerShell 命令在仓库根目录依次执行，安装路径不同请先修改 `$bin`。
 
-**Expansion B4-S 主板与布线副本使用 [KiCad 10.0.8 复查步骤](../../../docs/validation.md#2026-12-18-expansion-b4-s-压缩布局与正面丝印)。** `verify_split.py` 仍假设 B1 的 Core 插槽、J8/J9 和 C3。下文涉及 Expansion 的跨板、旧 PCB 和导出命令仅适用于历史工程，不能用于判定 B4-S 或生成当前板的采购表。
+**检查脚本会写入网表、CSV 和 JSON。** 请在副本中检查。手工修改过的工程不要重跑生成器，也不要在原板保存重填铜结果。
 
 ## 准备独立副本
+
+以下命令导出 Git **暂存区**。在刚克隆的仓库中，暂存区与 HEAD 一致。本地尚未暂存的修改和未跟踪文件不会包含在内，先用 `git status` 检查范围。临时克隆给需要读取提交号的脚本提供 Git 元数据。Motor 的接线端子 STEP 路径较长，请使用短的临时目录。这里的 `core.longpaths` 只对本次导出有效。
 
 ```powershell
 $bin = 'C:/Program Files/KiCad/10.0/bin'
 $cli = Join-Path $bin 'kicad-cli.exe'
 $py = Join-Path $bin 'python.exe'
 git --version
+git status --short
+git rev-parse HEAD
 & $cli version
 & $py --version
-$tmp = Join-Path $env:TEMP ('Coral-C5-' + [guid]::NewGuid().ToString('N'))
+$tmp = Join-Path $env:TEMP ('C5-' + [guid]::NewGuid().ToString('N').Substring(0,10))
 git clone --quiet --local --no-checkout . $tmp
 if ($LASTEXITCODE) { throw '无法建立临时仓库' }
-Copy-Item -LiteralPath 'Hardware' -Destination (Join-Path $tmp 'Hardware') -Recurse
+$prefix = $tmp.Replace('\','/') + '/'
+git -c core.longpaths=true checkout-index --all "--prefix=$prefix"
+if ($LASTEXITCODE) { throw '暂存区导出失败' }
 Push-Location -LiteralPath $tmp
 ```
-
-检查脚本会读取 Git 提交号。临时克隆提供提交信息，复制的目录还包含原工作区未提交的设计改动。记录检查日期、源提交和改动范围。
 
 ## 导出新网表并运行 ERC、DRC
 
@@ -28,18 +32,23 @@ Push-Location -LiteralPath $tmp
 foreach ($name in 'Core','Expansion','Motor') {
     $dir = "Hardware/CoralC5-$name"
     $base = "$dir/CoralC5-$name"
+    Get-FileHash "$base.kicad_pcb" -Algorithm SHA256
     & $cli sch export netlist --format kicadxml -o "$dir/docs/netlist.xml" "$base.kicad_sch"
     if ($LASTEXITCODE) { throw "$name 网表导出失败" }
-    & $cli sch erc --format json --exit-code-violations -o "$dir/docs/erc.json" "$base.kicad_sch"
+    & $cli sch erc --format json --severity-all --exit-code-violations -o "$dir/docs/erc.json" "$base.kicad_sch"
     "$name ERC $LASTEXITCODE"
     if ($LASTEXITCODE -notin 0,5) { throw "$name ERC 执行失败" }
-    & $cli pcb drc --schematic-parity --refill-zones --format json --exit-code-violations -o "$dir/docs/drc.json" "$base.kicad_pcb"
-    "$name DRC $LASTEXITCODE"
-    if ($LASTEXITCODE -notin 0,5) { throw "$name DRC 执行失败" }
+    $opts = @('--schematic-parity','--severity-all','--all-track-errors','--format','json','--exit-code-violations')
+    & $cli pcb drc @opts -o "$dir/docs/drc-saved.json" "$base.kicad_pcb"
+    "$name DRC saved $LASTEXITCODE"
+    if ($LASTEXITCODE -notin 0,5) { throw "$name 已存铜区 DRC 执行失败" }
+    & $cli pcb drc @opts --refill-zones -o "$dir/docs/drc.json" "$base.kicad_pcb"
+    "$name DRC refill $LASTEXITCODE"
+    if ($LASTEXITCODE -notin 0,5) { throw "$name 重填铜区 DRC 执行失败" }
 }
 ```
 
-本次返回 5 的命令检出了违规。继续收集其余检查结果，保留失败。分别读取 DRC 的 `violations`、`unconnected_items` 和 `schematic_parity`。命令没有使用 `--save-board`。
+退出码 5 表示检出违规。上面的循环保留报错并继续检查其他板。分别查看 DRC 的 `violations`、`unconnected_items` 和 `schematic_parity`。未使用 `--save-board`，重填铜只在内存中进行。
 
 ## 核对接口、资源和 PCB 关联
 
@@ -54,15 +63,15 @@ Copy-Item -LiteralPath 'Hardware/CoralC5-Core/docs/netlist.xml' -Destination "$m
 "Motor 关联 $LASTEXITCODE"
 & $py "$m/tools/verify_3d_models.py" --output "$m/docs/models.json"
 "Motor 模型 $LASTEXITCODE"
-& $py Hardware/Shared/design_tools/verify_split.py
-"Core 与 Expansion $LASTEXITCODE"
 Pop-Location
 $tmp
 ```
 
+**历史脚本** [verify_split.py](verify_split.py) 假设旧版 Expansion B1 的 J8/J9 和 C3，且会重写两板 BOM。上面的命令跳过它。B4-S 应使用当前网表、[98 触点表](../interface.csv)和[排针表](../../CoralC5-Expansion/docs/header_pinout.csv)复核。
+
 | 工具 | 核对范围 |
 | --- | --- |
-| [verify_split.py](verify_split.py) | Core 和 Expansion 的编号焊盘、98 触点、84 路 GPIO、排针、USB 电阻与本地资源。读取 [legacy_baseline.json](../legacy_baseline.json)，重写这两板的 BOM 和检查报告 |
+| [verify_split.py](verify_split.py) | 历史 Core 和 Expansion B1 的编号焊盘、98 触点、84 路 GPIO、排针、USB 电阻与本地资源。读取 [legacy_baseline.json](../legacy_baseline.json)，重写这两板的 BOM 和检查报告 |
 | [verify_schematic.py](../../CoralC5-Motor/tools/verify_schematic.py) | 调用 [verify_layout_pinplan.py](../../CoralC5-Motor/tools/verify_layout_pinplan.py)，比较 Motor 电路、规划基线、器件库与原生网表。旧 PDF 检查只核验快照 |
 | [verify_functional_pinout.py](../../CoralC5-Motor/tools/verify_functional_pinout.py) | 对照 Core、Motor 两份新网表和 ST 引脚资料，重写功能 CSV 和检查报告 |
 | [verify_pcb_sync.py](../../CoralC5-Motor/tools/verify_pcb_sync.py) | 按层次路径与符号 UUID 查找封装，检查关联和焊盘网络。报告保存在副本的 `docs/sync.json` |

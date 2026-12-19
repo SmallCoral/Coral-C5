@@ -6,10 +6,10 @@
 	(paper "A3")
 	(title_block
 		(title "百兆以太网")
-		(date "2026-12-13")
-		(rev "B3")
+		(date "2026-12-19")
+		(rev "B4-S")
 		(company "CoralC5-Expansion")
-		(comment 1 "独立主板，原理图设计，未同步电路板")
+		(comment 1 "X4 为 25 MHz，待验证起振和 RMII 时序。")
 	)
 	(lib_symbols
 		(symbol "DevBoard:Device__C"
@@ -1110,7 +1110,7 @@
 					)
 				)
 			)
-			(property "Footprint" "DevBoard:Package_DFN_QFN__QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
+			(property "Footprint" "DevBoard:LAN8742A_VQFN24_4x4_EP2.6_MaskWeb"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1939,6 +1939,17 @@
 		)
 		(uuid "74c82b5d-3f4e-5ca3-8f28-5e9c2b155ba2")
 	)
+	(text "X4 选用晶技 7M25000083（C337197）。C66、C68 采用 C0G，10 pF 为试装值，需实测频偏。"
+		(exclude_from_sim no)
+		(at 17 276 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left top)
+		)
+		(uuid "5958ae4a-8582-57a7-9cb4-7f5cbf96102f")
+	)
 	(text "百兆收发器、配置电阻与网络接口"
 		(exclude_from_sim no)
 		(at 18.24 16.47 0)
@@ -2537,13 +2548,25 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 177.8) (xy 146.05 177.8)
+			(xy 58.42 177.8)
+			(xy 120.65 177.8)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "4526fc6d-b354-5944-aa80-bb50bd61c62e")
+	)
+	(wire
+		(pts
+			(xy 128.27 177.8)
+			(xy 146.05 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5a456bd-52bd-5a47-8d47-6338a6b5eadd")
 	)
 	(wire
 		(pts
@@ -6714,7 +6737,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "5.6p"
+		(property "Value" "10p"
 			(at 64.77 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6747,7 +6770,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10 pF C0G/NP0, 0603, matched crystal load, initial value subject to board tuning"
 			(at 68.58 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -6794,7 +6817,7 @@
 				)
 			)
 		)
-		(property "Value" "25MHz"
+		(property "Value" "25MHz / 8pF"
 			(at 83.82 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6804,7 +6827,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DevBoard:Crystal__Crystal_SMD_2016-4Pin_2.0x1.6mm"
+		(property "Footprint" "DevBoard:Crystal__TXC_7M_3225-4Pin_3.2x2.5mm"
 			(at 83.82 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -6815,7 +6838,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20240312/35D13D5A102BE2B3CD5F5A63621F19A4.pdf"
 			(at 83.82 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -6826,7 +6849,29 @@
 				)
 			)
 		)
-		(property "Description" "Four pin crystal, GND on pins 2 and 4"
+		(property "Description" "TXC 7M25000083, 25 MHz, CL 8 pF, 1/3 crystal, 2/4 case GND, LCSC C337197"
+			(at 83.82 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "MPN" "7M25000083"
+			(at 83.82 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "LCSC" "C337197"
 			(at 83.82 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -6853,6 +6898,85 @@
 			(project "CoralC5-Expansion"
 				(path "/31672fb3-2283-55e8-8ba0-9720622e3890/981738cf-99d0-57a7-bd2b-5752007b71e1"
 					(reference "X4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "DevBoard:Device__R")
+		(at 124.46 177.8 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1687e199-bd18-5da3-8b32-0178583cdf5b")
+		(property "Reference" "R144"
+			(at 124.46 172.72 270)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+			)
+		)
+		(property "Value" "499R / 0.1%"
+			(at 124.46 175.26 270)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Footprint" "DevBoard:Resistor_SMD__R_0603_1608Metric"
+			(at 124.46 177.8 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 177.8 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Description" "LAN8742A XTAL2 series resistor, 499 ohm 0.1%, DS00001989A Fig. 5-8"
+			(at 124.46 177.8 270)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "81606c76-6c14-55a3-b1fb-77a8a8ec412c")
+		)
+		(pin "2"
+			(uuid "11da585c-5ce6-57f0-b22c-1f969a421210")
+		)
+		(instances
+			(project "CoralC5-Expansion"
+				(path "/31672fb3-2283-55e8-8ba0-9720622e3890/981738cf-99d0-57a7-bd2b-5752007b71e1"
+					(reference "R144")
 					(unit 1)
 				)
 			)
@@ -6961,7 +7085,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5.6p"
+		(property "Value" "10p"
 			(at 102.87 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6994,7 +7118,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" "10 pF C0G/NP0, 0603, matched crystal load, initial value subject to board tuning"
 			(at 99.06 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -7608,7 +7732,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DevBoard:Package_DFN_QFN__QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm"
+		(property "Footprint" "DevBoard:LAN8742A_VQFN24_4x4_EP2.6_MaskWeb"
 			(at 179.07 93.98 0)
 			(hide yes)
 			(show_name no)

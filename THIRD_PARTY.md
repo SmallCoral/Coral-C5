@@ -23,6 +23,8 @@ Expansion B2、B3 的 ESP32-S3-WROOM-1 和 1U 封装与 STEP 取自 [Espressif K
 
 B4-S 的 [ESP32-S3 板边封装](Hardware/CoralC5-Expansion/ModuleInput.pretty/ESP32-S3-WROOM-1_Edge.kicad_mod)沿用上述 Espressif 库资源。SW6 的 [STEP](Hardware/CoralC5-Expansion/Models/DEALON_SS-12D10-G5_PackageReference_C2998777.step) 与 [Motor 的同名参考模型](Hardware/CoralC5-Motor/Models/DEALON_SS-12D10-G5_PackageReference_C2998777.step)相同。它只用于检查占位，不能据此确定实物尺寸。J2 和 RJ45 使用本地简化外形。
 
+B4-S 的 [TI DDA0008B](Hardware/CoralC5-Expansion/Models/TI_DDA0008B_PowerPAD-8.step) 和 [Coilank NR1050](Hardware/CoralC5-Expansion/Models/Coilank_NR1050_10x10x5.1mm.step) 是根据[尺寸图](Hardware/CoralC5-Expansion/docs/LMR14050.md#资料与封装)在本地制作的简化占位模型。X4 使用 [TXC 7M 的建议焊盘](Hardware/CoralC5-Expansion/README.md#x4-以太网晶振)，圆角由本项目添加。[CN13、U20 和 U4 的调整](docs/validation.md#三处本地封装调整)保留了 GCT、ST 和 Microchip 的资料入口。旧版 E-Switch 封装随历史库保留，当前 SW6 使用 SS12D10G5。
+
 B1 的 U4、J3、Y3 以及 SW1 至 SW5 的 `GENERIC_` 模型是通用外形替代，具体限制写在 [双板说明](Hardware/Shared/interface.md) 中。它们不能代替厂家的精确结构模型。分立 LED 使用 KiCad 原模型，按用户现有颜色调整了显示材质，几何尺寸未改。
 
 Streamline 公共符号、板框金手指封装、母座封装及 STEP 来自 [CurrentMakers 官方库](https://github.com/currentmakers/streamline_kicad_libraries/tree/27dc9a9413d3e3f1fc1cdf63371ded3b01293c0f)，保留了 [MIT 许可证](Hardware/Shared/Streamline/LICENSE)，版权归 CurrentMakers，2026。项目对资源作了名称和模型路径本地化，移除未设置的丝印变量，接口符号按 C5A3 实际引脚重新绘制。原始母座封装的 UUID 与几何尺寸保持原样。Expansion B4-S 另存了 [J14 本地封装](Hardware/CoralC5-Expansion/DevBoard.pretty/Streamline_Socket_Core.kicad_mod)，扩大 51 号固定焊盘对定位孔的避让，未改变信号焊盘和孔位。

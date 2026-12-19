@@ -53,13 +53,19 @@ Test-Path build/debug_GCC_STM32C5A3VGT6/STM32C5A3VGT6.elf
 ELF 与 HEX 包含地址信息，BIN 的烧录起始地址为 `0x08000000`。
 `build/` 和编译产物由根目录 `.gitignore` 排除。
 
+### 2026-12-19 构建复核
+
+用 CMake 4.3.1、Ninja 1.13.2 和 Arm GNU GCC 14.3.1 从待提交文件重新构建。17 步全部完成，ELF、HEX 和 6,176 字节的 BIN 均已生成。此次未烧录，也未运行底板测试。[三板复查](../docs/validation.md#三板复查)记录源码基线和工具版本。
+
+### 2026-10-29 构建记录
+
 2026-10-29 在提交 `7312a23` 的临时副本中，使用 CMake 4.4.4、Ninja 1.11.1、Arm GNU GCC 14.3.1 完成配置和全部 17 个构建步骤，生成 ELF。
-本机默认 CMake 3.28.1 的配置尝试因版本不足失败；遇到同一提示，应调整 PATH 或用 `& '实际路径/cmake.exe'` 调用合格版本。
+当时本机默认 CMake 3.28.1 的配置尝试因版本不足失败；遇到同一提示，应调整 PATH 或用 `& '实际路径/cmake.exe'` 调用合格版本。
 本次没有修改工程配置，也没有烧录硬件。
 
 ### 2026-12-13 构建复核
 
-本轮合并仅涉及 Motor 硬件、配套资料与文档。当前固件在临时副本中重新构建，BIN 为 6176 字节，工具及命令见[验证记录](../docs/validation.md#固件与实测边界)。该产物未下载到实板。下面的实板记录只对应当日的 6256 字节版本。
+本轮合并仅涉及 Motor 硬件、配套资料与文档。当前固件在临时副本中重新构建，BIN 为 6176 字节，工具及命令见[验证记录](../docs/validation.md#固件与实测边界)。该产物未下载到实板。下面的实板记录只对应 2026-11-05 的 6256 字节版本。
 
 ### 2026-11-05 USER／LED 示例验证
 
@@ -98,9 +104,9 @@ STM32_Programmer_CLI -c port=USB1 -g 0x08000000
 ## SWD 接线和烧录
 
 先完成[硬件待办](../docs/validation.md)中与所用底板相关的修正。Motor 须另查 [J1 极性勘误](../Hardware/CoralC5-Motor/docs/interfaces.md#电源输入勘误)。
-Expansion B4-S 通过 J14 接入 Core，调试器接 [CN4 四针 SWD 座](../Hardware/CoralC5-Expansion/README.md#cn4-调试口)。CN4 不带 NRST，复位可使用 SW2。底板仍有未连接和间距错误，尚未验证通过 CN4 烧录。
+Expansion B4-S 通过 J14 接入 Core，调试器接 [CN4 四针 SWD 座](../Hardware/CoralC5-Expansion/README.md#cn4-调试口)。CN4 不带 NRST，复位可使用 SW2。[三板复查](../docs/validation.md#三板复查)中 B4-S 的 DRC 和未连接均为 0。尚未在实板上通过 CN4 验证烧录。
 
-以下四针表适用于 Motor J8 和历史 Expansion B1/B2 的 J12，均为 XH 2.50 mm。按焊盘编号接线。
+以下针序适用于 Expansion B4-S 的 CN4、Motor 的 J8 和历史 Expansion B1/B2 的 J12。三者均为 XH 2.50 mm，按焊盘编号接线。
 
 | 针号 | 板端网络 | 调试器端 |
 | --- | --- | --- |
@@ -120,13 +126,13 @@ Core 无独立四针座，单独调试需按 [触点表](../Hardware/Shared/inte
 STM32_Programmer_CLI -c port=SWD -w build/debug_GCC_STM32C5A3VGT6/STM32C5A3VGT6.elf -v -rst
 ```
 
-本次仅用 STM32CubeProgrammer 2.22.0 的 `--help` 核对了 `port=SWD`、ELF 下载、`-v` 和 `-rst` 参数，未连接调试器，**烧录与运行步骤尚未实机验证**。
+此前仅用 STM32CubeProgrammer 2.22.0 的 `--help` 核对了 `port=SWD`、ELF 下载、`-v` 和 `-rst` 参数，未连接调试器，**烧录与运行步骤尚未实机验证**。
 成功下载并正常启动后，使用 Core 上的 USER 按钮切换红色 D4。
 固件没有 USB DFU、USB CDC 或其他 USB 应用实现；芯片 ROM 的 USB DFU 下载功能独立于本应用。
 
 ## 接入外设前
 
-Expansion B4-S 使用 Core 的主控和 24 MHz HSE。Core 自带的 USER 键接 PD2。底板另有 USER 键，[主板](../Hardware/CoralC5-Expansion/README.md#板载接口)默认接 PC8，[布线副本](../Hardware/CoralC5-Expansion-Modules/README.md#引脚与外设)默认接 PB8。两版外设分配不同，Core 的固件验证不覆盖底板。
+Expansion B4-S 通过 J14 接入 Core。24 MHz HSE 位于 Core，当前固件使用内部 HSI。Core 的 USER 键接 PD2。[底板 USER 键](../Hardware/CoralC5-Expansion/README.md#板载接口)默认经 R50 接 PB8，R57 为 PC13 选装位。Core 固件验证不覆盖底板外设。
 Motor M2.8P2 的轮驱动、编码器、显示、灰度和串口分配查 [39 路功能表](../Hardware/CoralC5-Motor/docs/functional-pinout.csv)。查线束方向、轮驱动使能和模块供电请看[板端接口](../Hardware/CoralC5-Motor/docs/interfaces.md)。
 两种方案复用部分 GPIO，目前未实现自动识别或分别配置。
 

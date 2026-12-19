@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "双排扩展接口")
-		(date "2026-12-18")
-		(rev "B4")
+		(date "2026-12-19")
+		(rev "B4-S")
 		(company "CoralC5-Expansion")
 		(comment 1 "Core 直插底板 • 工程验证中，禁止投板")
 	)

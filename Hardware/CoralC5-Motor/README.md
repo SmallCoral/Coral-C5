@@ -13,13 +13,13 @@
 | 编写驱动前查信号 | [39 路功能分配](docs/functional-pinout.csv) · [Core 98 触点表](../Shared/interface.csv) |
 | 核对元件 | [设计 BOM 草表](docs/BOM.csv) · [采购快照及替代件限制](docs/bom/README.md) |
 | 查封装和模型 | [模型来源](Models/README.md) · [厂家资料](docs/sources/README.md) · [第三方声明](../../THIRD_PARTY.md) |
-| 复核设计 | [当前验证结果](../../docs/validation.md#motor-m28p2) · [临时副本检查步骤](../Shared/design_tools/README.md) |
+| 复核设计 | [当前验证结果](../../docs/validation.md#三板复查) · [合并时的问题清单](../../docs/validation.md#motor-m28p2) · [临时副本检查步骤](../Shared/design_tools/README.md) |
 
 ## 当前状态
 
 2026-12-13 合并自 `c5-car` 的 `ba8ea08`。主原理图和 9 个子页共 142 个实体位号、184 个网络。PCB 中有 146 个封装、753 段走线和 878 个过孔。保留原工程的位号、UUID、布局和布线。
 
-原生 ERC 无报项，未连接项为 0。**DRC 和原理图一致性检查仍有问题**，包括器件外框重叠、J14 固定焊盘孔距、丝印和安装孔 H1 重号。更新 PCB 前先核对安装孔的归属，避免自动同步误改手工布局。
+2026-12-19 用 KiCad 10.0.8 复查，ERC 无报项，未连接项为 0。**DRC 和原理图一致性检查仍有问题**，包括器件外框重叠、J14 固定焊盘孔距、丝印和安装孔 H1 重号。更新 PCB 前先核对安装孔的归属，避免自动同步误改手工布局。
 
 [本仓库的应用](../../Firmware/README.md) 只演示按键和 LED。来源项目记录过实车联调，其整车固件、车轮方向映射和灰度线束顺序不能直接套用于另一台车。
 

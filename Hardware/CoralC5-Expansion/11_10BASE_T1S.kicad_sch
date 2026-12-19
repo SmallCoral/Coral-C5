@@ -6,10 +6,10 @@
 	(paper "A3")
 	(title_block
 		(title "单对以太网")
-		(date "2026-12-13")
-		(rev "B3")
+		(date "2026-12-19")
+		(rev "B4-S")
 		(company "CoralC5-Expansion")
-		(comment 1 "独立主板，原理图设计，未同步电路板")
+		(comment 1 "双层底板，待验证回流路径和信号完整性。")
 	)
 	(lib_symbols
 		(symbol "DevBoard:B3_PinHeader_1x2_2_54_10u"
@@ -1647,7 +1647,7 @@
 		)
 		(uuid "a169c0d8-5af3-5b1e-bb51-96c2d690799d")
 	)
-	(text "主控通过 SPI2 访问独立控制器。时钟不超过 25 MHz。"
+	(text "主控通过 SPI3 访问独立控制器。时钟不超过 25 MHz。"
 		(exclude_from_sim no)
 		(at 17 263 0)
 		(effects
@@ -3614,7 +3614,7 @@
 			)
 		)
 	)
-	(hierarchical_label "PC2"
+	(hierarchical_label "PC11"
 		(shape bidirectional)
 		(at 33.02 72.39 180)
 		(effects
@@ -3625,7 +3625,7 @@
 		)
 		(uuid "022230d6-1c4b-5704-9281-3ff0de01e0c3")
 	)
-	(hierarchical_label "PB2"
+	(hierarchical_label "PC10"
 		(shape bidirectional)
 		(at 33.02 57.15 180)
 		(effects
@@ -3647,7 +3647,7 @@
 		)
 		(uuid "3aca1d56-767c-59ec-b3af-b73f582792ab")
 	)
-	(hierarchical_label "PC3"
+	(hierarchical_label "PC12"
 		(shape bidirectional)
 		(at 33.02 64.77 180)
 		(effects
@@ -3658,7 +3658,7 @@
 		)
 		(uuid "76835bc2-a7a6-5c78-abc4-e291d9c61cea")
 	)
-	(hierarchical_label "PD11"
+	(hierarchical_label "PD3"
 		(shape bidirectional)
 		(at 33.02 87.63 180)
 		(effects
@@ -3680,7 +3680,7 @@
 		)
 		(uuid "d126f6c2-00e6-5f14-8cec-152ad79a42de")
 	)
-	(hierarchical_label "PD12"
+	(hierarchical_label "PD4"
 		(shape bidirectional)
 		(at 33.02 95.25 180)
 		(effects
@@ -3691,7 +3691,7 @@
 		)
 		(uuid "de91463c-5dfb-5f4e-bce6-1911dc05a389")
 	)
-	(hierarchical_label "PD10"
+	(hierarchical_label "PD0"
 		(shape bidirectional)
 		(at 33.02 80.01 180)
 		(effects

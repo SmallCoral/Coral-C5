@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Core 金手指接口")
-		(date "2026-12-18")
-		(rev "B4")
+		(date "2026-12-19")
+		(rev "B4-S")
 		(company "CoralC5-Expansion")
 		(comment 1 "Core 直插底板 • 工程验证中，禁止投板")
 	)
@@ -4229,7 +4229,7 @@
 		)
 		(uuid "5207ea5b-704b-5e80-8244-d80b1490d427")
 	)
-	(global_label "PB5"
+	(hierarchical_label "PB5"
 		(shape bidirectional)
 		(at 179.07 57.15 180)
 		(effects
@@ -4238,18 +4238,7 @@
 			)
 			(justify right)
 		)
-		(uuid "23a0c64c-e1bd-533d-82c2-740dd299f23f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 179.07 57.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(uuid "4e09821e-01c1-5b32-9627-5f314afe0280")
 	)
 	(wire
 		(pts
@@ -4262,7 +4251,7 @@
 		)
 		(uuid "22d375ec-fbdd-56b0-bd77-67fd12b9c9d4")
 	)
-	(global_label "PB4"
+	(hierarchical_label "PB4"
 		(shape bidirectional)
 		(at 179.07 62.23 180)
 		(effects
@@ -4271,18 +4260,7 @@
 			)
 			(justify right)
 		)
-		(uuid "e1dc7150-22c0-546d-ab33-73c916803480")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 179.07 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(uuid "7990a9dd-dfb4-5bdf-ad96-0f3feecb869e")
 	)
 	(wire
 		(pts
@@ -4581,9 +4559,27 @@
 		)
 		(uuid "ab79da23-ffcb-55d8-849d-352458b3a88f")
 	)
-	(no_connect
-		(at 186.69 128.27)
-		(uuid "85f46307-0fb1-516e-9a54-6ab942c24f0b")
+	(wire
+		(pts
+			(xy 186.69 128.27)
+			(xy 179.07 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c165e55-af25-50fb-9cdd-b854b0d4e5a9")
+	)
+	(hierarchical_label "PA15"
+		(shape bidirectional)
+		(at 179.07 128.27 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "310b0f26-4a0d-5ad4-94cf-db5b44438a69")
 	)
 	(wire
 		(pts
@@ -4805,7 +4801,7 @@
 		)
 		(uuid "16287ff7-2915-5bfa-99e1-d70158c37e5c")
 	)
-	(hierarchical_label "PD12"
+	(global_label "PD12"
 		(shape bidirectional)
 		(at 250.19 52.07 0)
 		(effects
@@ -4814,7 +4810,18 @@
 			)
 			(justify left)
 		)
-		(uuid "c62a651c-f8a6-503f-ab5f-0293b38eb0ff")
+		(uuid "76f44f06-6af4-53a1-a6a6-c02b07351a5f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 250.19 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(wire
 		(pts
@@ -4893,7 +4900,7 @@
 		)
 		(uuid "18d61c32-bb21-5db7-b3f7-7a0aa5fad1c7")
 	)
-	(hierarchical_label "PD15"
+	(global_label "PD15"
 		(shape bidirectional)
 		(at 250.19 67.31 0)
 		(effects
@@ -4902,7 +4909,18 @@
 			)
 			(justify left)
 		)
-		(uuid "324e545a-ed2a-58b2-8e67-21a9af5a151d")
+		(uuid "e0d9a3ab-7620-51e6-ba14-7bafcd50047e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 250.19 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(wire
 		(pts
@@ -4959,7 +4977,7 @@
 		)
 		(uuid "09f8daa8-2fad-583d-91fe-8b2423073ce5")
 	)
-	(hierarchical_label "PC8"
+	(global_label "PC8"
 		(shape bidirectional)
 		(at 250.19 82.55 0)
 		(effects
@@ -4968,7 +4986,18 @@
 			)
 			(justify left)
 		)
-		(uuid "49af5f4f-9fd1-5205-850b-36810aeebda3")
+		(uuid "0268fd09-4490-5827-bc48-572042466eeb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 250.19 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 	)
 	(wire
 		(pts
@@ -5080,7 +5109,7 @@
 		)
 		(uuid "9bd61367-6625-500c-bb2f-982c1db07ebf")
 	)
-	(global_label "PA10"
+	(hierarchical_label "PA10"
 		(shape bidirectional)
 		(at 250.19 102.87 0)
 		(effects
@@ -5089,18 +5118,7 @@
 			)
 			(justify left)
 		)
-		(uuid "cbf4f124-d798-5036-9123-33d275ec0ab6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 250.19 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(uuid "02087a08-5aca-5820-a67e-d4b722c755ae")
 	)
 	(wire
 		(pts

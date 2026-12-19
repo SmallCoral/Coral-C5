@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "通用串行总线与调试")
-		(date "2026-12-18")
-		(rev "B4")
+		(date "2026-12-19")
+		(rev "B4-S")
 		(company "CoralC5-Expansion")
 		(comment 1 "Core 直插底板 • 工程验证中，禁止投板")
 	)
@@ -1206,7 +1206,7 @@
 					)
 				)
 			)
-			(property "Description" "J-Link adapter SWD, JST XH 4P vertical, 2.50 mm. VREF senses VDD_MCU after JP5."
+			(property "Description" "J-Link adapter SWD, JST XH 4P vertical, 2.50 mm. VREF senses Core VDD_MCU through J14 pins A47/B47."
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1833,7 +1833,7 @@
 					)
 				)
 			)
-			(property "Footprint" "DevBoard:Package_TO_SOT_SMD__TSOT-23-8"
+			(property "Footprint" "DevBoard:STEF05S_TSOT23_8_P0.65_Land0.44"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3362,7 +3362,7 @@
 		)
 		(uuid "d20ca122-edca-5770-ba82-3ec2e8c2cbff")
 	)
-	(hierarchical_label "PE15"
+	(hierarchical_label "PA15"
 		(shape bidirectional)
 		(at 270.51 53.34 0)
 		(effects
@@ -3829,7 +3829,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DevBoard:Connector_USB__USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
+		(property "Footprint" "DevBoard:USB4105_16P_GND_Relief"
 			(at 48.26 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -4523,7 +4523,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DevBoard:Package_TO_SOT_SMD__TSOT-23-8"
+		(property "Footprint" "DevBoard:STEF05S_TSOT23_8_P0.65_Land0.44"
 			(at 196.85 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -4723,7 +4723,7 @@
 				)
 			)
 		)
-		(property "Description" "J-Link adapter SWD, JST XH 4P vertical, 2.50 mm. VREF senses VDD_MCU after JP5."
+		(property "Description" "J-Link adapter SWD, JST XH 4P vertical, 2.50 mm. VREF senses Core VDD_MCU through J14 pins A47/B47."
 			(at 100.33 109.22 0)
 			(hide yes)
 			(show_name no)

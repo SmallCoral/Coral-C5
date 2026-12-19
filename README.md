@@ -1,29 +1,30 @@
 # Coral-C5
 
-Coral-C5 使用 STM32C5A3VGT6 核心板。Core 可插入 Expansion B4 实验底板或 Motor 小车底板。两者都使用自定义 C5-EDGE-3 插槽。
+Coral-C5 用一块 STM32C5A3VGT6 核心板搭配两种底板。Core B1 可独立运行按键与 LED 示例，插入 Expansion B4-S 可开发网络、存储和总线应用，插入 Motor M2.8P2 可开发小车控制。J13 与 J14 采用自定义 C5-EDGE-3 针序，**禁止插入计算机 PCIe 插槽**。
 
-**Motor 上电前请先看 [J1 极性勘误](Hardware/CoralC5-Motor/docs/interfaces.md#电源输入勘误)。** 来源工程记录了 XT60 输入正负极画反，本仓库保留原设计。实际极性核清前请勿接电。
+> **Motor 暂勿上电。** 来源工程记录了 XT60 输入正负极画反。核清实物前请先看 [J1 极性勘误](Hardware/CoralC5-Motor/docs/interfaces.md#电源输入勘误)。Expansion 旧版 B1 也请勿接 12 V。
 
-![Core B1 的 KiCad 设计渲染图](Hardware/CoralC5-Core/docs/placement_top.png)
+| [Core B1](Hardware/CoralC5-Core/README.md) | [Expansion B4-S](Hardware/CoralC5-Expansion/README.md) | [Motor M2.8P2](Hardware/CoralC5-Motor/README.md) |
+| :---: | :---: | :---: |
+| [![Core 元件面](Hardware/CoralC5-Core/docs/placement_top.png)](Hardware/CoralC5-Core/docs/placement_top.png) | [![Expansion 完成布线后的元件面](Hardware/CoralC5-Expansion/docs/layout-b4s/front.png)](Hardware/CoralC5-Expansion/docs/layout-b4s/front.png) | [![Motor 模型快照，2026-11-09](Hardware/CoralC5-Motor/docs/3d-models-2026-11-09-top.png)](Hardware/CoralC5-Motor/docs/3d-models-2026-11-09-top.png) |
 
-## 选择工程
+## 打开工程
 
-用 KiCad 10 打开下表中的工程，保留所在目录的库表、符号、封装、模型和设计规则。三套工程合计 26 页原理图。PDF 和渲染图是导出快照，编辑及核对连接时以 KiCad 源文件为准。
+请用 KiCad 10 打开对应的 `.kicad_pro`，保留同目录的库表、符号、封装、模型和规则。**Expansion 已合并为一个主工程**。编辑和接线请用当前源文件，旧版 PDF、BOM 与 [Modules 图集](Hardware/CoralC5-Expansion/docs/modules-history/README.md)仅供追溯。
 
-| 工程 | 主要内容 | 工作区复核 |
+| KiCad 工程 | 硬件 | [2026-12-19 静态检查](docs/validation.md#三板复查) |
 | --- | --- | --- |
-| [Core B1](Hardware/CoralC5-Core/CoralC5-Core.kicad_pro) · [说明](Hardware/CoralC5-Core/README.md) | 最小系统、USB-C、按键和 LED，4 页 | ERC、DRC 无报项，VCAP 电容选料待复核 |
-| [Expansion B4-S](Hardware/CoralC5-Expansion/CoralC5-Expansion.kicad_pro) · [说明](Hardware/CoralC5-Expansion/README.md) | J14 插槽、两组双排针、双网口、ESP32-S3、microSD、USB、CAN FD、LIN，12 页 | ERC 无报项。[双层布线副本](Hardware/CoralC5-Expansion-Modules/README.md)待补地。两板均为 82 × 82 mm，主板仅有电源和 USB 局部走线。两板各有 8 个间距错误，禁止投板。旧 B1 禁接 12 V |
-| [Motor M2.8P2](Hardware/CoralC5-Motor/CoralC5-Motor.kicad_pro) · [说明](Hardware/CoralC5-Motor/README.md) | 双轮驱动、编码器、灰度、显示、蓝牙、步进和视觉模块接口，10 页 | 已布线，ERC 无报项，DRC 有 17 个错误、6 个警告，另有 6 个一致性警告 |
+| [Core B1](Hardware/CoralC5-Core/CoralC5-Core.kicad_pro) | 4 页，最小系统、USB-C、按键和 LED | ERC、DRC 均为 0。C7 的耐压和 ESR 待复核 |
+| [Expansion B4-S](Hardware/CoralC5-Expansion/CoralC5-Expansion.kicad_pro) | 12 页，90 × 82 mm 双层板。双网口、ESP32-S3、microSD、USB、CAN FD 和 LIN | ERC、DRC、未连接和一致性差异均为 0。[双级电源](Hardware/CoralC5-Expansion/docs/LMR14050.md)与[布线和铺铜](Hardware/CoralC5-Expansion/README.md#pcb-布局与走线)已合入。投板前复核 U4 阻焊与装配工艺 |
+| [Motor M2.8P2](Hardware/CoralC5-Motor/CoralC5-Motor.kicad_pro) | 10 页，双轮驱动、编码器、灰度、显示、蓝牙、步进和视觉接口 | ERC 为 0。DRC 有 17 个错误、6 个警告，另有 6 个一致性警告 |
 
-[本仓库固件](Firmware/README.md) 演示 USER 按键切换 D4。已有 Core 的 USB DFU 下载和按键实测记录。本次重新构建成功，未烧录。网络、存储和整车控制应用尚未移入本仓库。
+[固件](Firmware/README.md)已重新编译，功能为 **Core USER 按键切换红色 D4**。本次未烧录。网络、无线下载、存储和电机控制仍需开发。
 
 ## 开发入口
 
-- [系统架构](docs/architecture.md) 说明选板、供电与资源复用。金手指沿用 Streamline 机械外形，针序自定义，**禁止插入计算机 PCIe 插槽**。
-- [98 触点表](Hardware/Shared/interface.csv)、[Expansion B4 供电与接口](Hardware/CoralC5-Expansion/README.md#供电预算)和 [Motor 接口表](Hardware/CoralC5-Motor/docs/interfaces.md) 用于核对接线。
-- [验证与待办](docs/validation.md) 列出本次合并来源、失败项和实测边界。[检查命令](Hardware/Shared/design_tools/README.md) 在临时副本中执行。
-- [文档索引](docs/README.md) 收录各板说明、资料和审查记录。开发约定见 [AGENTS.md](AGENTS.md)。
+- **接线**　[系统架构](docs/architecture.md) · [Core 98 触点](Hardware/Shared/interface.csv) · [Expansion 76 针](Hardware/CoralC5-Expansion/docs/header_pinout.csv) · [Motor 接口](Hardware/CoralC5-Motor/docs/interfaces.md)
+- **查看底板**　[供电与跳帽](Hardware/CoralC5-Expansion/README.md#两档电源选择) · [实际走线](Hardware/CoralC5-Expansion/docs/layout-b4s/traces.png) · [双面地铜](Hardware/CoralC5-Expansion/docs/layout-b4s/ground.png) · [缝合孔分布](Hardware/CoralC5-Expansion/docs/layout-b4s/stitching.png)
+- **复查与维护**　[验证与待办](docs/validation.md) · [检查命令](Hardware/Shared/design_tools/README.md) · [文档索引](docs/README.md) · [开发约定](AGENTS.md)
 
 ## 资源与许可
 

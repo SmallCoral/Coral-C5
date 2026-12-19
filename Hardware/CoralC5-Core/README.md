@@ -1,6 +1,6 @@
 # CoralC5-Core
 
-用 KiCad 10 打开 CoralC5-Core.kicad_pro。本板保留 STM32C5A3VGT6 最小系统、24MHz HSE 晶体、独立 3.3V 降压、USB-C、复位与 BOOT、用户按键和两颗 LED，通过 J13 金手指接入 [Motor](../CoralC5-Motor/README.md) 或 [Expansion B4-S](../CoralC5-Expansion/README.md) 的 J14 插槽。Expansion 仍有[间距和接地待办](../../docs/validation.md)，尚未试插或通电。使用 Motor 前先核对 [J1 输入极性勘误](../CoralC5-Motor/docs/interfaces.md#电源输入勘误)。
+用 KiCad 10 打开 [Core 工程](CoralC5-Core.kicad_pro)。本板保留 STM32C5A3VGT6 最小系统、24MHz HSE 晶体、独立 3.3V 降压、USB-C、复位与 BOOT、用户按键和两颗 LED，通过 J13 金手指接入 [Motor](../CoralC5-Motor/README.md) 或 [Expansion B4-S](../CoralC5-Expansion/README.md) 的 J14 插槽。Expansion 已完成双层布线和铺地，插合、供电与外设联调仍待验证。三板状态见[最新复查](../../docs/validation.md#三板复查)。使用 Motor 前先核对 [J1 输入极性勘误](../CoralC5-Motor/docs/interfaces.md#电源输入勘误)。
 
 正面丝印已补上 RESET、BOOT0 和 USER，用户按键接 PD2。左侧空白处放了从 Coral-Wave 沿用的珊瑚 Logo，下方署名 Designed by SmallCoral。图案转换成 11mm 单色轮廓，封装和来源放在 [Logo 说明](../Shared/branding/README.md)，可在 KiCad 中整组移动。
 
@@ -12,7 +12,7 @@
 
 照片中的 H562 使用 AMS1117，我们保留 AP63203 与电感，电源区按降压回路集中摆放。D3 是黄绿色电源灯，D4 是红色用户灯，PE3 高电平点亮。SW1、SW2、SW5 已统一改为两脚 3×6×2.5 贴片款，按 SD-1107 图纸绘制，实际本体 6.1×3.6mm，需与现有按键脚距核对。照片用于估计功能区域，具体走线和晶体回路仍需后续布局布线时复核。
 
-四线 XH SWD 座位于 Motor J8，顺序为 3V3／VTref、SWDIO、SWCLK、GND。当前保存的 Core 已移除 TP1 至 TP4，单独调试需从金手指或对应网络接线。BOOT0 保留 C5A3 的 PH2。Y2 及 C19、C20 已移除，当前没有外部 LSE 晶体。R45 至 R48 也已从原理图和 PCB 删除，PC14、PC15 直接连接 A16、A15；PH0、PH1 仅接 HSE，A14、A13 标为不连接。C5-EDGE-3 为自定义电气针序，除这两个空位外，信号顺序沿用 MCU 当前摆放对应的正面 B 排和背面 A 排。须配套使用相同触点定义的底板，详见[共享接口](../Shared/interface.md)。
+四线 XH SWD 座位于 [Expansion CN4](../CoralC5-Expansion/README.md#cn4-调试口) 或 Motor J8，顺序为 3V3／VTref、SWDIO、SWCLK、GND。当前保存的 Core 已移除 TP1 至 TP4，单独调试需从金手指或对应网络接线。BOOT0 保留 C5A3 的 PH2。Y2 及 C19、C20 已移除，当前没有外部 LSE 晶体。R45 至 R48 也已从原理图和 PCB 删除，PC14、PC15 直接连接 A16、A15；PH0、PH1 仅接 HSE，A14、A13 标为不连接。C5-EDGE-3 为自定义电气针序，除这两个空位外，信号顺序沿用 MCU 当前摆放对应的正面 B 排和背面 A 排。须配套使用相同触点定义的底板，详见[共享接口](../Shared/interface.md)。
 
 本板有四页原理图，见 [电路 PDF](docs/CoralC5-Core_Schematic.pdf)，元件清单在 [BOM.csv](docs/BOM.csv)。42 个采购位号均绑定本地模型，三个开关模型为标明来源的通用外形；J13 金手指属于板本身。JP1 已移除，USB_VBUS 直接接 D2 阳极，D2 保留反灌隔离；USB 供电仍仅用于低负载调试。
 
@@ -22,7 +22,7 @@
 
 ## 历史复查
 
-最新三板结果见[验证与待办](../../docs/validation.md)。
+最新三板结果见[验证与待办](../../docs/validation.md#三板复查)。以下数据和快照仅对应各自的日期。
 
 2026 年 10 月 23 日复查结果为 ERC 0 错误、0 警告，原理图与 PCB 一致性问题为 0，308 个编号焊盘与最新网表一致。双板连通性和资源检查通过 2019 项，无失败项。这些检查不代表制板 DRC 已通过。
 

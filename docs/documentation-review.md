@@ -1,5 +1,21 @@
 # Markdown 文档审查记录
 
+## 2026-12-19 三板工程整理
+
+以 `f5ca5dd937d5492d390881a93baf80d5c73c0d66` 加本地已保存的设计为准。按[固定版本的 docs 支持树](skills.md)、本机 `verify-behavior` 和 `review-loop` 本地审查流程核对。设计结果与命令见[三板复查](validation.md#三板复查)。文档整理没有重新生成 KiCad 工程、固件源文件、BOM 或制造文件。没有应用界面、视频或遥测开发内容。
+
+| 文档 | 本轮更新 |
+| --- | --- |
+| [项目首页](../README.md)、[索引](README.md)、[架构](architecture.md) | 三块板的预览、工程入口、供电边界与风险。区分当前主板、历史设计及实测范围 |
+| [Expansion](../Hardware/CoralC5-Expansion/README.md)、[电源](../Hardware/CoralC5-Expansion/docs/LMR14050.md)、[官方板对照](mb2310b.md) | 汇总双级降压、排针与走线。旧 Modules 说明和图移入 [历史目录](../Hardware/CoralC5-Expansion/docs/modules-history/README.md)，保留[更早的分区图](../Hardware/CoralC5-Expansion/docs/layout-msk/README.md) |
+| [Core](../Hardware/CoralC5-Core/README.md)、[历史复查](../Hardware/CoralC5-Core/docs/pcb_review.md)、[Motor](../Hardware/CoralC5-Motor/README.md)、[共享接口](../Hardware/Shared/interface.md) | 更正 B4-S 板框、排针、复位及调试口说明。标明旧功能列的使用限制与 J1 极性风险 |
+| [资料](../Hardware/Shared/sources/README.md)、[来源与许可](../THIRD_PARTY.md)、[开发约定](../AGENTS.md) | 本地焊盘、占位模型来源和库存优先选型规则。第三方许可保留原文 |
+| [固件](../Firmware/README.md)、[检查步骤](../Hardware/Shared/design_tools/README.md)、[验证记录](validation.md) | 复跑 Debug 构建、网表导出、ERC、两轮 DRC 及 Motor 脚本，保留失败项。把只适用旧 B1 的检查移出默认步骤 |
+
+用 PowerShell 7.6.9、Git 2.45.1.windows.1 和 Python 3.12.16 核对 `git ls-files --cached -z` 与暂存区导出的文件。相对路径按大小写匹配，同时检查 Markdown 图片和标题锚点。`git diff --cached --check` 核对本轮差异。临时检查结果和编译产物留在仓库外。外部链接未逐一联网验证。
+
+项目自有文档的本地链接均能解析。上游 [CMSIS 概览](../Firmware/STM32C5A3VGT6_cmake/arch/cmsis/CMSIS/Documentation/Overview.md)引用的 `cmsis_components.png`、`cmsis6introwebinar.png` 以及 [HAL 发布说明](../Firmware/STM32C5A3VGT6_cmake/stm32c5xx_drivers/Release_Notes.md)引用的 `st_logo_2020.png`、`favicon.png` 没有随厂商包入库。保留上游原文，缺失的四个图像资源不参与固件编译。
+
 ## 2026-12-13 Expansion B3 主控晶体
 
 基于 `18194b5` 加本地手工布局，沿用[项目 docs 支持树](skills.md)，按 `verify-behavior` 核验[主板说明](../Hardware/CoralC5-Expansion/README.md#板载接口)、[选型与封装依据](../Hardware/Shared/sources/README.md#expansion-b3)和[检查结果](validation.md#expansion)。区分厂家规格、设计估算与实测，保留此前记录。无程序、固件、应用界面开发、视频或遥测改动。未提交 Git，未执行提交前独立审查。
