@@ -2104,7 +2104,7 @@
 				)
 			)
 		)
-		(property "Value" "SS14"
+		(property "Value" "SS34"
 			(at 236.22 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2125,7 +2125,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/dfa1ff67dea875d0135103ba9ada713a.pdf"
 			(at 236.22 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -2136,7 +2136,40 @@
 				)
 			)
 		)
-		(property "Description" "Schottky diode"
+		(property "Description" "MDD SS34 3 A 40 V Schottky, SMA, pin 1 cathode"
+			(at 236.22 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "MPN" "SS34"
+			(at 236.22 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "LCSC" "C8678"
+			(at 236.22 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Specification" "MDD / 40 V / 3 A / SMA (DO-214AC)"
 			(at 236.22 45.72 0)
 			(hide yes)
 			(show_name no)

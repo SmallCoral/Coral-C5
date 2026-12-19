@@ -1,18 +1,22 @@
 # CoralC5-Expansion B4-S · Core 直插底板
 
-[KiCad 工程](CoralC5-Expansion.kicad_pro) · [原理图](CoralC5-Expansion.kicad_sch) · [PCB](CoralC5-Expansion.kicad_pcb) · [排针表](docs/header_pinout.csv) · [电源与备料](docs/LMR14050.md) · [验证记录](../../docs/validation.md)
+[KiCad 工程](CoralC5-Expansion.kicad_pro) · [原理图](CoralC5-Expansion.kicad_sch) · [PCB](CoralC5-Expansion.kicad_pcb) · [排针表](docs/header_pinout.csv) · [电源与备料](docs/LMR14050.md) · [双网口备料与测试](docs/ethernet-50mhz.md) · [验证记录](../../docs/validation.md)
 
 使用 STM32C5A3VGT6 核心板。J2 接稳压 12 V，CN13 仅供轻载。**旧 B1 禁接 12 V。** 2026-12-19 已将 Modules 的接线和布局合入主工程。此后以本目录的原理图、PCB 和排针表为准。合并前的图和说明见 [Modules 历史记录](docs/modules-history/README.md)。
 
 ## PCB 布局与走线
 
-双层板，**90 × 82 mm**，200 个封装均在正面。J14 位于 (150.40, 84.24) mm，旋转 90°。保留 DC_IN、DC_PROT 两块手绘输入铜区。双级降压、供电选择、X4 支路和地网已接通，两面均已铺地。共 1,587 段走线，138 个地过孔，156 个其他过孔。KiCad 10.0.8 的 ERC、DRC、未连接和原理图一致性检查均为零项。**投板前仍需复核 U4 阻焊工艺、器件配合、高速回流和散热。**
+双层板，**90 × 82 mm**。209 个封装均在正面，含 LOGO1、TP9 和 3 个不装位。J14 位于 (150.40, 84.24) mm，旋转 90°。保留 DC_IN、DC_PROT 两块手绘输入铜区，双面铺地。1,682 段走线，177 个地过孔和 160 个其他过孔。KiCad 10.0.8 的 ERC、DRC、未连接和原理图一致性检查均为零项。
+
+**投样前**先请板厂确认 U4、U21 的盖油和分窗，核对 X4 有源时钟、[U31 的 4.4 × 3 mm 封装](docs/ethernet-50mhz.md#u31-装配核对)、C98 薄膜电容及 J14 插合。当前适合做[样板验证](docs/ethernet-50mhz.md#首板检查)，高速时序、信号完整性、满载温升和固件功能尚未实测。
+
+RJ45 网口右侧为 [SmallCoral 正面丝印](../Shared/branding/README.md)，可以在 PCB 中整组移动。下图保留 2026-12-19 缝合孔版本，早于手工调整、添加 Logo 和改用 50 MHz 有源时钟。当前板面已精简接口位号丝印。辨认针序请对照[排针表](docs/header_pinout.csv)，网口与电源请查[当前 PCB](CoralC5-Expansion.kicad_pcb)。
 
 | [元件面](docs/layout-b4s/front.png) | [走线，隐藏大面积地铜](docs/layout-b4s/traces.png) |
 | --- | --- |
 | [![器件布局，USB-C 朝上](docs/layout-b4s/front.png)](docs/layout-b4s/front.png) | [![红色为顶层，蓝色为底层，青绿色为地](docs/layout-b4s/traces.png)](docs/layout-b4s/traces.png) |
 
-[背面实物方向的渲染](docs/layout-b4s/back.png) · [双面地铜对照](docs/layout-b4s/ground.png) · [缝合孔分布](docs/layout-b4s/stitching.png)。橙色标出本次新增的 56 个 GND 通孔，青绿色标出原有的 82 个地孔。地铜对照的左右两图均从正面俯视，方便按孔位比较顶层和底层。
+[背面实物方向的渲染](docs/layout-b4s/back.png) · [双面地铜对照](docs/layout-b4s/ground.png) · [缝合孔分布](docs/layout-b4s/stitching.png)。橙色标出当时新增的 56 个 GND 通孔，青绿色标出原有的 82 个地孔。地铜对照的左右两图均从正面俯视，方便按孔位比较顶层和底层。
 
 两组排针各 2×19，节距 2.54 mm，1 脚中心距 20.32 mm。元件面俯视，**右下方焊盘为 1 脚**，同排右奇左偶，由下往上编号。J14 下端为 A1、B1，A 面朝左，B 面朝右。CN7 取 A 侧，CN10 取 B 侧，跳过保留触点后按编号递增。
 
@@ -30,7 +34,7 @@ CN7、CN10 到 J14 的 68 根信号均有连续的顶层通路。J6 的 3、4 �
 
 | 设计档位 | SW6 闭合触点 | 设计电源路径 |
 | --- | --- | --- |
-| USB | 1–2 | CN13 经 U20、Q5、D2 接系统 5 V，Q2 关闭。供轻载调试，压降可能使 CAN 供电低于 4.5 V |
+| USB | 1–2 | CN13 经 U20、Q5、D2（SS34）接系统 5 V，Q2 关闭。C108 位于 U20 输出侧。供轻载调试，压降可能使 CAN 供电低于 4.5 V |
 | DC | 2–3 | J2 经 D4、Q2 送至 VIN_12V 和 U2，降压后经共源背靠背 Q3、Q4 接系统 5 V。U6 再降至 3.3 V |
 
 - SW6 沿用 [Motor 的开关](../CoralC5-Motor/docs/sources/SS12D10G5_SHOUHAN.pdf)和[三脚直插封装](ModuleInput.pretty/SS12D10G5_SHOUHAN_3P_P4.80mm.kicad_mod)。脚距 4.80 mm，2 脚接 GND，1 脚接 USB_GATE，3 脚接 DC_CTRL。开关只控制栅极。焊接前断电核对公共端和拨向，STEP 仅供检查占位。
@@ -39,12 +43,12 @@ CN7、CN10 到 J14 的 68 根信号均有连续的顶层通路。J6 的 3、4 �
 
 ## 供电预算
 
-[电源页改版](docs/LMR14050.md)采用两颗 LMR14050SDDAR。U2 设为 4.979 V，U6 设为 3.294 V。D4、D6、D7 统一用 SMA 封装的 SS34。电感选用手头的 NR1050M3R3N。下列估算沿用负载预算，尚未验证同时带载能力。
+[电源页改版](docs/LMR14050.md)采用两颗 LMR14050SDDAR。U2 设为 4.979 V，U6 设为 3.294 V。D2、D4、D6、D7 统一用 SMA 封装的 SS34。电感选用手头的 NR1050M3R3N。下列为设计预算，尚未验证同时带载能力。
 
-J2 使用 [DC-005](../CoralC5-Motor/docs/sources/DC005_XKB.pdf)，12 V 内正外负。1 脚接插头中心，2 脚接地，3 脚为切换触点，板上悬空。旧版 3.3 V 合计预算 1.35 A 中，原主控预留的 0.16 A 移到 Core，底板 U6 按 1.19 A 估算。系统五伏按 4.85 V，D1 压降先按 0.4 V，两板降压效率暂取 85%，其他五伏负载预留 0.15 A。
+J2 使用 [DC-005](../CoralC5-Motor/docs/sources/DC005_XKB.pdf)，12 V 内正外负。1 脚接插头中心，2 脚接地，3 脚为切换触点，板上悬空。旧版 3.3 V 合计预算 1.35 A 中，原主控预留的 0.16 A 移到 Core，另为新增时钟、监控等支路暂留 50 mA，底板 U6 按 1.24 A 估算。系统五伏按 4.85 V，D1 压降先按 0.4 V，两板降压效率暂取 85%，其他五伏负载预留 0.15 A。
 
-- U2 约需 `3.3 × 1.19 / (4.85 × 0.85) + 3.3 × 0.16 / (4.45 × 0.85) + 0.15 ≈ 1.24 A`。
-- 按保护后输入 11.51 V 和 LIN 预留 0.05 A 折算，J2 约需 `5 × 1.24 / (11.51 × 0.85) + 0.05 ≈ 0.68 A`。12 V / 2 A 对该估算有余量。未计外接负载及浪涌，未做上电或温升测试。USB 档还需核实 D2、D1 串级压降及 Core 输入下限。
+- U2 约需 `3.3 × 1.24 / (4.85 × 0.85) + 3.3 × 0.16 / (4.45 × 0.85) + 0.15 ≈ 1.282 A`。
+- 按保护后输入 11.51 V 和 LIN 预留 0.05 A 折算，J2 约需 `5 × 1.282 / (11.51 × 0.85) + 0.05 ≈ 0.71 A`。12 V / 2 A 对该估算有余量。未计外接负载及浪涌，未做上电或温升测试。USB 档还需核实 D2、D1 串级压降及 Core 输入下限。
 
 ## 跳帽与电流测量
 
@@ -62,27 +66,21 @@ J2 使用 [DC-005](../CoralC5-Motor/docs/sources/DC005_XKB.pdf)，12 V 内正外
 
 | 图页 | 功能与主控端口 |
 | --- | --- |
-| [04 百兆以太网](04_Ethernet.kicad_sch) | LAN8742A 由 X4 的 25 MHz 产生 50 MHz 送 PA1，PHY 地址 0。PC1、PE12 为 MDC、MDIO。PB12、PB15、PB13 为 TXD0、TXD1、TX_EN。PC4、PC5、PD1 为 RXD0、RXD1、CRS_DV。J3 集成网络变压器 |
+| [04 百兆以太网](04_Ethernet.kicad_sch) | X4 经 U31 分送 50 MHz 至 PA1 和 LAN8742A，PHY 地址 0。PC1、PE12 为 MDC、MDIO。PB12、PB15、PB13 为 TXD0、TXD1、TX_EN。PC4、PC5、PD1 为 RXD0、RXD1、CRS_DV。J3 集成网络变压器 |
 | [06 microSD](06_microSD.kicad_sch) | SPI2 用 PB2 作时钟（AF6），PC2、PC3 为 MISO、MOSI（AF5），PB9 片选，PH4 检测插卡 |
 | [07 扩展](07_Headers_Debug.kicad_sch) | CN7、CN10 见[接口表](docs/header_pinout.csv)，信号使用 3.3 V 逻辑 |
 | [09 USB 与外接调试](09_USB_Debug.kicad_sch) | CN13 经选装 R3、R4 接 PA11、PA12，PA15 经 R101、R102 分压检测 VBUS。调试走 CN4 |
 | [10 CAN FD 与 LIN](10_CAN_LIN.kicad_sch) | MCP2562FD 使用 FDCAN2，PA10 发送、PD9 接收（AF9），PD11 控制待机。CN20 从 1 脚起为 CANH、CANL、GND。TJA1027T 使用 USART6，PC6 发送、PC7 接收、PD10 控制 SLP_N。CN21 依次为 LIN、VBAT_LIN、GND。两路均无电气隔离 |
-| [11 单对以太网](11_10BASE_T1S.kicad_sch) | LAN8651 通过 SPI3 工作。PC10、PC11、PC12 为 SCK、MISO、MOSI（AF6），PD0、PD3、PD4 为低有效片选、中断、复位。CN18.1 为 P，2 为 N，不承载电源 |
+| [11 单对以太网](11_10BASE_T1S.kicad_sch) | LAN8651 通过 SPI3 工作，WAKE_IN 接地，C98 用 1812 薄膜电容。PC10、PC11、PC12 为 SCK、MISO、MOSI（AF6），PD0、PD3、PD4 为低有效片选、中断、复位。CN18.1 为 P，2 为 N，不承载电源 |
 | [12 按键与灯](12_Controls.kicad_sch) | USER 默认经 R50 接 PB8，按下为高。备选 PC13 的 R57 默认不装。SW2 复位，SW5 接 PH2 / BOOT0。绿灯 PA5 高有效，红灯 PE0、蓝灯 PE1 低有效。LD5 指示 USB 支路，LD7 指示 5 V |
 
 端口复用参见 [DS15137 Rev 3](../Shared/sources/DS15137_STM32C5Axxx_Datasheet_Rev3.pdf)。VBUS 检测用 J14.A45 的 PA15。[固件](../../Firmware/README.md)仍需按底板分配适配。
 
 ## X4 以太网晶振
 
-[X4](04_Ethernet.kicad_sch) 采用晶技 TXC 7M25000083（[立创 C337197](https://item.szlcsc.com/315156.html)），25 MHz、CL 8 pF、3225 四脚。X5 也是 25 MHz，但负载规格为 10 pF，备料时请分袋。
+**本版 X4 是 3.3 V、50 MHz 有源振荡器。** 旧 25 MHz 晶体 C337197 已停用，不能按旧图装配。X5 仍为 LAN8651 的 25 MHz 无源晶体。两者均为 3225，分开备料。
 
-[项目封装](DevBoard.pretty/Crystal__TXC_7M_3225-4Pin_3.2x2.5mm.kicad_mod)采用 [TXC 7M 规格书 Rev. A 第 1 页的推荐尺寸](https://atta.szlcsc.com/upload/public/pdf/source/20240312/35D13D5A102BE2B3CD5F5A63621F19A4.pdf#page=1)。单个焊盘为 1.40 × 1.20 mm，横纵中心距为 2.20 × 1.70 mm，横向净距 0.80 mm，纵向净距 0.50 mm。按本项目要求保留 R0.25 mm 圆角矩形。沿用原坐标和引脚编号。
-
-按 [LAN8742A 数据手册 DS00001989A §5.7.2、图 5-8、表 5-17](https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/DS_LAN8742_00001989A.pdf#page=114) 采用 100 µW 电路。晶振两路信号已在顶层接通，未用信号过孔。
-
-- U4.4（XTAL2）接 R144.1，R144.2 接 X4.1 与 C66.1。R144 选 0603、499 Ω ±0.1%，在手册要求的 495～505 Ω 内。
-- U4.5（XTAL1/CLKIN）接 X4.3 与 C68.1。X4.2、X4.4 为外壳地，C66.2、C68.2 接地。
-- C66、C68 初选 0603 C0G 各 10 pF。两侧相等时，按每侧芯片引脚典型 3 pF、板级寄生暂估 3 pF，等效负载约为 (10 + 3 + 3) / 2 = 8 pF。样板上须实测起振、驱动功率和频偏，核对全温及老化后的 ±50 ppm 总预算。
+[第 4 页](04_Ethernet.kicad_sch)用 U31 分别驱动 Core 的 PA1 和 U4 的 CLKIN。U4.4 悬空，U4.14 经 R77 上拉，不再向 PA1 输出时钟。U30 通过开漏输出控制共用 NRST。复位时须让 ESP32 的 IO1 保持高阻或开漏释放。电阻、电容改值、装配方向和时序判据见[双网口备料与测试](docs/ethernet-50mhz.md)。
 
 ## CN4 调试口
 

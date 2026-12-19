@@ -3,7 +3,7 @@
 ## Expansion B4-S
 
 - [Core 引脚依据](DS15137_STM32C5Axxx_Datasheet_Rev3.pdf)使用 DS15137 Rev 3 表 13 和表 14。底板复用请查[当前接口](../../CoralC5-Expansion/README.md#板载接口)。
-- [U2、U6 与电感](../../CoralC5-Expansion/docs/LMR14050.md#资料与封装)记录 TI DDA0008B 和 Coilank NR1050 的推荐尺寸与模型限制。[X4](../../CoralC5-Expansion/README.md#x4-以太网晶振)记录 TXC 7M 的焊盘与负载规格。
+- [U2、U6 与电感](../../CoralC5-Expansion/docs/LMR14050.md#资料与封装)记录 TI DDA0008B 和 Coilank NR1050 的推荐尺寸与模型限制。[双网口设计](../../CoralC5-Expansion/docs/ethernet-50mhz.md)记录 X4 的 50 MHz 有源时钟、nINTSEL 上拉、U30 复位、U18 和 U32 保护通道及 C98 的 1812 推荐焊盘。
 - [CN13、U20、U4](../../../docs/validation.md#三处本地封装调整)列出本地调整、参考图纸与投板前待核项。旧版的独立主控和 JP5 不适用于当前底板。
 
 ## Expansion B3

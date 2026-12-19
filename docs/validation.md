@@ -2,6 +2,86 @@
 
 ## 三板复查
 
+### 2026-12-19 23:23 发布前复查
+
+**三块板的 KiCad 原生检查均通过。** 本次检查以 `ed8a50161736b2f2af9b63ab9161f61372964cff` 加本次设计改动为基础，包含 Expansion 最后一次保存的手工走线。时间为北京时间，PCB 校验值取 Git 中 LF 换行内容的 SHA-256 前 12 位。
+
+| 工程 | PCB 校验值 | 网表与焊盘相符的电气端点 | ERC 报项 | DRC 错误 / 警告 | 未连接 | 一致性报项 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| [Core B1](../Hardware/CoralC5-Core/README.md) | `943e1529ed8f` | 305 / 305 | 0 | 0 / 0 | 0 | 0 |
+| [Expansion B4-S](../Hardware/CoralC5-Expansion/README.md) | `6dea4f023cdf` | 798 / 798 | 0 | 0 / 0 | 0 | 0 |
+| [Motor M2.8P2](../Hardware/CoralC5-Motor/README.md) | `b580cfe18b68` | 542 / 542 | 0 | 0 / 0 | 0 | 0 |
+
+- **手工布线与 CANL**　手工保存版（`6a0a44bb2080`）调整了 CANL、U21 的 XTI 和 RBIAS、部分 GPIO 及电源等 12 个网络，精简了 12 处独立位号丝印。两轮 DRC 均报告 1 条 `track_dangling` 警告。移除顶层 CANL 从 (116.800000, 83.097462) 到 (116.803113, 83.100575) mm 的 0.0044 mm 线段后，警告清零。该中间版（`a8519b38f485`）与手工保存版仅相差这段线。
+- **U31 封装**　独立审查发现，原 3 × 3 mm 封装虽通过 DRC，但与 [TI PW0008A](https://www.ti.com/lit/ds/symlink/lmk1c1102.pdf#page=24) 不符。已按[厂家推荐焊盘](../Hardware/CoralC5-Expansion/docs/ethernet-50mhz.md#u31-装配核对)修正原理图、本地库、模型和主 PCB。相对上述中间版，U31 和 C109 分别向右移 0.75、1.51 mm，R76 向左移 0.47 mm。局部 7 段走线调整为 6 段，其中 PA1 的两段折线合为一条直线。随 C109 平移 1 个地过孔。当前 PCB 共 1,682 段走线、337 个过孔。其他 206 个封装和 1,676 段原有走线不变。更新了顶层地铜填充，7 个铜区的边界和规则未变。
+- **装配复核**　对照[导出命令](#主工程复查命令)检查 Gerber 和 Excellon，U31 的铜层、阻焊和锡膏各有 8 个 1.50 × 0.45 mm 焊盘或窗口，中心列距 5.80 mm，脚距 0.65 mm。用 OCP 8.0.1.1 读取 STEP，8 个接触面均落在对应焊盘内。与更换 U31 封装前相比，XML 网表端点及引脚功能不变。原理图 12 页导出后逐页渲染对比无可见差异。
+- **互连**　对照 [98 触点表](../Hardware/Shared/interface.csv)、[76 针排针表](../Hardware/CoralC5-Expansion/docs/header_pinout.csv)和 DS15137 表 13 核对引脚，68 条排针信号仍可由 J14 在正面直连。按实际铜线检查，三板均未检出断开的网络。Motor 的 BAT+ 仅连 J1.2 和 F1.1，J1.1 接地。
+- **Motor 辅助检查**　功能引脚 320/320、位号关联 142/142、模型 311/311 通过。`verify_schematic.py` 返回 1，仍有 [4 项旧基线差异](#motor-修正范围)，保留原检查规则。
+- **固件**　依照[编译步骤](../Firmware/README.md#编译)，用 CMake 4.3.1、Ninja 1.13.2 和 Arm GNU GCC 14.3.1 全新构建 `debug_GCC_STM32C5A3VGT6`，17 步通过。ELF、HEX、BIN 均生成，BIN 为 6,176 字节。未烧录，未做实板功能或带载验证。
+
+按[独立副本和硬件检查命令](../Hardware/Shared/design_tools/README.md)使用 Git 2.45.1.windows.1、KiCad CLI 10.0.8 和 KiCad Python 3.11.5。每块板重新导出 XML 网表，使用已保存铜区和 `--refill-zones` 各做一轮 DRC，两轮最终结果相同。连通性另用 `pcbnew.BOARD.BuildConnectivity()` 复核，端点和几何对照使用 Python 3.12.16 与 Shapely 2.2.0。投样前仍需完成[工艺与上电检查](#投板和上电前)。
+
+### 2026-12-19 晚间 Expansion 双网口复查
+
+以下是 [Expansion B4-S](../Hardware/CoralC5-Expansion/README.md) 完成双网口改版时的记录，早于最后一轮手工走线。发布版本见[三板复查](#三板复查)。原理图与 PCB 同步调整百兆时钟、复位、MDI、T1S 的 CCOMP 和 WAKE_IN、USB 电源保护及局部供电走线。器件选型、时序计算和首板测试顺序见[双网口备料与首板检查](../Hardware/CoralC5-Expansion/docs/ethernet-50mhz.md)。
+
+基线为 `ed8a50161736b2f2af9b63ab9161f61372964cff` 加本机已保存的手改和正面标识。原始 PCB 的文件 SHA-256 以 `742ab7ede2f1` 开头，期间另存的 PB4 手改以 `82ec6f2d5c38` 开头。已按对象比对，保留后者的 PB4 走线。该阶段 PCB 的 SHA-256 为 `91bd382a0b4b63c4ea4f4ed4ab2596609a2d172005eaed4e75e89582c0162814`。本节按磁盘原始字节计算，Git 换行转换会改变校验值。
+
+| 写回主工程后的检查 | 结果 |
+| --- | --- |
+| KiCad 10.0.8 项目规则 | ERC 0 项。已保存铺铜与重新铺铜两轮 DRC 均为 0 错误、0 警告、0 未连接、0 原理图一致性报项 |
+| 原生网表、PCB 与连接表 | 798 个电气端点逐一相符，LOGO1 只在 PCB。复查 [J14 的 98 个触点](../Hardware/Shared/interface.csv)和 [CN7、CN10 的 76 个针位](../Hardware/CoralC5-Expansion/docs/header_pinout.csv)，含 NRST 新增 U30.2。68 个信号仍从 J14 在正面直出 |
+| 铜与连通性 | 231 个网络，其中 206 个含多个焊盘，未发现断开的网络。209 个正面封装，1,682 段走线，337 个过孔。原有 201 个封装中 179 个位置和方向不变，保留两层板、90 × 82 mm 外形、Logo 和直流输入铜区 |
+| Gerber 与 Excellon | 325 个 0.20 mm 过孔、12 个 0.30 mm 过孔。按绘图坐标计算，过孔孔壁到最近正面阻焊开窗最小 0.25 mm，过孔铜环边缘到开窗最小 0.10 mm。尚未计入板厂扩窗、套准和钻孔公差 |
+
+**工艺与电气边界**
+
+- [U4、CN13、U20 既有调整](#三处本地封装调整)仍需复核。新增的 [U21 封装](../Hardware/CoralC5-Expansion/DevBoard.pretty/LAN8651_VQFN32_5x5_EP3.5_MaskWeb.kicad_mod)保留 3.50 mm 方形裸露焊盘铜层，开 3 × 3 个 0.92 mm 方形圆角窗，中心距 1.29 mm，四个地孔位于窗间。U4、U21 地孔铜环至最近正面阻焊窗约 0.104、0.107 mm。确认双面盖油、独立开窗与钢网后再投样。
+- 35 µm 铜按 0.493 mΩ/方、每个过孔暂取 2 mΩ，按线段最短路径估算，L6.2 至 ESP32 的 U5.2 约 82 mΩ，单独流过 0.5 A 约降 41 mV。至 U21.7 约 118 mΩ。这些值不含回流、并联铜路、温升与其他负载共用线段的影响。应在器件端测压降，尤其关注无线发射叠加网络收发的情况。
+- 对面地铜投影仅用于筛查。PA1、U4 时钟输入及 PC4 各自最长的连续未覆盖段约为 1.73、4.71 和 9.99 mm，双层板仍有回流绕行风险。差分阻抗、连接器引入的负载及 RMII 时序均需实测。Core 的 C7 仍标注 2.2 µF / 6.3 V，装板前核对实物是否满足 [DS15137 第 63 页](../Hardware/Shared/sources/DS15137_STM32C5Axxx_Datasheet_Rev3.pdf#page=63)的至少 10 V、3 MHz 时 ESR 小于 20 mΩ 要求。本次未改 Core 或固件。
+- 原项目规则及排除项未改。另在临时副本把原先忽略的检查项提升到警告，仿真模型项除外。额外报告 155 条封装名称筛选不符、17 条单次出现的全局标签、4 处四向连接和 LOGO1 没有器件装配边界。以上为诊断结果，需与原规则下的零报项区分。未以新增排除项消除报错。
+
+复查使用 Git 2.45.1.windows.1、KiCad CLI 10.0.8、KiCad Python 3.11.5 的 `pcbnew.BOARD.BuildConnectivity()` 和 Python 3.12.16 / Shapely 2.2.0。[主工程复查命令](#主工程复查命令)包含 `sch export netlist`、`sch erc`、两轮 `pcb drc`、Gerber 和钻孔导出。以下补充命令沿用该节定义的变量，输出仅供本机评审。
+
+```powershell
+& $cli sch export pdf -o "$dir/Exp.pdf" "$board.kicad_sch"
+& $cli sch export bom --fields 'Reference,Value,Footprint,QUANTITY,DNP,MPN,LCSC,Specification,Datasheet,Description' --labels 'Reference,Value,Footprint,Qty,DNP,MPN,LCSC,Specification,Datasheet,Description' -o "$dir/Expansion-BOM.csv" "$board.kicad_sch"
+& $cli pcb render --width 2180 --height 1910 --side top --quality basic --background opaque --zoom .93 -o "$dir/Expansion-board.png" "$board.kicad_pcb"
+```
+
+### 同日早一版的三板结果
+
+**2026-12-19，Motor 极性修正和 Expansion 正面丝印。** 基于 `ed8a50161736b2f2af9b63ab9161f61372964cff` 和本机已保存的 Expansion 手工调整。表中 SHA-256 取统一为 LF 换行后的 PCB 内容。原有检查规则与排除项保持不变。
+
+| 工程 | PCB SHA-256 前 12 位 | ERC 报项 | DRC 错误 | DRC 警告 | 未连接 | 一致性报项 |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| [Core B1](../Hardware/CoralC5-Core/README.md) | `943e1529ed8f` | 0 | 0 | 0 | 0 | 0 |
+| [Expansion B4-S](../Hardware/CoralC5-Expansion/README.md) | `fd771f2fd456` | 0 | 0 | 0 | 0 | 0 |
+| [Motor M2.8P2](../Hardware/CoralC5-Motor/README.md) | `b580cfe18b68` | 0 | 0 | 0 | 0 | 0 |
+
+使用 Git 2.45.1.windows.1 按[独立副本检查步骤](../Hardware/Shared/design_tools/README.md#准备独立副本)导出基线并覆盖本次设计改动。KiCad CLI 10.0.8 对三板分别执行 `sch export netlist --format kicadxml`、`sch erc` 和 `pcb drc --all-track-errors --schematic-parity --severity-all --exit-code-violations`，再加 `--refill-zones` 复查。两轮结果相同，退出码均为 0。写回后对 Motor 和 Expansion 原文件重复检查，结果一致。
+
+### Motor 修正范围
+
+- [J1 供电](../Hardware/CoralC5-Motor/docs/interfaces.md#电源输入勘误)已改为 2 脚经 F1 接入、1 脚接地。原生网表对比 542 个引脚，只有 J1 两脚改变。J1、F1 未移动。顶层 BAT+ 铜区改为从上脚绕过下脚接入 F1，优先级调至 3，铜区间距仍为 0.5 mm。移开挡路的 2 个地过孔。临时执行 `pcb export gerbers` 和 `pcb export drill --format excellon --excellon-separate-th`，复核 J1、F1 的网络标记与孔位。KiCad 自带 Python 3.11.5 的 `pcbnew.BOARD.BuildConnectivity()` 检查确认 BAT+ 只连 J1.2、F1.1，184 个网络均无断开的焊盘、线段或过孔。
+- 清除 16 处器件装配边界重叠。15 个阻容中仅 C19 位移超过 0.5 mm，约为 1.66 mm。原有 753 段走线中 715 段不变，34 段调整端点，4 段并入相邻走线。878 个过孔均保留。J14 的 51 号固定焊盘沿用 Expansion 的避孔缺口，与直径 1.2 mm 定位孔的间距由 0.05 mm 增至 0.33 mm，原规则为 0.25 mm。对照 Gerber 和钻孔坐标，铜、阻焊开窗和锡膏开窗距孔边均为 0.33 mm。几何比较使用 Python 3.12.16 和 Shapely 2.2.0。
+- 修正 J1 越界丝印和 C13 丝印压焊盘。TFT 安装孔保留 H1、H2，另四个原本重号的 M3 安装孔改为仅限 PCB 的 H3～H6，孔位与钻径未变。用 KiCad 自带 Python 执行 [Motor 检查脚本](../Hardware/Shared/design_tools/README.md#核对接口资源和-pcb-关联)，功能引脚 320/320、模型 311/311、原理图与 PCB 的 142 个位号关联均通过。
+- `verify_schematic.py` 仍返回 1，953/957 通过。四个差异分别为旧版 J1 正负极网表、Core 的 `02_Power_USB.kicad_sch` 哈希、Motor PCB 哈希，以及旧脚本预期 J1 缺少模型。当前 140 个电气封装均绑定模型。保留原脚本及历史基线。
+
+### Expansion 正面标识
+
+已保存的手动布线版哈希前缀为 `a7c991a101eb`。仅在 J3 右侧加入 [LOGO1](../Hardware/Shared/branding/README.md)，不含焊盘。剔除新增对象后，文件与手动版逐字节一致。原有 200 个封装、1,601 段走线、296 个过孔和 7 个铜区对象均保持不变。顶层丝印 Gerber 含 LOGO1。核对 [76 脚排针表](../Hardware/CoralC5-Expansion/docs/header_pinout.csv)，68 根信号仍有连续的顶层通路。`pcbnew` 检查 224 个网络，无断开的焊盘、线段或过孔。
+
+### 投板和上电前
+
+- **Motor** 新旧板需分别[核对 J1 和线束极性](../Hardware/CoralC5-Motor/docs/interfaces.md#电源输入勘误)，核清前不要接电。未做带载、温升或实车测试。
+- **Core** 的 C7 仍标 2.2 µF / 6.3 V。按 [DS15137 Rev 3 第 5.1.6 节](../Hardware/Shared/sources/DS15137_STM32C5Axxx_Datasheet_Rev3.pdf)复核实购物料，要求额定电压至少 10 V，3 MHz 时 ESR 小于 20 mΩ。
+- **Expansion** 请核对 [U31 的 PW0008A 封装、C98 薄膜电容和时钟测试步骤](../Hardware/CoralC5-Expansion/docs/ethernet-50mhz.md)。U21 裸露焊盘的分窗和盖油、[U4 中心过孔与阻焊桥、CN13 和 U20 焊盘](#三处本地封装调整)需交板厂和装配厂复核。[双级电源](../Hardware/CoralC5-Expansion/docs/LMR14050.md#选值与试验边界)的负载、发热、纹波和反灌属于待测项目。尚未验证 Core 插合、时钟起振、信号完整性或整板功能。
+
+## 2026-12-19 较早的三板复查
+
+以下记录对应 J1 修正和 Logo 添加前的版本。当前结果见[三板复查](#三板复查)。
+
 **2026-12-19**，以 `f5ca5dd937d5492d390881a93baf80d5c73c0d66` 加已保存的 Expansion 合并、布线和缝合孔改动为基线。用 Git 2.45.1.windows.1 导出暂存区，在隔离目录中复核。Core、Motor 的设计文件和固件源码与基线一致。下表将 DRC 违规、未连接和原理图一致性分开统计。
 
 | 工程 | PCB SHA-256 前 12 位 | ERC 报项 | DRC 错误 | DRC 警告 | 未连接 | 一致性警告 |
@@ -12,11 +92,7 @@
 
 KiCad CLI 10.0.8 导出三份 XML 网表并检查共 26 页原理图。三个 ERC 均返回 0。读取已保存铜区及加 `--refill-zones` 重填铜区，两轮 DRC 结果一致。Core 和 Expansion 返回 0，Motor 返回 5。见[独立副本与检查命令](../Hardware/Shared/design_tools/README.md#准备独立副本)。没有调整规则或新增排除项。Expansion 的本机文件哈希前缀 `88ad841a89d3` 与表内不同，已逐字节确认差异仅为 Git 将 CRLF 规范化为 LF。
 
-### 投板和上电前
-
-- **Motor 暂勿接电。** 先核清 [J1 输入极性](../Hardware/CoralC5-Motor/docs/interfaces.md#电源输入勘误)。16 处器件外框重叠，J14 的 51 号固定焊盘到定位孔间距为 0.05 mm，规则要求 0.25 mm。另有 4 处丝印压铜、2 处丝印靠近板边。5 个封装使用 H1，引起 4 个重复警告和 2 个值或封装不匹配警告。
-- **Core** 的 C7 仍标 2.2 µF / 6.3 V。按 [DS15137 Rev 3 第 5.1.6 节](../Hardware/Shared/sources/DS15137_STM32C5Axxx_Datasheet_Rev3.pdf)复核实购物料，要求额定电压至少 10 V，3 MHz 时 ESR 小于 20 mΩ。
-- **Expansion** 的 [U4 中心过孔与阻焊桥、CN13 和 U20 焊盘](#三处本地封装调整)需交板厂和装配厂复核。[双级电源](../Hardware/CoralC5-Expansion/docs/LMR14050.md#选值与试验边界)的负载、发热、纹波和反灌属于待测项目。尚未验证 Core 插合、时钟起振、信号完整性或整板功能。
+- **当时的 Motor 暂勿接电。** 先核清 [J1 输入极性](../Hardware/CoralC5-Motor/docs/interfaces.md#电源输入勘误)。16 处器件外框重叠，J14 的 51 号固定焊盘到定位孔间距为 0.05 mm，规则要求 0.25 mm。另有 4 处丝印压铜、2 处丝印靠近板边。5 个封装使用 H1，引起 4 个重复警告和 2 个值或封装不匹配警告。
 
 ### 接口、辅助检查和固件
 
@@ -260,7 +336,7 @@ $cli = 'C:/Program Files/KiCad/10.0/bin/kicad-cli.exe'
 
 ## 2026-12-13 合并与复核
 
-**Expansion 最新布局见[排针与布局](#2026-12-14-expansion-b3-排针与布局)。** 下表保留三板上传前检查，后文保留 Motor 合并时较早的 Expansion B1 记录。
+**当时的 Expansion B3 布局见[排针与布局](#2026-12-14-expansion-b3-排针与布局)，现版见[三板复查](#三板复查)。** 下表保留三板上传前检查，后文保留 Motor 合并时较早的 Expansion B1 记录。
 
 ### 上传前复核
 

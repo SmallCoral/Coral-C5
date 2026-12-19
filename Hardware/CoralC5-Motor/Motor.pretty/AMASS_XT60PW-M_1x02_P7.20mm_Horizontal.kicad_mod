@@ -3,10 +3,10 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "Connector XT60 Horizontal PCB Female, https://www.tme.eu/Document/b13629717d44ae038681dba08d18c0b6/XT60PW-M.pdf")
+	(descr "AMASS XT60PW-M, horizontal male, 7.2 mm, pin 1 negative, pin 2 positive, https://www.china-amass.com/biao/289.html")
 	(tags "RC Connector XT60")
 	(property "Reference" "REF**"
-		(at 3.6 -17.5 0)
+		(at 3.6 -3.6 0)
 		(layer "F.SilkS")
 		(uuid "f503ea07-bcf1-4924-930a-6f7e9cd312f8")
 		(effects
@@ -56,7 +56,7 @@
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
-		(start -4.26 -16.46)
+		(start -4.26 -11.35)
 		(end -4.26 -2.15)
 		(stroke
 			(width 0.12)
@@ -64,16 +64,6 @@
 		)
 		(layer "F.SilkS")
 		(uuid "3e87b259-dfc1-4885-8dcf-7e7ae39674ed")
-	)
-	(fp_line
-		(start -4.26 -16.46)
-		(end 11.46 -16.46)
-		(stroke
-			(width 0.12)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "a2a0f5cc-b5aa-4e3e-8d85-23bdc2f59aec")
 	)
 	(fp_line
 		(start 2.31 1.96)
@@ -86,7 +76,7 @@
 		(uuid "ba116096-3ccc-4cc8-a185-5325439e4e24")
 	)
 	(fp_line
-		(start 11.46 -16.46)
+		(start 11.46 -11.35)
 		(end 11.46 -2.15)
 		(stroke
 			(width 0.12)
@@ -220,24 +210,24 @@
 		(uuid "b7c09c15-282b-4731-8942-008851172201")
 	)
 	(fp_text user "-"
-		(at -2.8 2.5 0)
+		(at -2.8 3.85 -90)
 		(layer "F.SilkS")
 		(uuid "31bfc3e7-147b-4531-a0c5-e3a305c1647d")
 		(effects
 			(font
-				(size 1.5 1.5)
-				(thickness 0.15)
+				(size 1.7 1.7)
+				(thickness 0.28)
 			)
 		)
 	)
 	(fp_text user "+"
-		(at 9.5 2.5 0)
+		(at 9.8 3.85 -90)
 		(layer "F.SilkS")
 		(uuid "7668b629-abd6-4e14-be84-df90ae487fc6")
 		(effects
 			(font
-				(size 1.5 1.5)
-				(thickness 0.15)
+				(size 1.7 1.7)
+				(thickness 0.28)
 			)
 		)
 	)

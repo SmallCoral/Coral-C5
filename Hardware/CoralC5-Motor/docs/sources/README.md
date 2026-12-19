@@ -1,5 +1,7 @@
 # 原厂依据和资源记录
 
+**2026-12-19 更新**　J1 已绑定 [XT60PW-M 卧式模型](../../Models/AMASS_XT60PW-M_EasyEDA_C98732.step)，来源见[模型清单](../../Models/README.md)。原理图和 PCB 的极性已修正，上电前请按[电源输入勘误](../interfaces.md#电源输入勘误)核对线束。
+
 以下按历史版本保留资料与选型过程。M2.8P2 已包含荔枝派接口，部分旧版保护电路已取消。当前连接查[板端接口](../interfaces.md)，采购候选及限制查[采购说明](../bom/README.md)。
 
 2026-11-07 M2.6 历史记录中，荔枝派供电与接线已删除。U10 改为 [SGM2531C RevA.2](SGM2531C_RevA2.pdf)，第 3～5 页针序/电气参数、第 11～14 页保护/限流、第 15 页 SOIC EP 焊盘；U14 采用 [LTC4412](LTC4412_4412fb.pdf)，第 6～8 页针序、P-MOS 方向和工作原理。Q8 依据 [MMBT3904 DS30036 Rev27](MMBT3904_DS30036.pdf) 第 1～3 页。D5 依据 [Nexperia BZT52 原厂 PDF](https://assets.nexperia.com/documents/data-sheet/BZT52_SER.pdf) Rev2 的 1K/2A 及 C12 参数，在线已读，本地下载 HTTP403。Q5/Q6/Q7 复用 DMP3007；U15 复用 SN74LVC2G125DCTR。完整计算与限制见 [M2.6 验证](https://github.com/SmallCoral/c5-car/blob/e631797d99cd60486eccc874f66cc99cdf3f7496/Documentation/validation/2026-11-07-m26-stepper-power.md)。以下旧轮次记录留作追溯，不是当前 BOM。

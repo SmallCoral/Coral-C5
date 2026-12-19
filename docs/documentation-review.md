@@ -1,5 +1,17 @@
 # Markdown 文档审查记录
 
+## 2026-12-19 晚间工程整理
+
+本次以 `ed8a50161736b2f2af9b63ab9161f61372964cff` 和已保存的手工修改为基础。三块板的工程入口集中在[首页](../README.md)，跨板说明由[文档索引](README.md)导航。复查命令、结果和未验证项见[三板复查](validation.md#三板复查)。
+
+| 查阅目的 | 本次整理 |
+| --- | --- |
+| 备料、焊接与调试 | [双网口说明](../Hardware/CoralC5-Expansion/docs/ethernet-50mhz.md)区分 X4 与 X5，列出 C98 薄膜电容、上电复位和时序判据。[电源说明](../Hardware/CoralC5-Expansion/docs/LMR14050.md)同步 D2 和 C108 |
+| 连接 Core 和底板 | [共享接口](../Hardware/Shared/interface.md)标明历史功能列的边界。[排针表](../Hardware/CoralC5-Expansion/docs/header_pinout.csv)补入共用复位线上的 U30。接入 Motor 前请看 [J1 输入勘误](../Hardware/CoralC5-Motor/docs/interfaces.md#电源输入勘误) |
+| 识别旧图与旧报告 | [资料索引](../Hardware/Shared/sources/README.md)、[第三方来源](../THIRD_PARTY.md)补充本地封装与模型来源。[检查步骤](../Hardware/Shared/design_tools/README.md)说明旧基线脚本的适用范围 |
+
+按仓库约定采用固定版本的 `docs` 支持树、本机 `verify-behavior` 和 `review-loop` 本地审查。审查发现 U31 与 TI 推荐封装不符，已更正[装配说明](../Hardware/CoralC5-Expansion/docs/ethernet-50mhz.md#u31-装配核对)。除获准清理的 CANL 残段及 U31 的封装和局部布线外，保留手工调整。检查在独立副本运行，历史 BOM 未改。没有固件逻辑、应用界面、视频或遥测变更。使用 Git 2.45.1.windows.1 导出暂存区，在 Python 3.12.16 下逐一核对 18 份更新文档的 640 个本地引用、图片路径和标题锚点，大小写与检出文件相符。第三方固件文档仍缺下文列出的 4 个图片资源，保留上游原文。未逐一检查外站可用性。
+
 ## 2026-12-19 三板工程整理
 
 以 `f5ca5dd937d5492d390881a93baf80d5c73c0d66` 加本地已保存的设计为准。按[固定版本的 docs 支持树](skills.md)、本机 `verify-behavior` 和 `review-loop` 本地审查流程核对。设计结果与命令见[三板复查](validation.md#三板复查)。文档整理没有重新生成 KiCad 工程、固件源文件、BOM 或制造文件。没有应用界面、视频或遥测开发内容。

@@ -82,7 +82,7 @@ Core 的当前摆放进一步参照 H562 实物照片，MCU 保持用户调整�
 
 Core 的 D3 为黄绿色电源灯，D4 为 PE3 驱动的红色用户灯，均使用 0603 英制封装和 1kΩ 电阻。按约 1.8 至 2.4V 的常见正向压降估算，电流约 0.9 至 1.5mA，实际亮度取决于手头 LED，未指定精确料号。RJ45 内置指示灯属于连接器自身，与这两颗分立 LED 分开。
 
-Motor M2.8P2 使用两路降压，J1 有已知极性勘误。核对[电源分配与输入极性](../CoralC5-Motor/docs/interfaces.md#电源输入勘误)后再评估上电条件。B4-S 请查[双级降压接线](../CoralC5-Expansion/docs/LMR14050.md)。
+Motor M2.8P2 使用两路降压，新版 J1 已修正极性。核对[电源分配与输入极性](../CoralC5-Motor/docs/interfaces.md#电源输入勘误)后再评估上电条件。B4-S 请查[双级降压接线](../CoralC5-Expansion/docs/LMR14050.md)。
 
 ### 历史供电配置（仅适用 Expansion B1/B2）
 

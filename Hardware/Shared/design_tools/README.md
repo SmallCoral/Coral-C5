@@ -67,6 +67,8 @@ Pop-Location
 $tmp
 ```
 
+**阅读 Motor 检查结果**　先看 KiCad 原生报告，再对照功能引脚、位号关联和模型检查。`verify_schematic.py` 同时比较 2026-11-08 的历史基线。本次仍有 [4 项差异](../../../docs/validation.md#motor-修正范围)，其中一项预期 J1 未绑定模型。脚本的 `date`、`motor_pcb_update_pending` 和 `pcb_drc_run` 保留旧版含义。判断本次连通性请看刚导出的网表、`drc-saved.json` 和 `drc.json`。新增差异应另行定位。
+
 **历史脚本** [verify_split.py](verify_split.py) 假设旧版 Expansion B1 的 J8/J9 和 C3，且会重写两板 BOM。上面的命令跳过它。B4-S 应使用当前网表、[98 触点表](../interface.csv)和[排针表](../../CoralC5-Expansion/docs/header_pinout.csv)复核。
 
 | 工具 | 核对范围 |

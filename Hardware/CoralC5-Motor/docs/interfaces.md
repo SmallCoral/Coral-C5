@@ -4,9 +4,16 @@
 
 ## 电源输入勘误
 
-**不要按 J1 的标注直接上电。** 来源工程 `c5-car` 在 2026-11-16 记录了 XT60 输入正负极画反，另立 Transfer 转接板工程。本次没有修改 J1，也未合并或验证转接板。
+**以元件面朝上、XT60PW-M 插口朝左为准。** 2026-12-19 已同步[电源图](../02_Power.kicad_sch)、[本地符号](../Motor.kicad_sym)和 [PCB](../CoralC5-Motor.kicad_pcb)。不能用旧版 PDF 或从插合面看到的左右顺序接线。
 
-[电源原理图](../02_Power.kicad_sch)和 [PCB](../CoralC5-Motor.kicad_pcb) 都把 J1.1 接到 F1 所在的 BAT+ 网络、J1.2 接地。这只说明两个设计文件一致。上电前须断电核对实物插头、线束与板上输入端到地和保险丝的导通关系，并确认实际极性。极性不明时停止接电。
+| 本板位置 | J1 焊盘 | 极性 | 断电时应导通到 |
+| --- | --- | --- | --- |
+| 上方圆形焊盘 | 2 | + | 保险丝 F1 的 1 脚，BAT+ |
+| 下方圆角方形焊盘 | 1 | − | GND，例如 C1 的 2 脚 |
+
+拔下所有电源和线束，用万用表核对上表两条通路，确认正负极之间没有持续短路。另查线束与插座壳体的正负号。**旧板可能接反，修正版不得串接旧版反极性 Transfer 转接板。** 实物与接线不一致时停止上电。
+
+[AMASS XT60PW 产品图](https://www.china-amass.com/biao/289.html)及 [XT60PW 规格书 V1.2，第 2 页](https://www.triopak.fi/files/product/Amass/XT60PW%20SPEC.pdf#page=2)用于核对公座外形、7.2 mm 脚距和安装方向。焊盘编号按[本地封装](../Motor.pretty/AMASS_XT60PW-M_1x02_P7.20mm_Horizontal.kicad_mod)和项目约定。图纸、网表和制板文件均已核查，尚未测量实物。
 
 ## 电源分配
 
@@ -49,4 +56,4 @@ OUT1 和 OUT2 都是 H 桥输出。来源项目于 2026-11-17 记录的实车线
 | [J19 MaixCAM2](../08_Grayscale_Cameras.kicad_sch) | 1 至 6 为 GND、受保护的 5 V、NC、NC、VIDEO_RX、VIDEO_TX。没有独立防反灌或串口掉电隔离，避免与带电的 USB VBUS 并接 |
 | [J28 Action 4](../06_Module_Power.kicad_sch) | U16 控制的 5 V Type-C 供电口。J25、J28 都没有 USB 数据通道 |
 
-本页按 2026-12-13 导出的网表和 PCB 核对。线束及极性勘误来自 `c5-car` 提交 `ba8ea08` 中的 `Documentation/reference/motor-interface.md`、`Documentation/reference/m2-interfaces.md` 和 Transfer 说明。详见[验证记录](../../../docs/validation.md#motor-m28p2)。
+其他接口沿用 2026-12-13 的网表与 PCB 核对结果。来源工程 `c5-car` 提交 `ba8ea08` 的 `Documentation/reference/motor-interface.md`、`Documentation/reference/m2-interfaces.md` 和 Transfer 说明记录了旧板线束及极性问题。本次[复查](../../../docs/validation.md#三板复查)中，网表变化仅涉及 J1 的两个引脚。

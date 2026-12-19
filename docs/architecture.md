@@ -21,7 +21,7 @@ flowchart LR
 
 ## 供电路径
 
-- **Core + Motor** 使用两路 AP64500。A 路通过 D3 给 Core 供电，B 路供相机设备。轮驱动和步进驱动使用 VM。J1 存在输入极性勘误，详见[电源与接口](../Hardware/CoralC5-Motor/docs/interfaces.md#电源输入勘误)。
+- **Core + Motor** 使用两路 AP64500。A 路通过 D3 给 Core 供电，B 路供相机设备。轮驱动和步进驱动使用 VM。J1 已修正极性，新旧板接线差异见[电源与接口](../Hardware/CoralC5-Motor/docs/interfaces.md#电源输入勘误)。
 - **Expansion B4-S** 从 J2 输入稳压 12 V，或用 CN13 轻载供电。[两颗 LMR14050SDDAR](../Hardware/CoralC5-Expansion/docs/LMR14050.md) 分别用于直流转 5 V 和系统母线转 3.3 V。USB 档绕过 U2。D1 从系统母线向 Core 供电。详见[预算和跳帽](../Hardware/CoralC5-Expansion/README.md#供电预算)。旧 B1 PCB 使用 5 V 输入，不可接 12 V。
 - **Core USB 调试** 由 USB_VBUS 经 D2 送 +5V_SYS，再由 Core U2 降压。USB 仅按低负载调试用途设计。
 
@@ -29,6 +29,6 @@ flowchart LR
 
 ## 机械与资源
 
-Core 沿用 Streamline 的板形和触点几何，电气针序已自定义。板厚、触点方向与插槽尺寸见[机械约定](../Hardware/Shared/interface.md#机械约定)。Core 和 Motor 为双层，名义板厚 1.6 mm。Expansion B4-S 的 [CN4 调试口](../Hardware/CoralC5-Expansion/README.md#cn4-调试口)采用 XH 2.50 mm 四针 SWD 座。原理图与 PCB 已同步移除 CN11、CN12，保留 CN22 供 LIN 外部供电。B4-S 主板采用 90 × 82 mm 双层板框。双级降压、切换控制和 X4 支路已接通，见[实际走线](../Hardware/CoralC5-Expansion/docs/layout-b4s/traces.png)和[地铜对照](../Hardware/CoralC5-Expansion/docs/layout-b4s/ground.png)。
+Core 沿用 Streamline 的板形和触点几何，电气针序已自定义。板厚、触点方向与插槽尺寸见[机械约定](../Hardware/Shared/interface.md#机械约定)。Core 和 Motor 为双层，名义板厚 1.6 mm。Expansion B4-S 的 [CN4 调试口](../Hardware/CoralC5-Expansion/README.md#cn4-调试口)采用 XH 2.50 mm 四针 SWD 座。原理图与 PCB 已同步移除 CN11、CN12，保留 CN22 供 LIN 外部供电。B4-S 主板采用 90 × 82 mm 双层板框。X4 的 50 MHz 经 U31 分别送至 Core 的 PA1 和底板 LAN8742A，见[双网口与时序](../Hardware/CoralC5-Expansion/docs/ethernet-50mhz.md)。改版前的布局见[旧走线图](../Hardware/CoralC5-Expansion/docs/layout-b4s/traces.png)和[地铜对照](../Hardware/CoralC5-Expansion/docs/layout-b4s/ground.png)。
 
 三套工程随附本地符号、封装和模型。部分模型只表示通用外形，不能据此判断实物间隙。Motor 的安装孔位号和封装关联仍需复核，见[三板复查](validation.md#三板复查)。

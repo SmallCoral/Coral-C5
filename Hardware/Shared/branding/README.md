@@ -6,4 +6,6 @@
 
 Core 的本地封装 `DevBoard:Logo_SmallCoral_11mm` 包含这组图形和下方的 `Designed by SmallCoral` 署名，可作为一组移动。它只有正面丝印，没有焊盘，也不进入 BOM 或贴片坐标文件。当前中心在 X 67.5、Y 58.5mm，名字采用 KiCad 默认字体，字高 0.9mm、笔画 0.15mm。
 
-三个按键的说明放在正面丝印。SW1 对应 RESET，SW2 对应 BOOT0，SW5 对应 USER，用户按键接 PD2。添加丝印前后原有的走线、过孔、铜区、焊盘和器件位置逐项一致，KiCad 10.0.6 检查没有新增违规项。后续 USB-C 地焊盘圆角已调整，用户也更新了布线。2026 年 10 月 24 日复查 Core 为 0 个 DRC 错误、0 个警告、0 个未连接项，原理图与 PCB 一致性问题为 0。处理过程见 [PCB 复查记录](../../CoralC5-Core/docs/pcb_review.md)。
+Expansion 的 [LOGO1](../../CoralC5-Expansion/DevBoard.pretty/Logo_SmallCoral_9p2mm.kicad_mod) 沿用上述七个轮廓，等比缩至 9.2 mm，下方署名 `SmallCoral`。图案中心在 (194.40, 112.65) mm，位于 J3 网口右侧。整个封装只含正面丝印和隐藏字段，排除在 BOM 和贴片坐标之外。
+
+Core 三个按键的说明放在正面丝印。SW1 对应 RESET，SW2 对应 BOOT0，SW5 对应 USER，用户按键接 PD2。添加丝印前后原有的走线、过孔、铜区、焊盘和器件位置逐项一致，KiCad 10.0.6 检查没有新增违规项。后续 USB-C 地焊盘圆角已调整，用户也更新了布线。2026 年 10 月 24 日复查 Core 为 0 个 DRC 错误、0 个警告、0 个未连接项，原理图与 PCB 一致性问题为 0。处理过程见 [PCB 复查记录](../../CoralC5-Core/docs/pcb_review.md)。
