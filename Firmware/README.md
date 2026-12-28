@@ -5,7 +5,9 @@
 | Core 独立使用 | [USER 示例](STM32C5A3VGT6_cmake/main.c) | 红色 D4 初始熄灭，每次按下 Core 的 USER 切换一次 |
 | Core 插入 Expansion B4-S | [V4 联调固件、镜像与操作步骤](Expansion/README.md) | 底板三灯循环，J3 尝试自动协商。ESP32 测试需额外接线和命令 |
 
-两套程序都写入 STM32 的应用起始地址 `0x08000000`，烧录前请备份需要保留的程序。仓库没有 Motor 整车固件。实板记录及未测试项见[结项检查](../docs/validation.md)。
+两套程序都写入 STM32 的应用起始地址 `0x08000000`，烧录前请备份需要保留的程序。实板记录及未测试项见[结项检查](../docs/validation.md)。
+
+Motor 的[整车控制固件和构建说明](https://github.com/SmallCoral/c5-car/tree/main/Firmware)由 `c5-car` 项目维护。比赛用板与当前版本的 J1 极性不同，接线前请看[本版 Motor 上电检查](../Hardware/CoralC5-Motor/README.md#上电前)。
 
 ## Core 按键示例
 

@@ -2,7 +2,9 @@
 
 [KiCad 工程](CoralC5-Motor.kicad_pro) · [主原理图](CoralC5-Motor.kicad_sch) · [PCB](CoralC5-Motor.kicad_pcb) · [板端接口](docs/interfaces.md) · [39 路功能分配](docs/functional-pinout.csv) · [采购表](docs/bom/README.md)
 
-通过 J14 接入 Core。两路 DRV8874 驱动车轮，配套编码器、电流反馈、TFT、四个按键、八路灰度、蓝牙、串口步进和视觉模块接口。仓库未提供整车控制固件。
+通过 J14 接入 Core。两路 DRV8874 驱动车轮，配套编码器、电流反馈、TFT、四个按键、八路灰度、蓝牙、串口步进和视觉模块接口。
+
+整车控制程序、视觉识别和装配照片见 [c5-car 小车项目](https://github.com/SmallCoral/c5-car)。该项目保留了比赛时的旧版 Motor，接线前请核对下方的 J1 极性。
 
 ## 上电前
 

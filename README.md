@@ -36,7 +36,7 @@
 
 <p align="center"><sub>板框尺寸（mm） · 各图独立缩放 · 点击查看 3D 原图</sub></p>
 
-**Core** 核心板可通过 USB-C 独立运行。插上 **Expansion** 通信底板，可以调试以太网和串口。换成 **Motor** 电机底板，同一块核心板就能用于双轮小车。两块底板共用 [98 触点金手指接口](Hardware/Shared/interface.md)，外设引脚按底板分配。
+**Core** 核心板可通过 USB-C 独立运行。插上 **Expansion** 通信底板，可以调试以太网和串口。换成 **Motor** 电机底板，同一块核心板就能用于[双轮循线小车](https://github.com/SmallCoral/c5-car)。两块底板共用 [98 触点金手指接口](Hardware/Shared/interface.md)，外设引脚按底板分配。
 
 仓库包含三套 [KiCad 硬件设计](Hardware/)、两份 [STM32 示例固件](Firmware/README.md)，以及配套的[物料清单、装配图和实测记录](outputs/README.md)。
 
@@ -84,6 +84,26 @@ cmake --build --preset debug_GCC_STM32C5A3VGT6
 
 V4 只响应来自 `192.168.0.3` 的测试流量。网口测试无需连接 ESP32 跳线。要复现串口收发，请看 [ESP32-S3 接线与测试](Firmware/Expansion/README.md#复测-esp32-s3)。
 
+### Core + Motor · 获取整车工程
+
+[c5-car 最新版](https://github.com/SmallCoral/c5-car) 包含循线小车与钢球稳控装置的 STM32 固件、MaixCAM2 识别程序和整车照片。点击 GitHub 根目录中的 `c5-car @ …` 可查看本仓库固定的版本。
+
+只看板卡设计可以跳过这一步。要下载固定版本，在 Coral-C5 根目录执行以下命令。
+
+```sh
+git -c core.longpaths=true submodule update --init -- c5-car
+```
+
+**小车项目保留了比赛时的旧版 Motor，J1 极性与本版相反。** 制板和接线请以[本版 Motor 工程及上电检查](Hardware/CoralC5-Motor/README.md#上电前)为准。
+
+<details>
+<summary>Windows 下的路径和换行提示</summary>
+
+建议把仓库放在较短的路径下，例如 `C:/Dev/Coral-C5`。小车工程中的部分模型文件名较长。
+首次检出后，Git 可能因换行符差异将旧版 Core 的部分文件标为已修改。用 `git -c core.longpaths=true -C c5-car diff --ignore-cr-at-eol` 检查是否还有其他未暂存的内容差异。
+
+</details>
+
 ## 复刻与装配
 
 - **Core** · 选料时先核对 [C7 的耐压与 ESR](Hardware/CoralC5-Core/README.md#装配注意事项)。现有图纸标注 6.3 V，ST 对这颗 VCAP 电容的要求是至少 10 V。
@@ -96,7 +116,7 @@ V4 只响应来自 `192.168.0.3` 的测试流量。网口测试无需连接 ESP3
 
 - **Core** 已通过 USB DFU 下载和按键点灯测试。
 - **Expansion** 已验证 USB / DC 切换、J-Link 烧录与调试、三灯循环、百兆全双工链路和 ESP32-S3 ROM 串口收发。两轮不同载荷长度的 ping [共发送 200 次，全部收到回复](outputs/Expansion-Bench-20261226/README.md)。
-- 10BASE-T1S、CAN FD、LIN、microSD、无线通信和 Motor 整车带载**尚未实测**。仓库未提供 ESP32 无线烧录或整车控制固件。
+- 10BASE-T1S、CAN FD、LIN、microSD、无线通信和本版 Motor 整车带载**尚未实测**。本仓库的示例未实现 ESP32 无线烧录。
 
 ## 参与开发
 
