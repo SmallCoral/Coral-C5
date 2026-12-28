@@ -1,6 +1,6 @@
 # KiCad 检查步骤
 
-[2026-12-19 三板复查](../../../docs/validation.md#三板复查)使用 KiCad 10.0.8。只看 Expansion 的工艺检查时，可以直接用[主工程复查命令](../../../docs/validation.md#主工程复查命令)。以下 PowerShell 命令在仓库根目录依次执行，安装路径不同请先修改 `$bin`。
+[结项检查](../../../docs/validation.md#三板复查)使用 KiCad 10.0.8。以下 PowerShell 命令在仓库根目录依次执行，安装路径不同请先修改 `$bin`。
 
 **检查脚本会写入网表、CSV 和 JSON。** 请在副本中检查。手工修改过的工程不要重跑生成器，也不要在原板保存重填铜结果。
 
@@ -41,7 +41,7 @@ foreach ($name in 'Core','Expansion','Motor') {
     $opts = @('--schematic-parity','--severity-all','--all-track-errors','--format','json','--exit-code-violations')
     & $cli pcb drc @opts -o "$dir/docs/drc-saved.json" "$base.kicad_pcb"
     "$name DRC saved $LASTEXITCODE"
-    if ($LASTEXITCODE -notin 0,5) { throw "$name 已存铜区 DRC 执行失败" }
+    if ($LASTEXITCODE -notin 0,5) { throw "$name 已保存铜区 DRC 执行失败" }
     & $cli pcb drc @opts --refill-zones -o "$dir/docs/drc.json" "$base.kicad_pcb"
     "$name DRC refill $LASTEXITCODE"
     if ($LASTEXITCODE -notin 0,5) { throw "$name 重填铜区 DRC 执行失败" }
@@ -67,7 +67,7 @@ Pop-Location
 $tmp
 ```
 
-**阅读 Motor 检查结果**　先看 KiCad 原生报告，再对照功能引脚、位号关联和模型检查。`verify_schematic.py` 同时比较 2026-11-08 的历史基线。本次仍有 [4 项差异](../../../docs/validation.md#motor-修正范围)，其中一项预期 J1 未绑定模型。脚本的 `date`、`motor_pcb_update_pending` 和 `pcb_drc_run` 保留旧版含义。判断本次连通性请看刚导出的网表、`drc-saved.json` 和 `drc.json`。新增差异应另行定位。
+**阅读 Motor 检查结果**　先看 KiCad 原生报告，再对照功能引脚、位号关联和模型检查。`verify_schematic.py` 同时比较 2026-11-08 的历史基线。本次仍有 [4 项差异](../../../docs/validation.md#motor-基准差异)，其中一项预期 J1 未绑定模型。脚本的 `date`、`motor_pcb_update_pending` 和 `pcb_drc_run` 保留旧版含义。判断本次连通性请看刚导出的网表、`drc-saved.json` 和 `drc.json`。新增差异应另行定位。
 
 **历史脚本** [verify_split.py](verify_split.py) 假设旧版 Expansion B1 的 J8/J9 和 C3，且会重写两板 BOM。上面的命令跳过它。B4-S 应使用当前网表、[98 触点表](../interface.csv)和[排针表](../../CoralC5-Expansion/docs/header_pinout.csv)复核。
 
@@ -79,4 +79,4 @@ $tmp
 | [verify_pcb_sync.py](../../CoralC5-Motor/tools/verify_pcb_sync.py) | 按层次路径与符号 UUID 查找封装，检查关联和焊盘网络。报告保存在副本的 `docs/sync.json` |
 | [verify_3d_models.py](../../CoralC5-Motor/tools/verify_3d_models.py) | 核对模型文件、绑定及来源记录，不能据此认定实物插合通过 |
 
-`sexpr.py` 解析 KiCad 文件，`pin_functions.py` 读取本地 DS15137 复用表。检查日期以实际运行时间为准，部分脚本沿用引脚规划日期或旧的限制说明。结果和仍需处理的问题见[验证与待办](../../../docs/validation.md)。
+`sexpr.py` 解析 KiCad 文件，`pin_functions.py` 读取本地 DS15137 复用表。检查日期以实际运行时间为准，部分脚本沿用引脚规划日期或旧的限制说明。结果和仍需处理的问题见[结项检查](../../../docs/validation.md)。

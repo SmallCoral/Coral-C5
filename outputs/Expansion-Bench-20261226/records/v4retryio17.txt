@@ -1,0 +1,13 @@
+STM32 UART3 baud 115200 TX 122 RX 147 errors 0 timeout 0
+ESP32-S3 id 9. I/O readbacks: 0xa00 0xa00 0xb00 0xb00 0x3c 0x100 0x100 0x1c0
+STM32 UART3 baud 115200 TX 182 RX 105 errors 0 timeout 0
+I/O replies 7
+STM32 UART3 baud 115200 TX 122 RX 148 errors 0 timeout 0
+ESP32-S3 id 9. I/O readbacks: 0x1800 0x1b00 0x1800 0x1800 0x92 0xc 0x500 0x1c0
+UART0 now RX IO18, TX IO17. GPIO43 output disabled, GPIO44 input disabled.
+STM32 UART3 baud 115200 TX 280 RX 730 errors 0 timeout 0
+5 rounds: ROM SYNC packets 40 of 40, chip-ID=9 5 of 5
+Rebooting ESP32-S3 normally to clear temporary settings
+STM32 UART3 baud 115200 TX 0 RX 5672 errors 0 timeout 0
+UART marker 'invalid header'
+Valid framed replies: 0 SYNC 0

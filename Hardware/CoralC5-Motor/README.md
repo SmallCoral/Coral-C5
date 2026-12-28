@@ -1,30 +1,19 @@
 # CoralC5-Motor M2.8P2
 
-这块小车底板通过 J14 连接 Core，提供两路 DRV8874 轮驱动、编码器输入、电流反馈、TFT、四个按键、八路灰度、蓝牙、步进和视觉模块接口。
+[KiCad 工程](CoralC5-Motor.kicad_pro) · [主原理图](CoralC5-Motor.kicad_sch) · [PCB](CoralC5-Motor.kicad_pcb) · [板端接口](docs/interfaces.md) · [39 路功能分配](docs/functional-pinout.csv) · [采购表](docs/bom/README.md)
 
-**2026-12-19 已修正 J1 极性。** 原理图和 PCB 已同步，旧版电源转接板不能沿用。上电前按[电源输入勘误](docs/interfaces.md#电源输入勘误)核对实板和线束。
+通过 J14 接入 Core。两路 DRV8874 驱动车轮，配套编码器、电流反馈、TFT、四个按键、八路灰度、蓝牙、串口步进和视觉模块接口。仓库未提供整车控制固件。
 
-## 打开与核对
+## 上电前
 
-| 用途 | 文件 |
-| --- | --- |
-| 在 KiCad 10 中编辑 | [工程](CoralC5-Motor.kicad_pro) · [主原理图](CoralC5-Motor.kicad_sch) · [PCB](CoralC5-Motor.kicad_pcb) |
-| 查看电路 | [现行电源原理图](02_Power.kicad_sch) · [电源与接口](docs/interfaces.md) · [旧版 PDF，J1 极性已过时](docs/CoralC5-Motor_Schematic.pdf) |
-| 编写驱动前查信号 | [39 路功能分配](docs/functional-pinout.csv) · [Core 98 触点表](../Shared/interface.csv) |
-| 核对元件 | [设计 BOM 草表](docs/BOM.csv) · [采购快照及替代件限制](docs/bom/README.md) |
-| 查封装和模型 | [模型来源](Models/README.md) · [厂家资料](docs/sources/README.md) · [第三方声明](../../THIRD_PARTY.md) |
-| 复核设计 | [当前验证结果](../../docs/validation.md#三板复查) · [合并时的问题清单](../../docs/validation.md#motor-m28p2) · [临时副本检查步骤](../Shared/design_tools/README.md) |
+**先查 J1。** 元件面向上、XT60PW-M 插口朝左时，正极在上（2 脚，经 F1），负极在下（1 脚，GND）。2026-12-19 修正了极性，旧板、旧线束和反极性转接板不能直接沿用。断电按[实物核对表](docs/interfaces.md#电源输入勘误)测通断。
 
-## 当前状态
+- [电源图](02_Power.kicad_sch)中两路 AP64500 分别供外设与相机。J10 只控制轮驱动使能，步进电源和 VM 仍可能带电。
+- 插入核心板前核对 [J13 / J14 触点方向](../Shared/interface.md)，拔下所有外接电源。J8 是四线 SWD 座，见[接线表](../../Firmware/README.md#swd-接线和烧录)。
+- 接线按[接口表](docs/interfaces.md)查板端焊盘号，再按[功能分配](docs/functional-pinout.csv)查 Core 触点、GPIO、定时器及复用功能。其他项目的左右轮方向和灰度线束不能直接套用。
 
-2026-12-13 合并自 `c5-car` 的 `ba8ea08`。主原理图和 9 个子页共 142 个实体位号、184 个网络。现有 146 个封装、749 段走线和 878 个过孔。四个 M3 安装孔 H3～H6 仅在 PCB 中定义，TFT 安装孔仍为 H1、H2。
+## 装配和复核
 
-2026-12-19 修正两组驱动器周边的装配间距、J14 固定焊盘的避孔缺口和 J1 丝印。KiCad 10.0.8 的 ERC、保存及重铺后的 DRC、未连接和原理图一致性检查均为零项。[验证记录](../../docs/validation.md#三板复查)列出旧脚本仍报告的基线差异。
+10 页原理图，142 个实体位号。PCB 有 146 个封装，其中 H3～H6 是仅在 PCB 上的 M3 安装孔。H1、H2 用于 TFT。装配前核实[外形和模型](Models/README.md)、[原厂资料](docs/sources/README.md)及[备料表限制](docs/bom/README.md)。
 
-[本仓库的应用](../../Firmware/README.md) 只演示按键和 LED。来源项目记录过实车联调，其整车固件、车轮方向映射和灰度线束顺序不能直接套用于另一台车。
-
-## 历史资料
-
-- [2026-11-21 来源工程快照](docs/handoff-2026-11-21/snapshot.json) 记录当时的源文件哈希及检查结果。该次使用的 Core 与本仓库不同。
-- [2026-10-27 电池估算](docs/battery_assessment.md) 仅覆盖 M1 的旧负载假设。M2.8P2 的两路降压与模块负载见[当前接口说明](docs/interfaces.md)。
-- `docs/baseline-*`、旧网表、PDF、BOM 和检查 JSON 供追溯。复查时从当前原理图重新导出网表，保留本地库和 `Models/`。旧版本生成脚本会覆盖手工修改，请勿用它们重建设计。
+三板的 KiCad 检查结果和 [Motor 基准差异](../../docs/validation.md#motor-基准差异)均已记录。旧校验器依赖的 PDF 和基线网表保留在 `docs/`，其中的 J1 极性已经过时。接线、制板使用本页顶部的源工程。未实测本版插座极性、整车带载、堵转保护、回生或温升。

@@ -1,0 +1,16 @@
+2026-12-26T21:40:00.4190684+08:00
+Initial rx=282 tx=97440
+Interface 16 Realtek 100 Mbps / source 192.168.0.3 on-link 192.168.0.32
+2026-12-26T21:40:02.453 0 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:40:02.706 1 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:40:02.959 2 status 0 RTT ms 1 target and payload OK True
+Replies 3 / 3
+
+State            : Reachable
+LinkLayerAddress : 02-C5-A3-00-00-20
+
+
+
+ReceivedBytes        : 564
+SentBytes            : 98440
+ReceivedPacketErrors : 0

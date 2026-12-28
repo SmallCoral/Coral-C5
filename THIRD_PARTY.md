@@ -23,7 +23,7 @@ Expansion B2、B3 的 ESP32-S3-WROOM-1 和 1U 封装与 STEP 取自 [Espressif K
 
 B4-S 的 [ESP32-S3 板边封装](Hardware/CoralC5-Expansion/ModuleInput.pretty/ESP32-S3-WROOM-1_Edge.kicad_mod)沿用上述 Espressif 库资源。SW6 的 [STEP](Hardware/CoralC5-Expansion/Models/DEALON_SS-12D10-G5_PackageReference_C2998777.step) 与 [Motor 的同名参考模型](Hardware/CoralC5-Motor/Models/DEALON_SS-12D10-G5_PackageReference_C2998777.step)相同。它只用于检查占位，不能据此确定实物尺寸。J2 和 RJ45 使用本地简化外形。
 
-B4-S 的 [TI DDA0008B](Hardware/CoralC5-Expansion/Models/TI_DDA0008B_PowerPAD-8.step) 和 [Coilank NR1050](Hardware/CoralC5-Expansion/Models/Coilank_NR1050_10x10x5.1mm.step) 是根据[尺寸图](Hardware/CoralC5-Expansion/docs/LMR14050.md#资料与封装)在本地制作的简化占位模型。X4 的旧 TXC 7M 封装保留在库中。本版使用 [XOS、USBLC6 和 Rubycon MU 的建议焊盘](Hardware/CoralC5-Expansion/docs/ethernet-50mhz.md)，U21 的裸露焊盘另做阻焊与锡膏分窗。U31 基于 KiCad 10 的 `TSSOP-8_4.4x3mm_P0.65mm`，按 [TI PW0008A 推荐尺寸](https://www.ti.com/lit/ds/symlink/lmk1c1102.pdf#page=25)调整焊盘、装配边界和 1 脚标记。C98 的 1812 外形及两者的通用 STEP 来自 KiCad 10 安装库。C98 与 X4 模型仅供占位，器件高度以实物为准。[CN13、U20 和 U4 的调整](docs/validation.md#三处本地封装调整)保留了 GCT、ST 和 Microchip 的资料入口。旧版 E-Switch 封装随历史库保留，当前 SW6 使用 SS12D10G5。
+B4-S 的 [TI DDA0008B](Hardware/CoralC5-Expansion/Models/TI_DDA0008B_PowerPAD-8.step) 和 [Coilank NR1050](Hardware/CoralC5-Expansion/Models/Coilank_NR1050_10x10x5.1mm.step) 是根据[尺寸图](Hardware/CoralC5-Expansion/docs/LMR14050.md#资料与封装)在本地制作的简化占位模型。X4 的旧 TXC 7M 封装保留在库中。本版使用 [XOS、USBLC6 和 Rubycon MU 的建议焊盘](Hardware/CoralC5-Expansion/docs/ethernet-50mhz.md)，U21 的裸露焊盘另做阻焊与锡膏分窗。U31 基于 KiCad 10 的 `TSSOP-8_4.4x3mm_P0.65mm`，按 [TI PW0008A 推荐尺寸](https://www.ti.com/lit/ds/symlink/lmk1c1102.pdf#page=25)调整焊盘、装配边界和 1 脚标记。C98 的 1812 外形及两者的通用 STEP 来自 KiCad 10 安装库。C98 与 X4 模型仅供占位，器件高度以实物为准。[CN13、U20 和 U4 的调整](Hardware/Shared/sources/README.md#三处本地封装调整)保留了 GCT、ST 和 Microchip 的资料入口。旧版 E-Switch 封装随历史库保留，当前 SW6 使用 SS12D10G5。
 
 B1 的 U4、J3、Y3 以及 SW1 至 SW5 的 `GENERIC_` 模型是通用外形替代，具体限制写在 [双板说明](Hardware/Shared/interface.md) 中。它们不能代替厂家的精确结构模型。分立 LED 使用 KiCad 原模型，按用户现有颜色调整了显示材质，几何尺寸未改。
 
@@ -44,6 +44,8 @@ Expansion B3-M 的 [CN4](Hardware/CoralC5-Expansion/README.md#cn4-调试口)按�
 旧版 Expansion B3 的 [CN4](Hardware/CoralC5-Expansion/README.md#cn4-调试口)符号按实物转接板定义。[封装](Hardware/CoralC5-Expansion/DevBoard.pretty/IDC__WR-BHD_62501021621_2x05_P2.00mm_Vertical.kicad_mod)与[简化模型](Hardware/CoralC5-Expansion/Models/GENERIC_IDC_2x05_P2.00mm_17.2x5.5mm.wrl)按 [Würth 62501021621 尺寸图](https://www.we-online.com/components/products/datasheet/62501021621.pdf)绘制。模型只表示外廓、缺口和针位，实际配合待确认。
 
 Expansion B3 的电路参考 [ST MB2310B](docs/mb2310b.md)。主控与 USB-C 等复用本仓库 Core 的项目库，新增通用封装和模型取自 KiCad 10 安装库。LAN8742A、LAN8651 的周边焊盘按 Microchip 推荐尺寸调整，模型使用项目相对路径。J3、SW1～SW5、L3、U21 为通用外形，其中 U21 的模型中心焊盘为 3.45 mm，电气封装按 3.50 mm。L3 只表示外包尺寸。原厂项目、商标及其许可归原权利人，参见 [ST 开放平台许可](https://www.st.com/resource/en/license_agreement/open_platform_license_agreement.pdf)。
+
+[AT8236 模块资料](Hardware/Source/AT8236)是随原项目提供的参考图，权利归原作者。当前 Motor 使用 DRV8874，请按[本版接口](Hardware/CoralC5-Motor/docs/interfaces.md)查线。
 
 ## 珊瑚 Logo
 

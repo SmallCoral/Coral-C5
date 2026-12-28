@@ -1,10 +1,10 @@
-# Expansion B4-S 双网口备料与首板检查
+# Expansion B4-S 以太网装配与检查
 
 [底板接口与供电](../README.md) · [百兆原理图](../04_Ethernet.kicad_sch) · [T1S 原理图](../11_10BASE_T1S.kicad_sch) · [主 PCB](../CoralC5-Expansion.kicad_pcb) · [检查结果](../../../docs/validation.md#三板复查)
 
-**2026-12-19 改版。** 百兆口 J3 使用独立的 50 MHz 时钟源和 RMII，单对口 CN18 仍用 25 MHz 晶体和 SPI3。两路要分开调试。装配前先确认 C98 的实物、端口插合和 QFN 阻焊工艺。以下为设计值与测试方法，尚无实板测试结果。
+J3 使用外部 50 MHz 时钟和 RMII，CN18 使用 25 MHz 晶体和 SPI3。[2026-12-26 样板测试](../../../outputs/Expansion-Bench-20261226/README.md#j3-链路与回显)读到 LAN8742A 的 ID，并协商至 100 Mbit/s 全双工。CN18 的 10BASE-T1S 未作实板测试。下文时序为设计预算。
 
-## 本次备料变化
+## 关键器件
 
 | 位号 | 选型与数量 | 装配要点 |
 | --- | --- | --- |
@@ -12,12 +12,12 @@
 | U31 | [TI LMK1C1102PWR](https://www.ti.com/lit/ds/symlink/lmk1c1102.pdf)，C2859546 × 1 | [PW0008A，4.4 × 3 mm](#u31-装配核对)，2 脚 1G 置高，6 脚 VDD，5、7 脚不接。C66、C109、C110 分别给 X4、U31、U30 去耦，均为 100 nF |
 | R76、R144、C68 | 33 Ω、56 Ω、15 pF C0G 各 1 | 分别为 MCU 路串阻、PHY 路串阻和 PHY 端对地电容。均按首装值备料，需用实测边沿与时序决定最终值 |
 | U30 | [TI TLV803EA29DBZR](https://www.ti.com/lit/ds/symlink/tlv803e.pdf)，C1852114 × 1 | SOT-23-3，低有效开漏输出。核对后缀 A29，对应 2.93 V 门限、典型 200 ms 释放延时 |
-| U18、U32 | [ST USBLC6-2SC6](https://www.st.com/resource/en/datasheet/usblc6-2.pdf#page=10)，C7519 × 2 | SOT-23-6L，每片保护一对信号。U3 另用 1 片，同料共 3 片，可先查个人库存 P1410。C24、C111 各 100 nF |
+| U18、U32 | [ST USBLC6-2SC6](https://www.st.com/resource/en/datasheet/usblc6-2.pdf#page=10)，C7519 × 2 | SOT-23-6L，每片保护一对信号。U3 另用 1 片，同料共 3 片。C24、C111 各 100 nF |
 | C112 | 三星 CL10B223KB8NNNC，C21122 × 1 | 0603，22 nF / 50 V，X7R。J3 中心抽头旁路，与 C105、C106 同料 |
-| C98 | [Rubycon 16MU475MC14532，C5281146](https://www.lcsc.com/product-detail/C5281146.html) × 1 | 4.7 µF / 16 V，1812，低 ESR 金属化薄膜。国内现货未确认。请核对完整料号，不能用普通 0805 陶瓷电容代替 |
-| D2、C108 | MDD SS34，C8678 × 1 和 4.7 µF / 16 V X7R，0805 × 1 | USB 档隔离与 U20 输出旁路。D2 可先查 P1408，D1 仍用 SS14。细节见[电源说明](LMR14050.md) |
+| C98 | [Rubycon 35MU475KC44532，C3778321](https://www.lcsc.com/product-detail/C3778321.html) × 1 | 最终采购表为 4.7 µF / 35 V，±10%，1812 金属化薄膜。早期候选为 16MU475MC14532。应按低 ESR 薄膜要求复核，不能用普通 0805 陶瓷电容替代 |
+| D2、C108 | MDD SS34，C8678 × 1 和 4.7 µF / 16 V X7R，0805 × 1 | USB 档隔离与 U20 输出旁路。D1 仍用 SS14。细节见[电源说明](LMR14050.md) |
 
-以上只列改版相关用料。采购前从本版原理图重新导出 BOM，核对库存余量、起购量和实时报价。R3、R4、R57 默认不装，TP9 为测试焊盘。旧 BOM 与旧布局图仅供回查。
+完整选料见[整板 BOM](../../../outputs/README.md#expansion-b4-s)。装配前核对 U4、U21 的 QFN 阻焊分窗、U31 引脚跨度与 J3 插合。
 
 ## U31 装配核对
 

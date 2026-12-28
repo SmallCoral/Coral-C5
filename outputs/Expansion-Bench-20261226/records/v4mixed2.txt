@@ -1,0 +1,115 @@
+2026-12-26T21:43:41.3405061+08:00
+Initial rx=52752 tx=169282
+Interface 16 Realtek 100 Mbps / source 192.168.0.3 on-link 192.168.0.32
+2026-12-26T21:43:44.775 0 payload 16 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:44.873 1 payload 31 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:44.965 2 payload 32 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:45.058 3 payload 55 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:45.153 4 payload 64 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:45.247 5 payload 127 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:45.341 6 payload 511 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:45.434 7 payload 1024 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:45.530 8 payload 1401 status 0 RTT ms 3 target and payload OK True
+2026-12-26T21:43:45.621 9 payload 1472 status 0 RTT ms 3 target and payload OK True
+2026-12-26T21:43:45.716 10 payload 16 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:45.809 11 payload 31 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:45.903 12 payload 32 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:45.996 13 payload 55 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:46.090 14 payload 64 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:46.186 15 payload 127 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:46.280 16 payload 511 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:46.372 17 payload 1024 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:46.468 18 payload 1401 status 0 RTT ms 3 target and payload OK True
+2026-12-26T21:43:46.558 19 payload 1472 status 0 RTT ms 3 target and payload OK True
+2026-12-26T21:43:46.655 20 payload 16 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:46.746 21 payload 31 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:46.839 22 payload 32 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:46.932 23 payload 55 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:47.027 24 payload 64 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:47.118 25 payload 127 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:47.211 26 payload 511 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:47.307 27 payload 1024 status 0 RTT ms 3 target and payload OK True
+2026-12-26T21:43:47.399 28 payload 1401 status 0 RTT ms 3 target and payload OK True
+2026-12-26T21:43:47.497 29 payload 1472 status 0 RTT ms 3 target and payload OK True
+2026-12-26T21:43:47.588 30 payload 16 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:47.681 31 payload 31 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:47.776 32 payload 32 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:47.869 33 payload 55 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:47.962 34 payload 64 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:48.053 35 payload 127 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:48.146 36 payload 511 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:48.241 37 payload 1024 status 0 RTT ms 3 target and payload OK True
+2026-12-26T21:43:48.335 38 payload 1401 status 0 RTT ms 3 target and payload OK True
+2026-12-26T21:43:48.431 39 payload 1472 status 0 RTT ms 3 target and payload OK True
+2026-12-26T21:43:48.527 40 payload 16 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:48.617 41 payload 31 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:48.713 42 payload 32 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:48.806 43 payload 55 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:48.898 44 payload 64 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:48.991 45 payload 127 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:49.084 46 payload 511 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:49.180 47 payload 1024 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:49.274 48 payload 1401 status 0 RTT ms 3 target and payload OK True
+2026-12-26T21:43:49.369 49 payload 1472 status 0 RTT ms 3 target and payload OK True
+2026-12-26T21:43:49.461 50 payload 16 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:49.555 51 payload 31 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:49.646 52 payload 32 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:49.740 53 payload 55 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:49.835 54 payload 64 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:49.926 55 payload 127 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:50.023 56 payload 511 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:50.114 57 payload 1024 status 0 RTT ms 3 target and payload OK True
+2026-12-26T21:43:50.209 58 payload 1401 status 0 RTT ms 3 target and payload OK True
+2026-12-26T21:43:50.305 59 payload 1472 status 0 RTT ms 3 target and payload OK True
+2026-12-26T21:43:50.399 60 payload 16 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:50.492 61 payload 31 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:50.586 62 payload 32 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:50.679 63 payload 55 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:50.770 64 payload 64 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:50.864 65 payload 127 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:50.957 66 payload 511 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:51.048 67 payload 1024 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:51.142 68 payload 1401 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:51.240 69 payload 1472 status 0 RTT ms 3 target and payload OK True
+2026-12-26T21:43:51.333 70 payload 16 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:51.426 71 payload 31 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:51.518 72 payload 32 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:51.610 73 payload 55 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:51.703 74 payload 64 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:51.797 75 payload 127 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:51.892 76 payload 511 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:51.987 77 payload 1024 status 0 RTT ms 3 target and payload OK True
+2026-12-26T21:43:52.081 78 payload 1401 status 0 RTT ms 3 target and payload OK True
+2026-12-26T21:43:52.177 79 payload 1472 status 0 RTT ms 3 target and payload OK True
+2026-12-26T21:43:52.268 80 payload 16 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:52.362 81 payload 31 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:52.457 82 payload 32 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:52.547 83 payload 55 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:52.640 84 payload 64 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:52.732 85 payload 127 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:52.828 86 payload 511 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:52.920 87 payload 1024 status 0 RTT ms 3 target and payload OK True
+2026-12-26T21:43:53.017 88 payload 1401 status 0 RTT ms 3 target and payload OK True
+2026-12-26T21:43:53.112 89 payload 1472 status 0 RTT ms 3 target and payload OK True
+2026-12-26T21:43:53.207 90 payload 16 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:53.300 91 payload 31 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:53.392 92 payload 32 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:53.487 93 payload 55 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:53.580 94 payload 64 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:53.671 95 payload 127 status 0 RTT ms 1 target and payload OK True
+2026-12-26T21:43:53.765 96 payload 511 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:53.862 97 payload 1024 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:53.955 98 payload 1401 status 0 RTT ms 2 target and payload OK True
+2026-12-26T21:43:54.051 99 payload 1472 status 0 RTT ms 3 target and payload OK True
+Valid payloads by size (10 each) {16: 10, 31: 10, 32: 10, 55: 10, 64: 10, 127: 10, 511: 10, 1024: 10, 1401: 10, 1472: 10}
+Min / mean / max ms 1 1.76 3
+Replies 100 / 100
+
+State            : Reachable
+LinkLayerAddress : 02-C5-A3-00-00-20
+
+
+
+ReceivedBytes        : 104362
+SentBytes            : 224365
+ReceivedPacketErrors : 0

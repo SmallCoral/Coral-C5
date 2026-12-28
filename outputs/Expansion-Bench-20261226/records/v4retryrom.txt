@@ -1,0 +1,7 @@
+2026-12-26T21:43:01 rom
+STM32 UART3 baud 115200 TX 56 RX 628 errors 0 timeout 0
+UART marker 'ESP-ROM:esp32s3'
+UART marker 'waiting for download'
+UART marker 'DOWNLOAD(USB/UART0)'
+UART marker 'invalid header'
+Valid framed replies: 0 SYNC 0

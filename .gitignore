@@ -75,3 +75,26 @@ Hardware/Shared/sources/*_drawing.png
 # Identical procurement copies are tracked in docs/bom/
 /Hardware/CoralC5-Motor/docs/CoralC5-Motor_立创BOM_*_2026-11-09.xlsx
 
+# Local copies of bench builds, probe transcripts and intermediate measurements.
+# Final sources live in Firmware/Expansion. Keep only the reviewed capture set.
+/outputs/Expansion-Bench-20261226/bench-v3/
+/outputs/Expansion-Bench-20261226/bench-v4/
+/outputs/Expansion-Bench-20261226/J14-TX.png
+/outputs/Expansion-Bench-20261226/TX-J14.png
+/outputs/Expansion-Bench-20261226/TX-loc.png
+/outputs/Expansion-Bench-20261226/TX-R.png
+/outputs/Expansion-Bench-20261226/records/*
+!/outputs/Expansion-Bench-20261226/records/directping1.txt
+!/outputs/Expansion-Bench-20261226/records/edgeping4.txt
+!/outputs/Expansion-Bench-20261226/records/repairping1.txt
+!/outputs/Expansion-Bench-20261226/records/known10ping.txt
+!/outputs/Expansion-Bench-20261226/records/known100ping.txt
+!/outputs/Expansion-Bench-20261226/records/v4regular.txt
+!/outputs/Expansion-Bench-20261226/records/v4mixed[12].txt
+!/outputs/Expansion-Bench-20261226/records/jlink-excerpts.txt
+!/outputs/Expansion-Bench-20261226/records/v4retryio17.txt
+!/outputs/Expansion-Bench-20261226/records/v4retryj4.txt
+!/outputs/Expansion-Bench-20261226/records/v4retryrom.txt
+!/outputs/Expansion-Bench-20261226/records/v4retrysync.txt
+!/outputs/Expansion-Bench-20261226/bench.bin
+

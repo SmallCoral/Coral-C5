@@ -1,0 +1,16 @@
+2026-12-26T21:06:24.9312597+08:00
+Initial rx=0 tx=65500
+Interface 16 Realtek 10 Mbps / source 192.168.0.3 on-link 192.168.0.32
+2026-12-26T21:06:27.873 0 no echo, Win32 error 11010
+2026-12-26T21:06:28.873 1 no echo, Win32 error 11010
+2026-12-26T21:06:29.874 2 status 11003 RTT ms 749 target and payload OK False
+Replies 0 / 3
+
+State            : Unreachable
+LinkLayerAddress : 00-00-00-00-00-00
+
+
+
+ReceivedBytes        : 0
+SentBytes            : 65626
+ReceivedPacketErrors : 0

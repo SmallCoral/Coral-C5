@@ -1,0 +1,4 @@
+2026-12-26T21:43:03 sync
+STM32 UART3 baud 115200 TX 56 RX 146 errors 0 timeout 0
+Valid framed replies: 9 SYNC 8
+ROM chip ID = 9 ESP32-S3

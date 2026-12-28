@@ -4,7 +4,7 @@
 
 ## Skills
 
-- 后续开发继续使用 `mthines/agent-skills`，按实际任务加载适用的 Skills 和规则；安装版本、清单及支持树位置见 [Skills 记录](docs/skills.md)。
+- 后续开发继续使用 [mthines/agent-skills 固定版本](https://github.com/mthines/agent-skills/tree/2b8d75d325c4816c4c1f5f3e982f682442b79c5d)，按实际任务加载适用的 Skills 和规则。先查本机技能目录，缺少入口或支持文件时核对同版本的 `skills/`、`agents/` 和对应规则。
 - 文档任务使用 `docs`，命令和行为声明使用 `verify-behavior` 核验；提交前的独立审查使用 `review-loop` 的本地模式或适用的 PR 模式。
 - 没有 UI、视频、遥测或代码修改时，不为调用所有 Skills 而制造相关任务；在审查记录中合并说明不适用项。
 - 缺少 Skill 或支持文件时明确报告，不能把未执行的流程写成已通过。

@@ -1,0 +1,2 @@
+STM32 UART3 baud 115200 TX 280 RX 730 errors 0 timeout 0
+5 rounds: ROM SYNC packets 40 of 40, chip-ID=9 5 of 5
