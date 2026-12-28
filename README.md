@@ -1,32 +1,44 @@
 <p align="center">
-  <img src="Hardware/Shared/branding/coral-logo.svg" width="80" alt="SmallCoral">
+  <img src="Hardware/Shared/branding/coral-logo.svg" width="72" alt="SmallCoral">
 </p>
 
 <h1 align="center">Coral-C5</h1>
 
-<p align="center">
-  <strong>基于 STM32C5A3VGT6 的模块化开发平台</strong><br>
-  Core 核心板 · Expansion 通信底板 · Motor 双轮驱动底板
-</p>
+<p align="center"><strong>STM32C5A3VGT6 模块化开发平台</strong></p>
 
 <p align="center">
   <a href="#快速开始">快速开始</a> ·
-  <a href="docs/README.md">使用手册</a> ·
-  <a href="Firmware/README.md">固件与烧录</a> ·
-  <a href="outputs/README.md">BOM 与装配</a> ·
+  <a href="docs/README.md">手册</a> ·
+  <a href="Firmware/README.md">固件</a> ·
+  <a href="outputs/README.md">BOM</a> ·
   <a href="docs/validation.md">验证记录</a>
 </p>
 
-**Coral-C5** 的核心板可以通过 USB-C 独立运行。把它插到 **Expansion** 上，就能在实验台上调试以太网和串口。换上 **Motor**，同一块核心板就可以用于双轮小车。两块底板共用 [98 触点金手指接口](Hardware/Shared/interface.md)，各自有独立的外设引脚分配。
+<table>
+  <tr>
+    <td align="center" valign="bottom" width="33%">
+      <a href="docs/images/core-3d.png"><img src="docs/images/core-3d.png" width="100%" alt="Core B1 核心板 3D 渲染图，前沿是 98 触点金手指"></a><br>
+      <a href="Hardware/CoralC5-Core/README.md"><strong>Core</strong></a><br>
+      <sub>70 × 51.45</sub>
+    </td>
+    <td align="center" valign="bottom" width="33%">
+      <a href="docs/images/expansion-3d.png"><img src="docs/images/expansion-3d.png" width="100%" alt="Expansion B4-S 通信底板 3D 渲染图，左侧为 ESP32-S3，前沿为网口和 microSD 卡座"></a><br>
+      <a href="Hardware/CoralC5-Expansion/README.md"><strong>Expansion</strong></a><br>
+      <sub>90 × 82</sub>
+    </td>
+    <td align="center" valign="bottom" width="33%">
+      <a href="docs/images/motor-3d.png"><img src="docs/images/motor-3d.png" width="100%" alt="Motor M2.8P2 双轮驱动底板 3D 渲染图，左侧为 XT60 电源座，前沿为四个按键"></a><br>
+      <a href="Hardware/CoralC5-Motor/README.md"><strong>Motor</strong></a><br>
+      <sub>100 × 100</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>板框尺寸（mm） · 各图独立缩放 · 点击查看 3D 原图</sub></p>
+
+**Core** 核心板可通过 USB-C 独立运行。插上 **Expansion** 通信底板，可以调试以太网和串口。换成 **Motor** 电机底板，同一块核心板就能用于双轮小车。两块底板共用 [98 触点金手指接口](Hardware/Shared/interface.md)，外设引脚按底板分配。
 
 仓库包含三套 [KiCad 硬件设计](Hardware/)、两份 [STM32 示例固件](Firmware/README.md)，以及配套的[物料清单、装配图和实测记录](outputs/README.md)。
-
-<p align="center">
-  <a href="Hardware/CoralC5-Core/README.md">
-    <img src="Hardware/CoralC5-Core/docs/placement_top.png" width="440" alt="Core B1 元件面渲染图，右侧为 USB-C，下方为 J13 金手指">
-  </a><br>
-  <sub>Core B1 · STM32C5A3VGT6 · 70 × 51.45 mm</sub>
-</p>
 
 ## 硬件一览
 

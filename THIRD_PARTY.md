@@ -21,7 +21,9 @@ ST 设备支持包、HAL 和系统调用代码保留了原文件头及随附许�
 
 Expansion B2、B3 的 ESP32-S3-WROOM-1 和 1U 封装与 STEP 取自 [Espressif KiCad 库 d5b68fd](https://github.com/espressif/kicad-libraries/tree/d5b68fd9269c639b3a60681e00b91df33b4db4a3)，保留其 [CC BY-SA 4.0 及设计使用例外](Hardware/CoralC5-Expansion/Espressif-LICENSE.md)。两个 STEP 保持原文件。封装改用 `${KIPRJMOD}/Models` 相对路径，1 版的 41 号焊盘去掉两处完全重合的重复定义，保留九个不同位置的接地焊盘。两个本地符号按乐鑫手册表 3-1 分组绘制。
 
-B4-S 的 [ESP32-S3 板边封装](Hardware/CoralC5-Expansion/ModuleInput.pretty/ESP32-S3-WROOM-1_Edge.kicad_mod)沿用上述 Espressif 库资源。SW6 的 [STEP](Hardware/CoralC5-Expansion/Models/DEALON_SS-12D10-G5_PackageReference_C2998777.step) 与 [Motor 的同名参考模型](Hardware/CoralC5-Motor/Models/DEALON_SS-12D10-G5_PackageReference_C2998777.step)相同。它只用于检查占位，不能据此确定实物尺寸。J2 和 RJ45 使用本地简化外形。
+B4-S 的 [ESP32-S3 板边封装](Hardware/CoralC5-Expansion/ModuleInput.pretty/ESP32-S3-WROOM-1_Edge.kicad_mod)沿用上述 Espressif 库资源。SW6 的 [STEP](Hardware/CoralC5-Expansion/Models/DEALON_SS-12D10-G5_PackageReference_C2998777.step) 与 [Motor 的同名参考模型](Hardware/CoralC5-Motor/Models/DEALON_SS-12D10-G5_PackageReference_C2998777.step)相同。它只用于检查占位，不能据此确定实物尺寸。
+
+Expansion 的 [J2 直流座](Hardware/CoralC5-Expansion/Models/XKB_DC005_A0_Envelope.wrl)和 [J3 网口](Hardware/CoralC5-Expansion/Models/GENERIC_HR911105A_ENVELOPE.wrl)由本项目分别依据 [XKB DC-005-5A-2.0 A0](Hardware/CoralC5-Motor/docs/sources/DC005_XKB.pdf) 与 [HanRun HR911105A A/2 第 2～3 页](Hardware/Shared/sources/HR911105A_Hanrun.pdf#page=2)重建。引脚位置对应项目封装，内部弹片和外壳细节仅作装配示意。
 
 B4-S 的 [TI DDA0008B](Hardware/CoralC5-Expansion/Models/TI_DDA0008B_PowerPAD-8.step) 和 [Coilank NR1050](Hardware/CoralC5-Expansion/Models/Coilank_NR1050_10x10x5.1mm.step) 是根据[尺寸图](Hardware/CoralC5-Expansion/docs/LMR14050.md#资料与封装)在本地制作的简化占位模型。X4 的旧 TXC 7M 封装保留在库中。本版使用 [XOS、USBLC6 和 Rubycon MU 的建议焊盘](Hardware/CoralC5-Expansion/docs/ethernet-50mhz.md)，U21 的裸露焊盘另做阻焊与锡膏分窗。U31 基于 KiCad 10 的 `TSSOP-8_4.4x3mm_P0.65mm`，按 [TI PW0008A 推荐尺寸](https://www.ti.com/lit/ds/symlink/lmk1c1102.pdf#page=25)调整焊盘、装配边界和 1 脚标记。C98 的 1812 外形及两者的通用 STEP 来自 KiCad 10 安装库。C98 与 X4 模型仅供占位，器件高度以实物为准。[CN13、U20 和 U4 的调整](Hardware/Shared/sources/README.md#三处本地封装调整)保留了 GCT、ST 和 Microchip 的资料入口。旧版 E-Switch 封装随历史库保留，当前 SW6 使用 SS12D10G5。
 

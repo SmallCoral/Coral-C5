@@ -2,13 +2,30 @@
 
 [KiCad 工程](CoralC5-Expansion.kicad_pro) · [原理图](CoralC5-Expansion.kicad_sch) · [PCB](CoralC5-Expansion.kicad_pcb) · [76 针表](docs/header_pinout.csv) · [整板 BOM](../../outputs/README.md#expansion-b4-s) · [V4 固件](../../Firmware/Expansion/README.md)
 
-Core 直插底板，90 × 82 mm，双层，两面铺地。209 个封装均在正面，包含 LOGO1、TP9 和三个默认不装位。USB-C 在上沿，ESP32 天线朝左，J3 网口在右下方。接线看当前 PCB 和板端丝印。
+Core 直插底板，90 × 82 mm，双层，两面铺地。209 个封装均在正面，包含 LOGO1、TP9 和三个默认不装位。[整板 3D 图](../../docs/images/expansion-3d.png)中，ESP32 天线朝左，J2 与 USB-C 在上沿，J3 在下沿。
 
-[![元件面与二极管方向](../../outputs/Expansion-DC-20261226/diode-bands.png)](../../outputs/Expansion-DC-20261226/diode-bands.png)
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="docs/j2-3d.png"><img src="docs/j2-3d.png" width="100%" alt="从上沿看 J2 直流电源座，中央为圆柱形正极触针"></a><br>
+      <strong>J2 · 直流电源</strong><br>
+      <a href="Models/XKB_DC005_A0_Envelope.wrl">DC-005-5A-2.0</a><br>
+      <sub>12 V，内正外负</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="docs/j3-3d.png"><img src="docs/j3-3d.png" width="100%" alt="从下沿看 J3 百兆网口，上方有八个触点，下方是卡扣槽和两个灯窗"></a><br>
+      <strong>J3 · 百兆以太网</strong><br>
+      <a href="Models/GENERIC_HR911105A_ENVELOPE.wrl">HR911105A</a><br>
+      <sub>卡扣朝下，左绿右黄</sub>
+    </td>
+  </tr>
+</table>
+
+点击图片放大插口细节，点击型号打开 KiCad 模型文件。外壳开孔请以 [J2 尺寸图](../CoralC5-Motor/docs/sources/DC005_XKB.pdf)、[J3 尺寸图](../Shared/sources/HR911105A_Hanrun.pdf#page=2)和实物为准。
 
 ## 首次使用
 
-1. 断电插入 Core，确认插槽两侧接触可靠。按[供电检查图](../../outputs/Expansion-DC-20261226/README.md)核对 Q2～Q5、二极管与 SW6。**J2 只接稳压 12 V，内正外负。旧 B1 禁接 12 V。**
+1. 断电插入 Core，确认插槽两侧接触可靠。按[供电检查图](../../outputs/Expansion-DC-20261226/README.md)核对 Q2～Q5 和 SW6，检查[二极管方向](../../outputs/Expansion-DC-20261226/diode-bands.png)。**J2 只接稳压 12 V，内正外负。旧 B1 禁接 12 V。**
 2. 轻载联调可在断电时选 USB，接顶部 CN13。LD5 表示 USB 支路带电，LD7 表示系统五伏带电。接入调试器前确认 Core 的 D3 也亮。
 3. 按 [CN4 接线](#cn4-调试口)烧录 V4，检查三灯循环并用电脑直连 J3。[实测记录](../../outputs/Expansion-Bench-20261226/README.md)包含串口跳线、网络数据及异常排查。
 
